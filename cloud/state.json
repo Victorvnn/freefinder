@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:05:02.171361+00:00",
-  "last_successful_scan": "2026-11-28T20:05:02.150479+00:00",
+  "generated_at": "2026-11-29T07:29:59.865746+00:00",
+  "last_successful_scan": "2026-11-29T07:29:59.849741+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-11-28T08:01:59+00:00",
       "discovered_at": "2026-11-28T20:04:59.362142+00:00",
-      "checked_at": "2026-11-28T20:04:59.362142+00:00",
+      "checked_at": "2026-11-29T07:29:54.162126+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,17 +516,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-11-28T20:04:59.362142+00:00",
+          "checked_at": "2026-11-29T07:29:54.162126+00:00",
           "method": "public_rss",
-          "sha256": "d5b531d21dd240c93b1d745dca6980a9f6890107d5208253ebbbd37d2c21d9ad",
+          "sha256": "8f068cbfa34ac25d694a453769a3cdaa8ac51bfd5954f4100d1b299a08f57cc4",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/virginias-sortea-5-lotes-de-dulces-para-estas-fiestas.html",
-          "checked_at": "2026-11-28T20:05:02.146001+00:00",
+          "checked_at": "2026-11-29T07:29:59.845907+00:00",
           "method": "public_html",
-          "sha256": "728df2114cd753960238f75ab990b6705ed46d6c6a2b9e68d4c4a3d1e28a6fad",
+          "sha256": "0ba7dfbc605ede0c6f0052d3fbf0447ebb62417cc457803ef4d8326e4db0d27b",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2140,7 +2140,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-11-28T20:04:21.572204+00:00",
+      "checked_at": "2026-11-29T07:29:14.572494+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2153,9 +2153,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-11-28T20:04:21.572204+00:00",
+          "checked_at": "2026-11-29T07:29:14.572494+00:00",
           "method": "public_html",
-          "sha256": "0729776ea38e37b7ca2a998ba50363bff7e74485e4c68e6e2f5ecb4577643143",
+          "sha256": "ea384023483fa8d5923a1b748b97ce4a9bcb0f449651743b5f4c6bdba828034c",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -2348,6 +2348,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "ab19a27a70d296ab537b05e0",
+      "name": "Hellmann’s te · 3 freidoras de aire Créate con salsas",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "appliances",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+      "request_url": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-11-28T20:01:39+00:00",
+      "discovered_at": "2026-11-29T07:29:54.161022+00:00",
+      "checked_at": "2026-11-29T07:29:54.161022+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-11-29T07:29:54.161022+00:00",
+          "method": "public_rss",
+          "sha256": "8f068cbfa34ac25d694a453769a3cdaa8ac51bfd5954f4100d1b299a08f57cc4",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+          "checked_at": "2026-11-29T07:29:56.841197+00:00",
+          "method": "public_html",
+          "sha256": "4838f3697dfef2dc6f3e6aa599b5d7d532ecc1da3d138f20396c5b88704ac0d3",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "af7c5993a2ae31cdc7a26f36",
@@ -3709,7 +3768,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-11-28T20:04:24.941398+00:00",
+      "checked_at": "2026-11-29T07:29:17.561554+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3722,9 +3781,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-11-28T20:04:24.941398+00:00",
+          "checked_at": "2026-11-29T07:29:17.561554+00:00",
           "method": "public_html",
-          "sha256": "6041a326f1171a8bae99fc24a48675a4ba8ef6c87a122c6d8358539cc46c08f3",
+          "sha256": "335214af5befe765cdbcad061cb2374059d8d11dea396840ca87ae74c2dc5792",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -3978,6 +4037,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 203,
+      "source": "promotion_rss",
+      "started_at": "2026-11-29T07:29:47.441723+00:00",
+      "finished_at": "2026-11-29T07:29:59.849741+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": 202,
+      "source": "usgs_education",
+      "started_at": "2026-11-29T07:29:05.167216+00:00",
+      "finished_at": "2026-11-29T07:29:47.438986+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 201,
       "source": "promotion_rss",
@@ -4861,24 +4938,6 @@
       "error": null
     },
     {
-      "id": 103,
-      "source": "usgs_education",
-      "started_at": "2026-11-14T18:03:07.762318+00:00",
-      "finished_at": "2026-11-14T18:03:47.919842+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": 102,
-      "source": "mgl_zero_products",
-      "started_at": "2026-11-14T06:25:28.315499+00:00",
-      "finished_at": "2026-11-14T06:26:48.772043+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -4889,6 +4948,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 339,
+      "offer_id": "ab19a27a70d296ab537b05e0",
+      "at": "2026-11-29T07:29:59.846690+00:00",
+      "payload": {
+        "id": "ab19a27a70d296ab537b05e0",
+        "name": "Hellmann’s te · 3 freidoras de aire Créate con salsas",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+        "request_url": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-11-28T20:01:39+00:00",
+        "discovered_at": "2026-11-29T07:29:54.161022+00:00",
+        "checked_at": "2026-11-29T07:29:54.161022+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-11-29T07:29:54.161022+00:00",
+            "method": "public_rss",
+            "sha256": "8f068cbfa34ac25d694a453769a3cdaa8ac51bfd5954f4100d1b299a08f57cc4",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
+            "checked_at": "2026-11-29T07:29:56.841197+00:00",
+            "method": "public_html",
+            "sha256": "4838f3697dfef2dc6f3e6aa599b5d7d532ecc1da3d138f20396c5b88704ac0d3",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 338,
       "offer_id": "321a5f2166a4d72af700e792",
