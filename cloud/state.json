@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:34:56.832664+00:00",
-  "last_successful_scan": "2026-11-29T20:34:56.805335+00:00",
+  "generated_at": "2026-11-30T08:26:17.591507+00:00",
+  "last_successful_scan": "2026-11-30T08:26:17.539758+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-11-28T08:01:59+00:00",
       "discovered_at": "2026-11-28T20:04:59.362142+00:00",
-      "checked_at": "2026-11-29T20:33:27.560641+00:00",
+      "checked_at": "2026-11-30T08:26:08.822511+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,17 +516,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-11-29T20:33:27.560641+00:00",
+          "checked_at": "2026-11-30T08:26:08.822511+00:00",
           "method": "public_rss",
-          "sha256": "43b4e81a6cb1e85385281ead10f7a1262a1bbf86c5af2313575fd6ab687531a2",
+          "sha256": "cde962318f84231c820c41ccad3d45a1ef1ec4af1ebf34d28e9ded967f1eb565",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/virginias-sortea-5-lotes-de-dulces-para-estas-fiestas.html",
-          "checked_at": "2026-11-29T20:33:36.294557+00:00",
+          "checked_at": "2026-11-30T08:26:17.533833+00:00",
           "method": "public_html",
-          "sha256": "d19f4f40f708acd32c7e671be0cc136e6cd9835b04dfe4cfc2cbfac306b88646",
+          "sha256": "6cee6502fcb7f64fdde8131cff3d85c79db96be5ecbee4eceb6ab57108fe73ed",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -562,7 +562,7 @@
       "ends_at": null,
       "published_at": "2026-11-29T16:01:37+00:00",
       "discovered_at": "2026-11-29T20:33:27.557260+00:00",
-      "checked_at": "2026-11-29T20:33:27.557260+00:00",
+      "checked_at": "2026-11-30T08:26:08.819094+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -575,17 +575,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-11-29T20:33:27.557260+00:00",
+          "checked_at": "2026-11-30T08:26:08.819094+00:00",
           "method": "public_rss",
-          "sha256": "43b4e81a6cb1e85385281ead10f7a1262a1bbf86c5af2313575fd6ab687531a2",
+          "sha256": "cde962318f84231c820c41ccad3d45a1ef1ec4af1ebf34d28e9ded967f1eb565",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/chocolates-trapa-sortea-3-packs-de-polvorones-de-e-moreno.html",
-          "checked_at": "2026-11-29T20:33:30.291583+00:00",
+          "checked_at": "2026-11-30T08:26:11.538996+00:00",
           "method": "public_html",
-          "sha256": "3a6b7a3607be001b3b0f9145622cd092d2ff37335bdf1be73b54bbac343d14f1",
+          "sha256": "924a2565441b5c0ed5207abdc3492925439b84318bc8f01341a22f652d606d06",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2199,7 +2199,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-11-29T20:32:35.501414+00:00",
+      "checked_at": "2026-11-30T08:25:30.846785+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2212,9 +2212,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-11-29T20:32:35.501414+00:00",
+          "checked_at": "2026-11-30T08:25:30.846785+00:00",
           "method": "public_html",
-          "sha256": "bb0db642052d52ebc228a54f001d7835b78c604324d8bc4f0f8edab9c9f31f0a",
+          "sha256": "1c554c75f87a6423565d0bfaf961321274b03d80ffd71877ab4e66d5505d1c3c",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -2437,7 +2437,7 @@
       "ends_at": null,
       "published_at": "2026-11-28T20:01:39+00:00",
       "discovered_at": "2026-11-29T07:29:54.161022+00:00",
-      "checked_at": "2026-11-29T20:33:27.558940+00:00",
+      "checked_at": "2026-11-30T08:26:08.821252+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2450,17 +2450,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-11-29T20:33:27.558940+00:00",
+          "checked_at": "2026-11-30T08:26:08.821252+00:00",
           "method": "public_rss",
-          "sha256": "43b4e81a6cb1e85385281ead10f7a1262a1bbf86c5af2313575fd6ab687531a2",
+          "sha256": "cde962318f84231c820c41ccad3d45a1ef1ec4af1ebf34d28e9ded967f1eb565",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/hellmanns-te-sortea-3-freidoras-de-aire-create-con-salsas.html",
-          "checked_at": "2026-11-29T20:33:33.291748+00:00",
+          "checked_at": "2026-11-30T08:26:14.534473+00:00",
           "method": "public_html",
-          "sha256": "ec50b7f20b8041b604a9a541d083278d5fc28b7cc7ad5f94923c39d716b0f57c",
+          "sha256": "3b90d19d2499285534a7242b6492fe9ed90a0ce0ba646fab7c0b5bf1e69ccafd",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3827,7 +3827,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-11-29T20:32:38.914569+00:00",
+      "checked_at": "2026-11-30T08:25:33.848685+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3840,9 +3840,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-11-29T20:32:38.914569+00:00",
+          "checked_at": "2026-11-30T08:25:33.848685+00:00",
           "method": "public_html",
-          "sha256": "168aedabdaf844bb3204aee36d1f475d33f1b810dabdbbb521e0bab34443f1a0",
+          "sha256": "ba0c3643d80a5122b75f74ab151ceed43714f7dab6f9856795756619e0fee980",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4096,6 +4096,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 211,
+      "source": "promotion_rss",
+      "started_at": "2026-11-30T08:26:02.158358+00:00",
+      "finished_at": "2026-11-30T08:26:17.539758+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 210,
+      "source": "usgs_education",
+      "started_at": "2026-11-30T08:25:21.553532+00:00",
+      "finished_at": "2026-11-30T08:26:02.151305+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 209,
       "source": "mgl_zero_products",
@@ -4976,24 +4994,6 @@
       "finished_at": "2026-11-15T18:53:50.393944+00:00",
       "status": "ok",
       "count": 0,
-      "error": null
-    },
-    {
-      "id": 111,
-      "source": "usgs_education",
-      "started_at": "2026-11-15T18:53:19.452864+00:00",
-      "finished_at": "2026-11-15T18:53:43.625160+00:00",
-      "status": "error",
-      "count": 0,
-      "error": "ReadTimeout"
-    },
-    {
-      "id": 110,
-      "source": "mgl_zero_products",
-      "started_at": "2026-11-15T06:34:48.940785+00:00",
-      "finished_at": "2026-11-15T06:36:09.759770+00:00",
-      "status": "ok",
-      "count": 3,
       "error": null
     },
     {
