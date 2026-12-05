@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T07:59:54.078120+00:00",
-  "last_successful_scan": "2026-12-04T07:59:54.011113+00:00",
+  "generated_at": "2026-12-05T07:48:31.789312+00:00",
+  "last_successful_scan": "2026-12-05T07:48:31.771222+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -531,7 +531,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "321a5f2166a4d72af700e792",
@@ -1322,7 +1322,7 @@
       "ends_at": null,
       "published_at": "2026-12-03T11:01:56+00:00",
       "discovered_at": "2026-12-04T07:58:18.630629+00:00",
-      "checked_at": "2026-12-04T07:58:18.630629+00:00",
+      "checked_at": "2026-12-05T07:48:20.048073+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1335,17 +1335,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-04T07:58:18.630629+00:00",
+          "checked_at": "2026-12-05T07:48:20.048073+00:00",
           "method": "public_rss",
-          "sha256": "56bcf3661d59edb6cd4ed0db70a393a9040ef8b068148f2c5e6e30f29341f75a",
+          "sha256": "da68ffa7c8050c454e6e5e05a1255efda716143859c6d8ae596c016caefb6f61",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/loreal-sortea-10-lotes-de-9-productos-de-sus-marcas.html",
-          "checked_at": "2026-12-04T07:58:27.324043+00:00",
+          "checked_at": "2026-12-05T07:48:31.763915+00:00",
           "method": "public_html",
-          "sha256": "8768c4b2c50af9af9b079ddbdd5a9975175afffca6512cbbbc7400361af7a941",
+          "sha256": "786ca5d25bdd99aff6fb603e49699e58d6118ce73e512e47ed70bcbea039ab5e",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1438,7 +1438,7 @@
       "ends_at": null,
       "published_at": "2026-12-03T20:01:08+00:00",
       "discovered_at": "2026-12-04T07:58:18.628431+00:00",
-      "checked_at": "2026-12-04T07:58:18.628431+00:00",
+      "checked_at": "2026-12-05T07:48:20.046942+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1451,17 +1451,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-04T07:58:18.628431+00:00",
+          "checked_at": "2026-12-05T07:48:20.046942+00:00",
           "method": "public_rss",
-          "sha256": "56bcf3661d59edb6cd4ed0db70a393a9040ef8b068148f2c5e6e30f29341f75a",
+          "sha256": "da68ffa7c8050c454e6e5e05a1255efda716143859c6d8ae596c016caefb6f61",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/trofolastin-sortea-5-cremas-anti-estrias-de-400-ml.html",
-          "checked_at": "2026-12-04T07:58:21.324938+00:00",
+          "checked_at": "2026-12-05T07:48:25.765168+00:00",
           "method": "public_html",
-          "sha256": "8cce2f757e19dba60873c5c6dbf41df8dadee40744ea47fe0bbd9a9238aa54bf",
+          "sha256": "b89834dce626c78e4403ac18826dac1747671e569223404eca72ee8ddd0ab2e3",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2055,7 +2055,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "839e37fb07e1dd49224dcd16",
@@ -2113,6 +2113,65 @@
         }
       ],
       "source_id": "bemz_samples",
+      "source_status": "current"
+    },
+    {
+      "id": "84bab1f27b1e53f48e909639",
+      "name": "Central Lechera Asturiana · 30 chalecos de running",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+      "request_url": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-04T08:01:25+00:00",
+      "discovered_at": "2026-12-05T07:48:20.046532+00:00",
+      "checked_at": "2026-12-05T07:48:20.046532+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-05T07:48:20.046532+00:00",
+          "method": "public_rss",
+          "sha256": "da68ffa7c8050c454e6e5e05a1255efda716143859c6d8ae596c016caefb6f61",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+          "checked_at": "2026-12-05T07:48:22.763514+00:00",
+          "method": "public_html",
+          "sha256": "bdd79c27459202bce2bfc793158ea1d94f1aa1b6db1d7a6a4089f7973e4b68db",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
       "source_status": "current"
     },
     {
@@ -2438,7 +2497,7 @@
       "ends_at": null,
       "published_at": "2026-12-03T18:30:07+00:00",
       "discovered_at": "2026-12-04T07:58:18.629106+00:00",
-      "checked_at": "2026-12-04T07:58:18.629106+00:00",
+      "checked_at": "2026-12-05T07:48:20.047307+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2451,17 +2510,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-04T07:58:18.629106+00:00",
+          "checked_at": "2026-12-05T07:48:20.047307+00:00",
           "method": "public_rss",
-          "sha256": "56bcf3661d59edb6cd4ed0db70a393a9040ef8b068148f2c5e6e30f29341f75a",
+          "sha256": "da68ffa7c8050c454e6e5e05a1255efda716143859c6d8ae596c016caefb6f61",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sabina-sortea-un-calendario-de-adviento-de-lancome.html",
-          "checked_at": "2026-12-04T07:58:24.324384+00:00",
+          "checked_at": "2026-12-05T07:48:28.764393+00:00",
           "method": "public_html",
-          "sha256": "f37bd14f240e3d0bafdf5830f66433a8a0847e867bd6a25f1f2057a07215acd5",
+          "sha256": "9ed2114b342039934ca8f0791baf34d2a0a9bdb448191cd6ab0c0613d088eb30",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2789,7 +2848,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-04T07:57:26.489361+00:00",
+      "checked_at": "2026-12-05T07:47:42.475108+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2802,9 +2861,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-04T07:57:26.489361+00:00",
+          "checked_at": "2026-12-05T07:47:42.475108+00:00",
           "method": "public_html",
-          "sha256": "8ad1b1709a03872060a1dc6e53bdeca4e01a2109dcd1622a3940097de85e7d76",
+          "sha256": "34416080dad13259335e69a8c8c67b37fc8b19e4659f56980051a8125206fd0f",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4417,7 +4476,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-04T07:57:29.797826+00:00",
+      "checked_at": "2026-12-05T07:47:45.394081+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4430,9 +4489,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-04T07:57:29.797826+00:00",
+          "checked_at": "2026-12-05T07:47:45.394081+00:00",
           "method": "public_html",
-          "sha256": "91ed24c61888f01ad6d3e08d933691aebdeaef8a8102ffe2df61ae045e9060db",
+          "sha256": "1e657cb9a5dc21be094429df91864055f2399742aa8967fe09f59c1838149356",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4686,6 +4745,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 237,
+      "source": "promotion_rss",
+      "started_at": "2026-12-05T07:48:13.380890+00:00",
+      "finished_at": "2026-12-05T07:48:31.771222+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 236,
+      "source": "usgs_education",
+      "started_at": "2026-12-05T07:47:32.830261+00:00",
+      "finished_at": "2026-12-05T07:48:13.377748+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 235,
       "source": "mgl_zero_products",
@@ -5569,24 +5646,6 @@
       "error": null
     },
     {
-      "id": 137,
-      "source": "agrisera_posters",
-      "started_at": "2026-11-19T20:39:41.615831+00:00",
-      "finished_at": "2026-11-19T20:39:45.811705+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 136,
-      "source": "usgs_education",
-      "started_at": "2026-11-19T20:39:00.017472+00:00",
-      "finished_at": "2026-11-19T20:39:41.613461+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -5597,6 +5656,198 @@
     }
   ],
   "revisions": [
+    {
+      "id": 405,
+      "offer_id": "7ca2bff50f59af9093eeb432",
+      "at": "2026-12-05T07:48:31.769566+00:00",
+      "payload": {
+        "id": "7ca2bff50f59af9093eeb432",
+        "name": "La Estepeña · un lote de polvorones y mantecados",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/la-estepena-sortea-un-lote-de-polvorones-y-mantecados.html",
+        "request_url": "https://regalosymuestrasgratis.com/la-estepena-sortea-un-lote-de-polvorones-y-mantecados.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-02T20:01:16+00:00",
+        "discovered_at": "2026-12-03T07:23:48.607287+00:00",
+        "checked_at": "2026-12-04T07:58:18.632439+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-04T07:58:18.632439+00:00",
+            "method": "public_rss",
+            "sha256": "56bcf3661d59edb6cd4ed0db70a393a9040ef8b068148f2c5e6e30f29341f75a",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/la-estepena-sortea-un-lote-de-polvorones-y-mantecados.html",
+            "checked_at": "2026-12-04T07:58:30.321426+00:00",
+            "method": "public_html",
+            "sha256": "6f7f06ad0b510367a3a012fbf383c4567bd98790957d196ceefeaf7a4fe6215b",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 404,
+      "offer_id": "2c289469c8ecf4e1eb6a7db7",
+      "at": "2026-12-05T07:48:31.769420+00:00",
+      "payload": {
+        "id": "2c289469c8ecf4e1eb6a7db7",
+        "name": "Chocolates Valor · 52 productos: un año de chocolate",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/chocolates-valor-sortea-52-productos-un-ano-de-chocolate.html",
+        "request_url": "https://regalosymuestrasgratis.com/chocolates-valor-sortea-52-productos-un-ano-de-chocolate.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-02T16:01:19+00:00",
+        "discovered_at": "2026-12-03T07:23:48.608414+00:00",
+        "checked_at": "2026-12-04T07:58:18.633878+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-04T07:58:18.633878+00:00",
+            "method": "public_rss",
+            "sha256": "56bcf3661d59edb6cd4ed0db70a393a9040ef8b068148f2c5e6e30f29341f75a",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/chocolates-valor-sortea-52-productos-un-ano-de-chocolate.html",
+            "checked_at": "2026-12-04T07:58:33.326547+00:00",
+            "method": "public_html",
+            "sha256": "ac58664431f238895b79095321f8177ca994a02fdaa904a88c07162aa8c7d671",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 403,
+      "offer_id": "84bab1f27b1e53f48e909639",
+      "at": "2026-12-05T07:48:31.764775+00:00",
+      "payload": {
+        "id": "84bab1f27b1e53f48e909639",
+        "name": "Central Lechera Asturiana · 30 chalecos de running",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+        "request_url": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-04T08:01:25+00:00",
+        "discovered_at": "2026-12-05T07:48:20.046532+00:00",
+        "checked_at": "2026-12-05T07:48:20.046532+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-05T07:48:20.046532+00:00",
+            "method": "public_rss",
+            "sha256": "da68ffa7c8050c454e6e5e05a1255efda716143859c6d8ae596c016caefb6f61",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
+            "checked_at": "2026-12-05T07:48:22.763514+00:00",
+            "method": "public_html",
+            "sha256": "bdd79c27459202bce2bfc793158ea1d94f1aa1b6db1d7a6a4089f7973e4b68db",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 402,
       "offer_id": "8ec9e779320f3171b84c93fd",
