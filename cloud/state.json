@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:33:07.845934+00:00",
-  "last_successful_scan": "2026-12-05T20:33:07.782615+00:00",
+  "generated_at": "2026-12-06T07:36:46.248283+00:00",
+  "last_successful_scan": "2026-12-06T07:36:46.213046+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -1438,7 +1438,7 @@
       "ends_at": null,
       "published_at": "2026-12-03T20:01:08+00:00",
       "discovered_at": "2026-12-04T07:58:18.628431+00:00",
-      "checked_at": "2026-12-05T20:31:35.390835+00:00",
+      "checked_at": "2026-12-06T07:36:34.541308+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1451,17 +1451,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-05T20:31:35.390835+00:00",
+          "checked_at": "2026-12-06T07:36:34.541308+00:00",
           "method": "public_rss",
-          "sha256": "b2566d531cb963b051a5fdf7effdbbdb4351d0cc3a0164ee3f189e1f251e0f3c",
+          "sha256": "1ec503a2574e98ed5eced03abd2fd89b28071783bf68ee9434249b135193efcc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/trofolastin-sortea-5-cremas-anti-estrias-de-400-ml.html",
-          "checked_at": "2026-12-05T20:31:44.128022+00:00",
+          "checked_at": "2026-12-06T07:36:46.205762+00:00",
           "method": "public_html",
-          "sha256": "696e40dc60dcea0e254942cf017e032af3a209e5d95a0b1f35e93fc96a13d242",
+          "sha256": "782724b4f9fabf5357b2ef2e153bb8e2bc81f3399ee07a96740c233310bdcd3a",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2144,7 +2144,7 @@
       "ends_at": null,
       "published_at": "2026-12-04T08:01:25+00:00",
       "discovered_at": "2026-12-05T07:48:20.046532+00:00",
-      "checked_at": "2026-12-05T20:31:35.390331+00:00",
+      "checked_at": "2026-12-06T07:36:34.540674+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2157,17 +2157,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-05T20:31:35.390331+00:00",
+          "checked_at": "2026-12-06T07:36:34.540674+00:00",
           "method": "public_rss",
-          "sha256": "b2566d531cb963b051a5fdf7effdbbdb4351d0cc3a0164ee3f189e1f251e0f3c",
+          "sha256": "1ec503a2574e98ed5eced03abd2fd89b28071783bf68ee9434249b135193efcc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/central-lechera-asturiana-sortea-30-chalecos-de-running.html",
-          "checked_at": "2026-12-05T20:31:41.123798+00:00",
+          "checked_at": "2026-12-06T07:36:43.202448+00:00",
           "method": "public_html",
-          "sha256": "045f99e4ce6aaed79f115d7e2345b5fbc47c067202ba2fa67dd6f206700a92a6",
+          "sha256": "e6148ab5963cc4af0998c5d9924037a6dbfedc2d50d07c3d89a85eb4b55e67e1",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2351,6 +2351,65 @@
       "source_status": "missing"
     },
     {
+      "id": "89f429aaff50ea7664e4dae9",
+      "name": "Telepizza · una PS5 y galletas de Gocholate con KitKat",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "food",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+      "request_url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-05T20:01:42+00:00",
+      "discovered_at": "2026-12-06T07:36:34.535425+00:00",
+      "checked_at": "2026-12-06T07:36:34.535425+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-06T07:36:34.535425+00:00",
+          "method": "public_rss",
+          "sha256": "1ec503a2574e98ed5eced03abd2fd89b28071783bf68ee9434249b135193efcc",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+          "checked_at": "2026-12-06T07:36:37.198473+00:00",
+          "method": "public_html",
+          "sha256": "a198ff6ae735b63aeb7f2ba6827abf8dc258db520a611b8ef9a4a48f55affa0d",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "8ec9e779320f3171b84c93fd",
       "name": "Kokonote, Caja Roja y Benefit · un lote de Navidad",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -2525,7 +2584,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "90d2e319928187bd3950426f",
@@ -2848,7 +2907,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-05T20:30:43.075569+00:00",
+      "checked_at": "2026-12-06T07:35:35.072026+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2861,9 +2920,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-05T20:30:43.075569+00:00",
+          "checked_at": "2026-12-06T07:35:35.072026+00:00",
           "method": "public_html",
-          "sha256": "c0963914106b904876e4a2dc5bf65d12fadf61365f3ff07b1987e6ec1c6b1b0f",
+          "sha256": "fbd2b04a5f92bae02507fec47dd480cb9b8f6954e6e3e2181d25ef239b99a19d",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4134,7 +4193,7 @@
       "ends_at": null,
       "published_at": "2026-12-05T12:01:42+00:00",
       "discovered_at": "2026-12-05T20:31:35.386201+00:00",
-      "checked_at": "2026-12-05T20:31:35.386201+00:00",
+      "checked_at": "2026-12-06T07:36:34.536191+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4147,17 +4206,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-05T20:31:35.386201+00:00",
+          "checked_at": "2026-12-06T07:36:34.536191+00:00",
           "method": "public_rss",
-          "sha256": "b2566d531cb963b051a5fdf7effdbbdb4351d0cc3a0164ee3f189e1f251e0f3c",
+          "sha256": "1ec503a2574e98ed5eced03abd2fd89b28071783bf68ee9434249b135193efcc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/dr-oetker-sortea-4-robots-kitchenaid-classic-con-lote-de-reposteria.html",
-          "checked_at": "2026-12-05T20:31:38.127945+00:00",
+          "checked_at": "2026-12-06T07:36:40.197632+00:00",
           "method": "public_html",
-          "sha256": "1f45c292d1611795710ddcd013e77d905f9946c18898ac9cb3d4e7dc72349038",
+          "sha256": "fedc2b8672eb3b71f22f4841673082841268559f37df418faed969fa7738c179",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4535,7 +4594,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-05T20:30:46.106855+00:00",
+      "checked_at": "2026-12-06T07:35:38.145539+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4548,9 +4607,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-05T20:30:46.106855+00:00",
+          "checked_at": "2026-12-06T07:35:38.145539+00:00",
           "method": "public_html",
-          "sha256": "fef2d0daac106386b1f812d10b6a2a927200d7b6e3ce2767a2af20ac5883ca95",
+          "sha256": "7d23410810b0f6c47cbeb1b40e884857d2af3f21ee560928b9f0a4f449415b08",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4804,6 +4863,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 245,
+      "source": "promotion_rss",
+      "started_at": "2026-12-06T07:36:27.768360+00:00",
+      "finished_at": "2026-12-06T07:36:46.213046+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 244,
+      "source": "usgs_education",
+      "started_at": "2026-12-06T07:35:18.995631+00:00",
+      "finished_at": "2026-12-06T07:36:27.763766+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 243,
       "source": "mgl_zero_products",
@@ -5687,24 +5764,6 @@
       "error": "ReadTimeout"
     },
     {
-      "id": 145,
-      "source": "promotion_rss",
-      "started_at": "2026-11-20T20:22:33.899200+00:00",
-      "finished_at": "2026-11-20T20:22:52.294264+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
-      "id": 144,
-      "source": "usgs_education",
-      "started_at": "2026-11-20T20:22:10.773946+00:00",
-      "finished_at": "2026-11-20T20:22:33.885038+00:00",
-      "status": "error",
-      "count": 0,
-      "error": "ReadTimeout"
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -5715,6 +5774,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 417,
+      "offer_id": "8f9745dc04d254d9d7aca2cb",
+      "at": "2026-12-06T07:36:46.211413+00:00",
+      "payload": {
+        "id": "8f9745dc04d254d9d7aca2cb",
+        "name": "Sabina · un calendario de Adviento de Lancôme",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/sabina-sortea-un-calendario-de-adviento-de-lancome.html",
+        "request_url": "https://regalosymuestrasgratis.com/sabina-sortea-un-calendario-de-adviento-de-lancome.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-03T18:30:07+00:00",
+        "discovered_at": "2026-12-04T07:58:18.629106+00:00",
+        "checked_at": "2026-12-05T20:31:35.391349+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-05T20:31:35.391349+00:00",
+            "method": "public_rss",
+            "sha256": "b2566d531cb963b051a5fdf7effdbbdb4351d0cc3a0164ee3f189e1f251e0f3c",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/sabina-sortea-un-calendario-de-adviento-de-lancome.html",
+            "checked_at": "2026-12-05T20:31:47.129076+00:00",
+            "method": "public_html",
+            "sha256": "1ca6de1f88888e331c92cfb891ecea357d3ac64edc377ea069af63055bc296e0",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 416,
+      "offer_id": "89f429aaff50ea7664e4dae9",
+      "at": "2026-12-06T07:36:46.206722+00:00",
+      "payload": {
+        "id": "89f429aaff50ea7664e4dae9",
+        "name": "Telepizza · una PS5 y galletas de Gocholate con KitKat",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+        "request_url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-05T20:01:42+00:00",
+        "discovered_at": "2026-12-06T07:36:34.535425+00:00",
+        "checked_at": "2026-12-06T07:36:34.535425+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-06T07:36:34.535425+00:00",
+            "method": "public_rss",
+            "sha256": "1ec503a2574e98ed5eced03abd2fd89b28071783bf68ee9434249b135193efcc",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+            "checked_at": "2026-12-06T07:36:37.198473+00:00",
+            "method": "public_html",
+            "sha256": "a198ff6ae735b63aeb7f2ba6827abf8dc258db520a611b8ef9a4a48f55affa0d",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 415,
       "offer_id": "50d4a53ffaf320e3e27805aa",
