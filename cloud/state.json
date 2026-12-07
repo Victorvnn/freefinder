@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:34:59.323101+00:00",
-  "last_successful_scan": "2026-12-06T20:34:59.246412+00:00",
+  "generated_at": "2026-12-07T08:15:12.580340+00:00",
+  "last_successful_scan": "2026-12-07T08:15:12.561303+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -2379,7 +2379,7 @@
       "ends_at": null,
       "published_at": "2026-12-05T20:01:42+00:00",
       "discovered_at": "2026-12-06T07:36:34.535425+00:00",
-      "checked_at": "2026-12-06T20:33:32.939924+00:00",
+      "checked_at": "2026-12-07T08:15:06.810868+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2392,17 +2392,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-06T20:33:32.939924+00:00",
+          "checked_at": "2026-12-07T08:15:06.810868+00:00",
           "method": "public_rss",
-          "sha256": "8bc2b05876cd9d0676de815e983c10b15d6bf51a871d957368f9963b0e847fe4",
+          "sha256": "fa5e1072093e7b60b14f74e4602bc726840a0d2d6942b7d6664f9f672b79a4bc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
-          "checked_at": "2026-12-06T20:33:35.718962+00:00",
+          "checked_at": "2026-12-07T08:15:09.553685+00:00",
           "method": "public_html",
-          "sha256": "4375e4c10b38b4823da5cfa21ba7ef5e908f778009ddf045a0064601f1a6a3dc",
+          "sha256": "01ec78f99b4f137f9f1a1c8cb69db3ef967d04dad84c87b9e27b3192d0ea74c7",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2907,7 +2907,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-06T20:32:41.091286+00:00",
+      "checked_at": "2026-12-07T08:14:29.039349+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2920,9 +2920,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-06T20:32:41.091286+00:00",
+          "checked_at": "2026-12-07T08:14:29.039349+00:00",
           "method": "public_html",
-          "sha256": "2a4ea3f5af480d5bb6adc961fcc5b129fb183efef289bbe985dd3bf55d8ffe24",
+          "sha256": "54632702d5ec0a8da65cc9875183ed45045fd3171fd4203fd199e57d19af239d",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4193,7 +4193,7 @@
       "ends_at": null,
       "published_at": "2026-12-05T12:01:42+00:00",
       "discovered_at": "2026-12-05T20:31:35.386201+00:00",
-      "checked_at": "2026-12-06T20:33:32.940797+00:00",
+      "checked_at": "2026-12-07T08:15:06.811309+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4206,17 +4206,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-06T20:33:32.940797+00:00",
+          "checked_at": "2026-12-07T08:15:06.811309+00:00",
           "method": "public_rss",
-          "sha256": "8bc2b05876cd9d0676de815e983c10b15d6bf51a871d957368f9963b0e847fe4",
+          "sha256": "fa5e1072093e7b60b14f74e4602bc726840a0d2d6942b7d6664f9f672b79a4bc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/dr-oetker-sortea-4-robots-kitchenaid-classic-con-lote-de-reposteria.html",
-          "checked_at": "2026-12-06T20:33:38.719356+00:00",
+          "checked_at": "2026-12-07T08:15:12.557345+00:00",
           "method": "public_html",
-          "sha256": "65083da4c242a33e5e9a4869857149a1db0128bc7a46101b2da616ecaaf10251",
+          "sha256": "2c020b41f761bb68a3924e98022acea3012fb013de628200a2785f890958e323",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4594,7 +4594,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-06T20:32:44.096536+00:00",
+      "checked_at": "2026-12-07T08:14:32.662227+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4607,9 +4607,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-06T20:32:44.096536+00:00",
+          "checked_at": "2026-12-07T08:14:32.662227+00:00",
           "method": "public_html",
-          "sha256": "8288dc1c989156fba275f6f7c010f518a0fd8ff609908593521c05e9ac99cc82",
+          "sha256": "a827a91ef026db7857194337530179284abc3fa31a4a5ccf8d5be391fb9d66c0",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4863,6 +4863,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 253,
+      "source": "promotion_rss",
+      "started_at": "2026-12-07T08:15:00.112082+00:00",
+      "finished_at": "2026-12-07T08:15:12.561303+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": 252,
+      "source": "usgs_education",
+      "started_at": "2026-12-07T08:14:19.665356+00:00",
+      "finished_at": "2026-12-07T08:15:00.108795+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 251,
       "source": "mgl_zero_products",
@@ -5744,24 +5762,6 @@
       "status": "error",
       "count": 0,
       "error": "ReadTimeout"
-    },
-    {
-      "id": 153,
-      "source": "promotion_rss",
-      "started_at": "2026-11-21T19:18:01.801978+00:00",
-      "finished_at": "2026-11-21T19:18:17.272615+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 152,
-      "source": "usgs_education",
-      "started_at": "2026-11-21T19:16:49.647231+00:00",
-      "finished_at": "2026-11-21T19:18:01.797827+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
     },
     {
       "id": 1,
