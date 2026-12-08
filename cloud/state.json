@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:03:09.082505+00:00",
-  "last_successful_scan": "2026-12-08T02:03:09.013158+00:00",
+  "generated_at": "2026-12-08T18:29:26.024905+00:00",
+  "last_successful_scan": "2026-12-08T18:29:26.000601+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -2407,7 +2407,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "8ec9e779320f3171b84c93fd",
@@ -2585,6 +2585,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "8ffa4e28c904213cd99606e6",
+      "name": "Benefit y Matcha & CO · un kit Beauty Star",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+      "request_url": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-08T08:01:26+00:00",
+      "discovered_at": "2026-12-08T18:29:23.285583+00:00",
+      "checked_at": "2026-12-08T18:29:23.285583+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-08T18:29:23.285583+00:00",
+          "method": "public_rss",
+          "sha256": "c73943ba913e392bb041ea08dce58577989a567e08a15c9c7e77a1376c9cd7c2",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+          "checked_at": "2026-12-08T18:29:25.995537+00:00",
+          "method": "public_html",
+          "sha256": "880e2ae4adab194841ec6ba91944ba38ef80e538975e61c43e3ff02b518fc28a",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "90d2e319928187bd3950426f",
@@ -2907,7 +2966,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-08T02:00:54.014620+00:00",
+      "checked_at": "2026-12-08T18:28:45.699853+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -2920,9 +2979,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-08T02:00:54.014620+00:00",
+          "checked_at": "2026-12-08T18:28:45.699853+00:00",
           "method": "public_html",
-          "sha256": "a6ff0daec12a91e1d6d47f11c04bdb3588cbdab0ea0ed7bb52872457d6cb74ed",
+          "sha256": "0697198346fbb1cfdf724a2c32f6253bcbb873821134e29e2ab3f13c72ad2106",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4594,7 +4653,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-08T02:00:57.303085+00:00",
+      "checked_at": "2026-12-08T18:28:48.835772+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4607,9 +4666,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-08T02:00:57.303085+00:00",
+          "checked_at": "2026-12-08T18:28:48.835772+00:00",
           "method": "public_html",
-          "sha256": "fec56c7a8d4a954cefd318104fff7ae9a597476ddfa2426b387e168bc47cd3ff",
+          "sha256": "8b57c61941907d72f87483259193ed6039296d6f05da9ec18eb43fb8216e4265",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4863,6 +4922,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 261,
+      "source": "promotion_rss",
+      "started_at": "2026-12-08T18:29:16.547036+00:00",
+      "finished_at": "2026-12-08T18:29:26.000601+00:00",
+      "status": "ok",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": 260,
+      "source": "usgs_education",
+      "started_at": "2026-12-08T18:28:35.994735+00:00",
+      "finished_at": "2026-12-08T18:29:16.536267+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 259,
       "source": "mgl_zero_products",
@@ -5746,24 +5823,6 @@
       "error": null
     },
     {
-      "id": 161,
-      "source": "mgl_zero_products",
-      "started_at": "2026-11-22T19:43:08.743553+00:00",
-      "finished_at": "2026-11-22T19:44:29.479218+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 160,
-      "source": "promotion_rss",
-      "started_at": "2026-11-22T19:42:53.202969+00:00",
-      "finished_at": "2026-11-22T19:43:08.736375+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -5774,6 +5833,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 438,
+      "offer_id": "89f429aaff50ea7664e4dae9",
+      "at": "2026-12-08T18:29:25.999223+00:00",
+      "payload": {
+        "id": "89f429aaff50ea7664e4dae9",
+        "name": "Telepizza · una PS5 y galletas de Gocholate con KitKat",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+        "request_url": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-05T20:01:42+00:00",
+        "discovered_at": "2026-12-06T07:36:34.535425+00:00",
+        "checked_at": "2026-12-08T02:01:45.631052+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-08T02:01:45.631052+00:00",
+            "method": "public_rss",
+            "sha256": "2e7c153a6895b64a1fa4b3260cb9fc2f933907f30f1447a159ba8798b00e5273",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/telepizza-sortea-una-ps5-y-galletas-de-gocholate-con-kitkat.html",
+            "checked_at": "2026-12-08T02:01:48.401183+00:00",
+            "method": "public_html",
+            "sha256": "2d8ed7d27ecafc51507bc6ca35e182b3d0170d9172294baeff98654969fbea80",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 437,
+      "offer_id": "8ffa4e28c904213cd99606e6",
+      "at": "2026-12-08T18:29:25.996430+00:00",
+      "payload": {
+        "id": "8ffa4e28c904213cd99606e6",
+        "name": "Benefit y Matcha & CO · un kit Beauty Star",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+        "request_url": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-08T08:01:26+00:00",
+        "discovered_at": "2026-12-08T18:29:23.285583+00:00",
+        "checked_at": "2026-12-08T18:29:23.285583+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-08T18:29:23.285583+00:00",
+            "method": "public_rss",
+            "sha256": "c73943ba913e392bb041ea08dce58577989a567e08a15c9c7e77a1376c9cd7c2",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
+            "checked_at": "2026-12-08T18:29:25.995537+00:00",
+            "method": "public_html",
+            "sha256": "880e2ae4adab194841ec6ba91944ba38ef80e538975e61c43e3ff02b518fc28a",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 436,
       "offer_id": "d53e8217afc12fa31a0c81aa",
