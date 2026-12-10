@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T11:27:06.492939+00:00",
-  "last_successful_scan": "2026-12-09T11:27:06.420177+00:00",
+  "generated_at": "2026-12-10T03:03:58.955342+00:00",
+  "last_successful_scan": "2026-12-10T03:03:58.924478+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -473,6 +473,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "27500e699992771f92f08718",
+      "name": "Deborah Milano · dos cajas VIP con 31 maquillajes",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+      "request_url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-09T16:01:18+00:00",
+      "discovered_at": "2026-12-10T03:03:46.845851+00:00",
+      "checked_at": "2026-12-10T03:03:46.845851+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-10T03:03:46.845851+00:00",
+          "method": "public_rss",
+          "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+          "checked_at": "2026-12-10T03:03:49.552660+00:00",
+          "method": "public_html",
+          "sha256": "45c73307d6b75f5d9b0ab013557f9e70f0947d2559e7380aba00e636dfd2654d",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "2c289469c8ecf4e1eb6a7db7",
@@ -1850,7 +1909,7 @@
       "ends_at": null,
       "published_at": "2026-12-09T08:01:40+00:00",
       "discovered_at": "2026-12-09T11:25:39.785648+00:00",
-      "checked_at": "2026-12-09T11:25:39.785648+00:00",
+      "checked_at": "2026-12-10T03:03:46.848449+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1863,17 +1922,76 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-09T11:25:39.785648+00:00",
+          "checked_at": "2026-12-10T03:03:46.848449+00:00",
           "method": "public_rss",
-          "sha256": "43db6fad2297e903ce503d715d02ce72886cefdf1a7f5142c91c495604b41bf3",
+          "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/lets-chocolaat-sortea-su-pack-gourmet-de-navidad.html",
-          "checked_at": "2026-12-09T11:25:42.570961+00:00",
+          "checked_at": "2026-12-10T03:03:55.553642+00:00",
           "method": "public_html",
-          "sha256": "5712122cb8cebb79a5c23f8eaa8d9978866a851d03e9837287933a0309d5de87",
+          "sha256": "7e2a39e75294b9a5dbce1333f0401afadc78e8ab82c91141fc1df87c7de327b2",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
+      "id": "691ae9902d6ebfa6e21568b4",
+      "name": "Asevi · ambientadores para todo un año en cuatro aromas",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "pets",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+      "request_url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-09T14:01:01+00:00",
+      "discovered_at": "2026-12-10T03:03:46.846763+00:00",
+      "checked_at": "2026-12-10T03:03:46.846763+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-10T03:03:46.846763+00:00",
+          "method": "public_rss",
+          "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+          "checked_at": "2026-12-10T03:03:52.546792+00:00",
+          "method": "public_html",
+          "sha256": "eebd0563f52edb831af8c1fe825c454d155bba80f1fc7e67d40cb05b6644b9cd",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2674,7 +2792,7 @@
       "ends_at": null,
       "published_at": "2026-12-08T08:01:26+00:00",
       "discovered_at": "2026-12-08T18:29:23.285583+00:00",
-      "checked_at": "2026-12-09T11:25:39.788750+00:00",
+      "checked_at": "2026-12-10T03:03:46.851517+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2687,17 +2805,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-09T11:25:39.788750+00:00",
+          "checked_at": "2026-12-10T03:03:46.851517+00:00",
           "method": "public_rss",
-          "sha256": "43db6fad2297e903ce503d715d02ce72886cefdf1a7f5142c91c495604b41bf3",
+          "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/benefit-y-matcha-co-sortean-un-kit-beauty-star.html",
-          "checked_at": "2026-12-09T11:25:45.934258+00:00",
+          "checked_at": "2026-12-10T03:03:58.917113+00:00",
           "method": "public_html",
-          "sha256": "c8ee91b751d9841ba58226685cfcde3d1bbb58fdfd1741a37b350f038444ba62",
+          "sha256": "e6c19f618cf81e4cd16b28ef8a751d9fdcc73134e02c8402fd135106f4ab3b6b",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3025,7 +3143,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-09T11:24:47.171240+00:00",
+      "checked_at": "2026-12-10T03:03:09.509944+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3038,9 +3156,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-09T11:24:47.171240+00:00",
+          "checked_at": "2026-12-10T03:03:09.509944+00:00",
           "method": "public_html",
-          "sha256": "2c0c4e8df7d72fb42707261deb2c5bd993fb4bea6e3e293556b8b52cf51b25ea",
+          "sha256": "1ade211bb02e271a81607743c245ff00b0922ae5b3b43100d199b3496c2e2fb9",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4712,7 +4830,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-09T11:24:50.102750+00:00",
+      "checked_at": "2026-12-10T03:03:12.557421+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4725,9 +4843,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-09T11:24:50.102750+00:00",
+          "checked_at": "2026-12-10T03:03:12.557421+00:00",
           "method": "public_html",
-          "sha256": "bec5aa6315a27bbdfdf26db480a1b43c7a89f6b49aedd1417f01e640cd835690",
+          "sha256": "efbfd843544f752f68ca4c9075f9609348fe69d8613579d1af863c3f05e32752",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4981,6 +5099,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 269,
+      "source": "promotion_rss",
+      "started_at": "2026-12-10T03:03:40.024815+00:00",
+      "finished_at": "2026-12-10T03:03:58.924478+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 268,
+      "source": "usgs_education",
+      "started_at": "2026-12-10T03:02:59.785636+00:00",
+      "finished_at": "2026-12-10T03:03:40.020708+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 267,
       "source": "mgl_zero_products",
@@ -5864,24 +6000,6 @@
       "error": null
     },
     {
-      "id": 169,
-      "source": "mgl_zero_products",
-      "started_at": "2026-11-23T23:56:01.680532+00:00",
-      "finished_at": "2026-11-23T23:57:22.200573+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 168,
-      "source": "promotion_rss",
-      "started_at": "2026-11-23T23:55:43.204501+00:00",
-      "finished_at": "2026-11-23T23:56:01.676768+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -5892,6 +6010,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 449,
+      "offer_id": "691ae9902d6ebfa6e21568b4",
+      "at": "2026-12-10T03:03:58.919331+00:00",
+      "payload": {
+        "id": "691ae9902d6ebfa6e21568b4",
+        "name": "Asevi · ambientadores para todo un año en cuatro aromas",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "pets",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+        "request_url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-09T14:01:01+00:00",
+        "discovered_at": "2026-12-10T03:03:46.846763+00:00",
+        "checked_at": "2026-12-10T03:03:46.846763+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-10T03:03:46.846763+00:00",
+            "method": "public_rss",
+            "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+            "checked_at": "2026-12-10T03:03:52.546792+00:00",
+            "method": "public_html",
+            "sha256": "eebd0563f52edb831af8c1fe825c454d155bba80f1fc7e67d40cb05b6644b9cd",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 448,
+      "offer_id": "27500e699992771f92f08718",
+      "at": "2026-12-10T03:03:58.917997+00:00",
+      "payload": {
+        "id": "27500e699992771f92f08718",
+        "name": "Deborah Milano · dos cajas VIP con 31 maquillajes",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+        "request_url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-09T16:01:18+00:00",
+        "discovered_at": "2026-12-10T03:03:46.845851+00:00",
+        "checked_at": "2026-12-10T03:03:46.845851+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-10T03:03:46.845851+00:00",
+            "method": "public_rss",
+            "sha256": "55e2672c86fc766b6db029db81ae6d0fb62ec213fc84ccd5067df167b4a865a1",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+            "checked_at": "2026-12-10T03:03:49.552660+00:00",
+            "method": "public_html",
+            "sha256": "45c73307d6b75f5d9b0ab013557f9e70f0947d2559e7380aba00e636dfd2654d",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 447,
       "offer_id": "6840f72b92fe8826888fd287",
