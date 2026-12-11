@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:48:23.376626+00:00",
-  "last_successful_scan": "2026-12-10T22:48:23.297145+00:00",
+  "generated_at": "2026-12-11T15:09:27.298853+00:00",
+  "last_successful_scan": "2026-12-11T15:09:27.277598+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -91,7 +91,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T20:01:58+00:00",
       "discovered_at": "2026-12-10T22:46:44.895415+00:00",
-      "checked_at": "2026-12-10T22:46:44.895415+00:00",
+      "checked_at": "2026-12-11T15:09:12.484655+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -104,17 +104,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-10T22:46:44.895415+00:00",
+          "checked_at": "2026-12-11T15:09:12.484655+00:00",
           "method": "public_rss",
-          "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+          "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/la-carlotena-sortea-ipad-airpods-instax-mini-12-tostadora-smeg-y-cafetera-nespresso.html",
-          "checked_at": "2026-12-10T22:46:47.607679+00:00",
+          "checked_at": "2026-12-11T15:09:18.269706+00:00",
           "method": "public_html",
-          "sha256": "594e04d936805a7e65428c75fefd0c0f335b298de54ce0ac582fac5f87d864a8",
+          "sha256": "6916a2605d34c87ab2c78fb6bec3be62c8c972532ab7ddb187399897dd0ffe0f",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -444,7 +444,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T11:18:08+00:00",
       "discovered_at": "2026-12-10T22:46:44.898949+00:00",
-      "checked_at": "2026-12-10T22:46:44.898949+00:00",
+      "checked_at": "2026-12-11T15:09:12.486229+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -457,17 +457,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-10T22:46:44.898949+00:00",
+          "checked_at": "2026-12-11T15:09:12.486229+00:00",
           "method": "public_rss",
-          "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+          "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/muestras-gratis-de-prada-beauty-en-su-pop-up-de-madrid.html",
-          "checked_at": "2026-12-10T22:46:53.607803+00:00",
+          "checked_at": "2026-12-11T15:09:24.266252+00:00",
           "method": "public_html",
-          "sha256": "42ab926c5f7be96de99d1c9d1365acdc19cdb09e68f83119d2037d765ffb07e4",
+          "sha256": "868e2eecc0ecc5071f95fdb99eac3bcce2227cf3a6314ee9b5d054b42d59421b",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -532,6 +532,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "2337d9e77ab1fd8e5011738e",
+      "name": "Maheso · la Air Fry PizzaGrill XL de Taurus",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "appliances",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+      "request_url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-11T12:04:57+00:00",
+      "discovered_at": "2026-12-11T15:09:12.483556+00:00",
+      "checked_at": "2026-12-11T15:09:12.483556+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-11T15:09:12.483556+00:00",
+          "method": "public_rss",
+          "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+          "checked_at": "2026-12-11T15:09:15.636866+00:00",
+          "method": "public_html",
+          "sha256": "1599492df521fa09796aa6390b811872a77300ffccdd56d489f97c44ba8d41fa",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "252c62665f78e7d013f30d57",
@@ -649,7 +708,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "2c289469c8ecf4e1eb6a7db7",
@@ -2114,7 +2173,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "70ca1e5cd2e38213cca0a921",
@@ -2263,7 +2322,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T08:01:17+00:00",
       "discovered_at": "2026-12-10T22:46:44.899786+00:00",
-      "checked_at": "2026-12-10T22:46:44.899786+00:00",
+      "checked_at": "2026-12-11T15:09:12.486655+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2276,17 +2335,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-10T22:46:44.899786+00:00",
+          "checked_at": "2026-12-11T15:09:12.486655+00:00",
           "method": "public_rss",
-          "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+          "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/fairtrade-sortea-una-cesta-navidena-de-comercio-justo.html",
-          "checked_at": "2026-12-10T22:46:56.609133+00:00",
+          "checked_at": "2026-12-11T15:09:27.271362+00:00",
           "method": "public_html",
-          "sha256": "1f26a58995533b9a519791f6c44d6863bab9d7076090fe8580ecbdd4675e9fcf",
+          "sha256": "016e8d32b10b1d720fae48eb74d550c0510828a2cc298260ce9e5763d2ee1ad5",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3320,7 +3379,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-10T22:45:53.078371+00:00",
+      "checked_at": "2026-12-11T15:08:34.779928+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3333,9 +3392,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-10T22:45:53.078371+00:00",
+          "checked_at": "2026-12-11T15:08:34.779928+00:00",
           "method": "public_html",
-          "sha256": "96d824ea86087dcf6a1ef9dba88fa440cfb9abab484c1e043ed749a3b2123935",
+          "sha256": "b37ccdd1652222b319f74b2b4d5e92568d9efded763b4e71fcd49328eda52f00",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4665,7 +4724,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T18:01:48+00:00",
       "discovered_at": "2026-12-10T22:46:44.896503+00:00",
-      "checked_at": "2026-12-10T22:46:44.896503+00:00",
+      "checked_at": "2026-12-11T15:09:12.485127+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4678,17 +4737,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-10T22:46:44.896503+00:00",
+          "checked_at": "2026-12-11T15:09:12.485127+00:00",
           "method": "public_rss",
-          "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+          "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-5-rutinas-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-10T22:46:50.608541+00:00",
+          "checked_at": "2026-12-11T15:09:21.272049+00:00",
           "method": "public_html",
-          "sha256": "321fb40c20d890c10e9f5f0eb25b0c19f84881ff69c403d2a5f4056410acf616",
+          "sha256": "a554610aed5c68deb67bcc0d47ef7d5001d819ac3915e5868792d198ee568079",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5066,7 +5125,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-10T22:45:56.013683+00:00",
+      "checked_at": "2026-12-11T15:08:37.652621+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5079,9 +5138,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-10T22:45:56.013683+00:00",
+          "checked_at": "2026-12-11T15:08:37.652621+00:00",
           "method": "public_html",
-          "sha256": "e49395f9e1204ad8234c91e3a7dd76c6264f8350ffc8ade0b8425d472bd4b831",
+          "sha256": "94dabb94edab09e97733472ea1042eaec4d1082b5d9f0b5a9e01b81b74e48466",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5335,6 +5394,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 277,
+      "source": "promotion_rss",
+      "started_at": "2026-12-11T15:09:06.004195+00:00",
+      "finished_at": "2026-12-11T15:09:27.277598+00:00",
+      "status": "ok",
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": 276,
+      "source": "usgs_education",
+      "started_at": "2026-12-11T15:08:25.285733+00:00",
+      "finished_at": "2026-12-11T15:09:06.001304+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 275,
       "source": "mgl_zero_products",
@@ -6218,24 +6295,6 @@
       "error": null
     },
     {
-      "id": 177,
-      "source": "kvik_samples",
-      "started_at": "2026-11-25T08:36:26.918812+00:00",
-      "finished_at": "2026-11-25T08:36:30.450258+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 176,
-      "source": "bemz_samples",
-      "started_at": "2026-11-25T08:36:19.916964+00:00",
-      "finished_at": "2026-11-25T08:36:26.915748+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6246,6 +6305,198 @@
     }
   ],
   "revisions": [
+    {
+      "id": 466,
+      "offer_id": "691ae9902d6ebfa6e21568b4",
+      "at": "2026-12-11T15:09:27.275844+00:00",
+      "payload": {
+        "id": "691ae9902d6ebfa6e21568b4",
+        "name": "Asevi · ambientadores para todo un año en cuatro aromas",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "pets",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+        "request_url": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-09T14:01:01+00:00",
+        "discovered_at": "2026-12-10T03:03:46.846763+00:00",
+        "checked_at": "2026-12-10T22:46:44.903830+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-10T22:46:44.903830+00:00",
+            "method": "public_rss",
+            "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/asevi-sortea-ambientadores-para-todo-un-ano-en-cuatro-aromas.html",
+            "checked_at": "2026-12-10T22:47:02.602879+00:00",
+            "method": "public_html",
+            "sha256": "87f7d53c51b82983fadc2ada3fe06188b5c04ea8b0bf9b3254949abb95abe169",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 465,
+      "offer_id": "27500e699992771f92f08718",
+      "at": "2026-12-11T15:09:27.275703+00:00",
+      "payload": {
+        "id": "27500e699992771f92f08718",
+        "name": "Deborah Milano · dos cajas VIP con 31 maquillajes",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+        "request_url": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-09T16:01:18+00:00",
+        "discovered_at": "2026-12-10T03:03:46.845851+00:00",
+        "checked_at": "2026-12-10T22:46:44.903086+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-10T22:46:44.903086+00:00",
+            "method": "public_rss",
+            "sha256": "2ab6844533a0db2abf87d68c9815fa5a86e52a6b0154a75a7412814607b40d3e",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/deborah-milano-sortea-dos-cajas-vip-con-31-maquillajes.html",
+            "checked_at": "2026-12-10T22:46:59.607224+00:00",
+            "method": "public_html",
+            "sha256": "f1812d0f61560ed89fe1284cbf226eefd846535a142963a364b4acad9aeca75c",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 464,
+      "offer_id": "2337d9e77ab1fd8e5011738e",
+      "at": "2026-12-11T15:09:27.272161+00:00",
+      "payload": {
+        "id": "2337d9e77ab1fd8e5011738e",
+        "name": "Maheso · la Air Fry PizzaGrill XL de Taurus",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+        "request_url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-11T12:04:57+00:00",
+        "discovered_at": "2026-12-11T15:09:12.483556+00:00",
+        "checked_at": "2026-12-11T15:09:12.483556+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-11T15:09:12.483556+00:00",
+            "method": "public_rss",
+            "sha256": "7cfe95ad88ca88e954b860005fbd1d8658e46d2e915de2a2ca700984e0803ebc",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+            "checked_at": "2026-12-11T15:09:15.636866+00:00",
+            "method": "public_html",
+            "sha256": "1599492df521fa09796aa6390b811872a77300ffccdd56d489f97c44ba8d41fa",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 463,
       "offer_id": "8ffa4e28c904213cd99606e6",
