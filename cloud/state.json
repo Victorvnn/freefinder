@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:38:07.077083+00:00",
-  "last_successful_scan": "2026-12-12T09:38:07.050933+00:00",
+  "generated_at": "2026-12-13T04:28:58.072184+00:00",
+  "last_successful_scan": "2026-12-13T04:28:58.036838+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -91,7 +91,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T20:01:58+00:00",
       "discovered_at": "2026-12-10T22:46:44.895415+00:00",
-      "checked_at": "2026-12-12T09:36:34.730281+00:00",
+      "checked_at": "2026-12-13T04:28:45.960975+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -104,17 +104,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-12T09:36:34.730281+00:00",
+          "checked_at": "2026-12-13T04:28:45.960975+00:00",
           "method": "public_rss",
-          "sha256": "4f975a6e2ec3413d56b19d3212cc5baf5dbea0b09c7a1dc79a47019294b44cfe",
+          "sha256": "fcc3a4061451ef2d5d363fccbd1502ee7788aae3ec1a7aedc3e539c8d1179860",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/la-carlotena-sortea-ipad-airpods-instax-mini-12-tostadora-smeg-y-cafetera-nespresso.html",
-          "checked_at": "2026-12-12T09:36:43.512140+00:00",
+          "checked_at": "2026-12-13T04:28:55.005643+00:00",
           "method": "public_html",
-          "sha256": "4f566c9211e966638ba32252b07fd2c69065734df5e3e99e78a186a368747f62",
+          "sha256": "1c4e6f98aa49093078d3acb5981353c6dfec4e53dc7133ef88a1210fd327901b",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -562,7 +562,7 @@
       "ends_at": null,
       "published_at": "2026-12-11T12:04:57+00:00",
       "discovered_at": "2026-12-11T15:09:12.483556+00:00",
-      "checked_at": "2026-12-12T09:36:34.729351+00:00",
+      "checked_at": "2026-12-13T04:28:45.959453+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -575,17 +575,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-12T09:36:34.729351+00:00",
+          "checked_at": "2026-12-13T04:28:45.959453+00:00",
           "method": "public_rss",
-          "sha256": "4f975a6e2ec3413d56b19d3212cc5baf5dbea0b09c7a1dc79a47019294b44cfe",
+          "sha256": "fcc3a4061451ef2d5d363fccbd1502ee7788aae3ec1a7aedc3e539c8d1179860",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
-          "checked_at": "2026-12-12T09:36:40.512307+00:00",
+          "checked_at": "2026-12-13T04:28:51.656515+00:00",
           "method": "public_html",
-          "sha256": "abe9d37f3a95ae9b4afdfe4798b4a8e5369f9ba6e79e5b50ca963aab2c734aed",
+          "sha256": "e08cf7727f063a6f7a08321d009c5c26abdb4f3c69726cb93bf4df32f1e8eed1",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -975,7 +975,7 @@
       "ends_at": null,
       "published_at": "2026-12-11T19:01:30+00:00",
       "discovered_at": "2026-12-12T09:36:34.728384+00:00",
-      "checked_at": "2026-12-12T09:36:34.728384+00:00",
+      "checked_at": "2026-12-13T04:28:45.957951+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -988,17 +988,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-12T09:36:34.728384+00:00",
+          "checked_at": "2026-12-13T04:28:45.957951+00:00",
           "method": "public_rss",
-          "sha256": "4f975a6e2ec3413d56b19d3212cc5baf5dbea0b09c7a1dc79a47019294b44cfe",
+          "sha256": "fcc3a4061451ef2d5d363fccbd1502ee7788aae3ec1a7aedc3e539c8d1179860",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/gastronosfera-y-coalla-sortean-2-cestas-gourmet-de-navidad.html",
-          "checked_at": "2026-12-12T09:36:37.516598+00:00",
+          "checked_at": "2026-12-13T04:28:49.016457+00:00",
           "method": "public_html",
-          "sha256": "458c7cfda100becb9e2e6eebdd336593d83a1e98d0ea2600b4887eb561384b36",
+          "sha256": "1d170f90ac6ec5a8d419819d9d0ac844cc6a8ed5b52756fe0ffb65e45f446307",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3438,7 +3438,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-11T15:08:34.779928+00:00",
+      "checked_at": "2026-12-13T04:28:08.050712+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3451,9 +3451,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-11T15:08:34.779928+00:00",
+          "checked_at": "2026-12-13T04:28:08.050712+00:00",
           "method": "public_html",
-          "sha256": "b37ccdd1652222b319f74b2b4d5e92568d9efded763b4e71fcd49328eda52f00",
+          "sha256": "ca78ec40108a071c4e0b828af26a0f02444ca499ddac0d32c6f9a4310745a1c4",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -3465,7 +3465,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -4783,7 +4783,7 @@
       "ends_at": null,
       "published_at": "2026-12-10T18:01:48+00:00",
       "discovered_at": "2026-12-10T22:46:44.896503+00:00",
-      "checked_at": "2026-12-12T09:36:34.730872+00:00",
+      "checked_at": "2026-12-13T04:28:45.961722+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4796,17 +4796,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-12T09:36:34.730872+00:00",
+          "checked_at": "2026-12-13T04:28:45.961722+00:00",
           "method": "public_rss",
-          "sha256": "4f975a6e2ec3413d56b19d3212cc5baf5dbea0b09c7a1dc79a47019294b44cfe",
+          "sha256": "fcc3a4061451ef2d5d363fccbd1502ee7788aae3ec1a7aedc3e539c8d1179860",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-5-rutinas-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-12T09:36:46.518621+00:00",
+          "checked_at": "2026-12-13T04:28:58.029838+00:00",
           "method": "public_html",
-          "sha256": "e6e2e8d5b888944df86ef8e09a035d770e9364d95510611901fd06459166c5d5",
+          "sha256": "f367873f651e74206d9b2bfc04a5b9559790850973b8a87b318209321c0eee93",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5184,7 +5184,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-11T15:08:37.652621+00:00",
+      "checked_at": "2026-12-13T04:28:10.991792+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5197,9 +5197,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-11T15:08:37.652621+00:00",
+          "checked_at": "2026-12-13T04:28:10.991792+00:00",
           "method": "public_html",
-          "sha256": "94dabb94edab09e97733472ea1042eaec4d1082b5d9f0b5a9e01b81b74e48466",
+          "sha256": "e5890950a77dfe043f82ca1d8ca424dcc41e04a629fcfb37cd968da2658c9ca5",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5211,7 +5211,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -5453,6 +5453,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 285,
+      "source": "promotion_rss",
+      "started_at": "2026-12-13T04:28:39.206277+00:00",
+      "finished_at": "2026-12-13T04:28:58.036838+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 284,
+      "source": "usgs_education",
+      "started_at": "2026-12-13T04:27:58.340104+00:00",
+      "finished_at": "2026-12-13T04:28:39.201576+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 283,
       "source": "mgl_zero_products",
@@ -6336,24 +6354,6 @@
       "error": null
     },
     {
-      "id": 185,
-      "source": "agrisera_posters",
-      "started_at": "2026-11-26T21:34:06.518886+00:00",
-      "finished_at": "2026-11-26T21:34:11.395793+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 184,
-      "source": "usgs_education",
-      "started_at": "2026-11-26T21:33:26.491846+00:00",
-      "finished_at": "2026-11-26T21:34:06.516483+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6364,6 +6364,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 481,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-13T04:28:39.196314+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-11T15:08:37.652621+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-11T15:08:37.652621+00:00",
+            "method": "public_html",
+            "sha256": "94dabb94edab09e97733472ea1042eaec4d1082b5d9f0b5a9e01b81b74e48466",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 480,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-13T04:28:39.194573+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-11T15:08:34.779928+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-11T15:08:34.779928+00:00",
+            "method": "public_html",
+            "sha256": "b37ccdd1652222b319f74b2b4d5e92568d9efded763b4e71fcd49328eda52f00",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 479,
       "offer_id": "77f50cffd8ef63386a278494",
