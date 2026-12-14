@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:41:28.226998+00:00",
-  "last_successful_scan": "2026-12-13T21:41:28.173338+00:00",
+  "generated_at": "2026-12-14T14:08:24.286727+00:00",
+  "last_successful_scan": "2026-12-14T14:08:24.260058+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -590,7 +590,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "252c62665f78e7d013f30d57",
@@ -975,7 +975,7 @@
       "ends_at": null,
       "published_at": "2026-12-11T19:01:30+00:00",
       "discovered_at": "2026-12-12T09:36:34.728384+00:00",
-      "checked_at": "2026-12-13T21:39:55.911763+00:00",
+      "checked_at": "2026-12-14T14:08:15.625127+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -988,17 +988,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-13T21:39:55.911763+00:00",
+          "checked_at": "2026-12-14T14:08:15.625127+00:00",
           "method": "public_rss",
-          "sha256": "24c6763536dbb6908f8a8e7e7861dd43b06c1ce4947924954fc6d72a0c2258f8",
+          "sha256": "824422cc71670085e84bcf2a2c12d0a022dd0d02c73794a72d8a6607b2fd33fb",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/gastronosfera-y-coalla-sortean-2-cestas-gourmet-de-navidad.html",
-          "checked_at": "2026-12-13T21:40:04.655763+00:00",
+          "checked_at": "2026-12-14T14:08:24.254292+00:00",
           "method": "public_html",
-          "sha256": "b53604f964fd0061126a9b754f56b792796938151e66afd3b65e9aa5ed4a4a89",
+          "sha256": "73eb27f02757e55adcac16211ec3563b7ea75ef7cd0937a4e8f99971e38d8fed",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1209,7 +1209,7 @@
       "ends_at": null,
       "published_at": "2026-12-13T08:01:30+00:00",
       "discovered_at": "2026-12-13T21:39:55.909773+00:00",
-      "checked_at": "2026-12-13T21:39:55.909773+00:00",
+      "checked_at": "2026-12-14T14:08:15.622645+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1222,17 +1222,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-13T21:39:55.909773+00:00",
+          "checked_at": "2026-12-14T14:08:15.622645+00:00",
           "method": "public_rss",
-          "sha256": "24c6763536dbb6908f8a8e7e7861dd43b06c1ce4947924954fc6d72a0c2258f8",
+          "sha256": "824422cc71670085e84bcf2a2c12d0a022dd0d02c73794a72d8a6607b2fd33fb",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/benefit-sortea-3-sets-navidenos-de-maquillaje.html",
-          "checked_at": "2026-12-13T21:40:01.651240+00:00",
+          "checked_at": "2026-12-14T14:08:21.620824+00:00",
           "method": "public_html",
-          "sha256": "b296f041c918c23c7e4c3a86fdb708a93fedfca0af83524e9181c59eaaaf9e37",
+          "sha256": "8d521d7a689d0e30208acd5528d52a2f77724e87cf90a61d33a14feabecf1036",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3497,7 +3497,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-13T21:39:04.647353+00:00",
+      "checked_at": "2026-12-14T14:07:37.640118+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3510,9 +3510,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-13T21:39:04.647353+00:00",
+          "checked_at": "2026-12-14T14:07:37.640118+00:00",
           "method": "public_html",
-          "sha256": "cd2b3387b8ebe427b16bf22f85f2936f5b229a7eb0e9dd782dd96f77ee8fdeb9",
+          "sha256": "49f732ca3a4e841d34781bd40d9d439481df05b7917d5d5217cac94ee49e4c00",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4901,7 +4901,7 @@
       "ends_at": null,
       "published_at": "2026-12-13T12:30:49+00:00",
       "discovered_at": "2026-12-13T21:39:55.909350+00:00",
-      "checked_at": "2026-12-13T21:39:55.909350+00:00",
+      "checked_at": "2026-12-14T14:08:15.622093+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4914,17 +4914,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-13T21:39:55.909350+00:00",
+          "checked_at": "2026-12-14T14:08:15.622093+00:00",
           "method": "public_rss",
-          "sha256": "24c6763536dbb6908f8a8e7e7861dd43b06c1ce4947924954fc6d72a0c2258f8",
+          "sha256": "824422cc71670085e84bcf2a2c12d0a022dd0d02c73794a72d8a6607b2fd33fb",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/la-espanola-sortea-una-cesta-de-navidad-con-otras-5-marcas.html",
-          "checked_at": "2026-12-13T21:39:58.655086+00:00",
+          "checked_at": "2026-12-14T14:08:18.253912+00:00",
           "method": "public_html",
-          "sha256": "38d76a843715a599d54e442d82a71bfe379067cd9a76036e793a88cce5c284a4",
+          "sha256": "b1a5350c624c293b952070afc370c928b72a7092fb41fa4a6b570e57a95284c8",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5302,7 +5302,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-13T21:39:07.676230+00:00",
+      "checked_at": "2026-12-14T14:07:40.793927+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5315,9 +5315,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-13T21:39:07.676230+00:00",
+          "checked_at": "2026-12-14T14:07:40.793927+00:00",
           "method": "public_html",
-          "sha256": "d519287d268f6350f5bf0d336977b8f4e84cd7095e239dc7d54a45c47192f850",
+          "sha256": "503c1d9cf74e0c41454240da74a55a7897bf5239cf8a0f44c8fc0b5281eedaa0",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5571,6 +5571,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 293,
+      "source": "promotion_rss",
+      "started_at": "2026-12-14T14:08:08.791717+00:00",
+      "finished_at": "2026-12-14T14:08:24.260058+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 292,
+      "source": "usgs_education",
+      "started_at": "2026-12-14T14:07:27.993145+00:00",
+      "finished_at": "2026-12-14T14:08:08.788325+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 291,
       "source": "mgl_zero_products",
@@ -6454,24 +6472,6 @@
       "error": null
     },
     {
-      "id": 193,
-      "source": "promotion_rss",
-      "started_at": "2026-11-27T21:18:31.677010+00:00",
-      "finished_at": "2026-11-27T21:18:38.495612+00:00",
-      "status": "ok",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": 192,
-      "source": "usgs_education",
-      "started_at": "2026-11-27T21:17:51.059946+00:00",
-      "finished_at": "2026-11-27T21:18:31.673094+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6482,6 +6482,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 494,
+      "offer_id": "2337d9e77ab1fd8e5011738e",
+      "at": "2026-12-14T14:08:24.258001+00:00",
+      "payload": {
+        "id": "2337d9e77ab1fd8e5011738e",
+        "name": "Maheso · la Air Fry PizzaGrill XL de Taurus",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+        "request_url": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-11T12:04:57+00:00",
+        "discovered_at": "2026-12-11T15:09:12.483556+00:00",
+        "checked_at": "2026-12-13T21:39:55.912487+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-13T21:39:55.912487+00:00",
+            "method": "public_rss",
+            "sha256": "24c6763536dbb6908f8a8e7e7861dd43b06c1ce4947924954fc6d72a0c2258f8",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/maheso-sortea-la-air-fry-pizzagrill-xl-de-taurus.html",
+            "checked_at": "2026-12-13T21:40:07.655310+00:00",
+            "method": "public_html",
+            "sha256": "5652edfa73008e709ab55c264ee474e58b9683ef410866b7ce9de75674929a76",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 493,
       "offer_id": "d98c851d538651cfa9c08ba9",
