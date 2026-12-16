@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T13:59:48.089045+00:00",
-  "last_successful_scan": "2026-12-15T13:59:48.054338+00:00",
+  "generated_at": "2026-12-16T08:36:13.416161+00:00",
+  "last_successful_scan": "2026-12-16T08:36:13.390979+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -2294,6 +2294,65 @@
       "source_status": "missing"
     },
     {
+      "id": "693bd095b10b37b699b36ef9",
+      "name": "Lendan Cosmetics · su pack de lanzamientos 2026",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+      "request_url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-15T19:20:34+00:00",
+      "discovered_at": "2026-12-16T08:36:01.728769+00:00",
+      "checked_at": "2026-12-16T08:36:01.728769+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-16T08:36:01.728769+00:00",
+          "method": "public_rss",
+          "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+          "checked_at": "2026-12-16T08:36:04.381809+00:00",
+          "method": "public_html",
+          "sha256": "517fbed663e8ee807a5e0d82d7e5abdcb724eade4d7aa141508bfb0823143d66",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "70ca1e5cd2e38213cca0a921",
       "name": "PromoFarma · un calendario de Adviento de 300 €",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -3499,7 +3558,7 @@
       "ends_at": null,
       "published_at": "2026-12-14T19:01:24+00:00",
       "discovered_at": "2026-12-15T13:58:21.613208+00:00",
-      "checked_at": "2026-12-15T13:58:21.613208+00:00",
+      "checked_at": "2026-12-16T08:36:01.731898+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -3512,17 +3571,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-15T13:58:21.613208+00:00",
+          "checked_at": "2026-12-16T08:36:01.731898+00:00",
           "method": "public_rss",
-          "sha256": "05d990970b5b93c46f4584ad9101efdb70862491014f28358a653ce026897b2a",
+          "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/erborian-sortea-una-rutina-completa-y-un-bolso-de-olivia-mareque.html",
-          "checked_at": "2026-12-15T13:58:24.320178+00:00",
+          "checked_at": "2026-12-16T08:36:10.384065+00:00",
           "method": "public_html",
-          "sha256": "9c7c36c137005f17195eb8c418ea2152c10f9c37d2ab6ad36ce381eb0878e53d",
+          "sha256": "4c70fd1d9fbf8521a83ec5c61d3bd9a44ca7665c0b4e6f67dbfb018f057706aa",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3556,7 +3615,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-15T13:57:29.222174+00:00",
+      "checked_at": "2026-12-16T08:35:24.205674+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3569,9 +3628,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-15T13:57:29.222174+00:00",
+          "checked_at": "2026-12-16T08:35:24.205674+00:00",
           "method": "public_html",
-          "sha256": "db4761c9dc4772566cec3985a7ef80d27deb06423513b7f2e0d34b79f6151c77",
+          "sha256": "0907d18a1501354547539cafb49722b9cb2efb722787be08928a32343aa70c4f",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4766,6 +4825,65 @@
       "source_status": "current"
     },
     {
+      "id": "cb631e579d5935387e5e8c01",
+      "name": "El Mueble e IKEA · 2.500 € para un proyecto de decoración",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "home",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+      "request_url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-15T18:34:41+00:00",
+      "discovered_at": "2026-12-16T08:36:01.729480+00:00",
+      "checked_at": "2026-12-16T08:36:01.729480+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-16T08:36:01.729480+00:00",
+          "method": "public_rss",
+          "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+          "checked_at": "2026-12-16T08:36:07.379008+00:00",
+          "method": "public_html",
+          "sha256": "93494c89dc465ebc102aa1b4f2705680d8b208e331002639ea293670f9efbc17",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "cc62023f81087daf1f42b431",
       "name": "Muestras de color Mano",
       "description": "Muestras físicas de color anunciadas gratuitamente para recibir en casa. Solicitud y existencias sin comprobar.",
@@ -5361,7 +5479,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-15T13:57:32.371202+00:00",
+      "checked_at": "2026-12-16T08:35:27.017659+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5374,9 +5492,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-15T13:57:32.371202+00:00",
+          "checked_at": "2026-12-16T08:35:27.017659+00:00",
           "method": "public_html",
-          "sha256": "af8e386cb95238d3f7be24fb286a66076e4d16decf62a5d87a5e3c246a9c4115",
+          "sha256": "d96fb90fff68155276cad19672bb7d2b45e37759b80c209ac7005f002a6b3bff",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5422,7 +5540,7 @@
       "ends_at": null,
       "published_at": "2026-12-14T14:01:01+00:00",
       "discovered_at": "2026-12-15T13:58:21.615294+00:00",
-      "checked_at": "2026-12-15T13:58:21.615294+00:00",
+      "checked_at": "2026-12-16T08:36:01.733366+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5435,17 +5553,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-15T13:58:21.615294+00:00",
+          "checked_at": "2026-12-16T08:36:01.733366+00:00",
           "method": "public_rss",
-          "sha256": "05d990970b5b93c46f4584ad9101efdb70862491014f28358a653ce026897b2a",
+          "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/hola-sortea-170-packs-de-maquillaje-max-factor.html",
-          "checked_at": "2026-12-15T13:58:27.315072+00:00",
+          "checked_at": "2026-12-16T08:36:13.384902+00:00",
           "method": "public_html",
-          "sha256": "1af561c9907748dbe379c6ddb27902da0b95d69dbdda142cb46003a9e3a62f2b",
+          "sha256": "eab32cfd13b80e88df141e38ed451e54bce3f635f0a909f444f74af2ca3a0a34",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5689,6 +5807,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 301,
+      "source": "promotion_rss",
+      "started_at": "2026-12-16T08:35:54.977558+00:00",
+      "finished_at": "2026-12-16T08:36:13.390979+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 300,
+      "source": "usgs_education",
+      "started_at": "2026-12-16T08:35:14.846568+00:00",
+      "finished_at": "2026-12-16T08:35:54.973823+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 299,
       "source": "mgl_zero_products",
@@ -6572,24 +6708,6 @@
       "error": null
     },
     {
-      "id": 201,
-      "source": "promotion_rss",
-      "started_at": "2026-11-28T20:04:52.870993+00:00",
-      "finished_at": "2026-11-28T20:05:02.150479+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 200,
-      "source": "usgs_education",
-      "started_at": "2026-11-28T20:04:12.326168+00:00",
-      "finished_at": "2026-11-28T20:04:52.863359+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6600,6 +6718,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 509,
+      "offer_id": "cb631e579d5935387e5e8c01",
+      "at": "2026-12-16T08:36:13.386977+00:00",
+      "payload": {
+        "id": "cb631e579d5935387e5e8c01",
+        "name": "El Mueble e IKEA · 2.500 € para un proyecto de decoración",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "home",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+        "request_url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-15T18:34:41+00:00",
+        "discovered_at": "2026-12-16T08:36:01.729480+00:00",
+        "checked_at": "2026-12-16T08:36:01.729480+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-16T08:36:01.729480+00:00",
+            "method": "public_rss",
+            "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+            "checked_at": "2026-12-16T08:36:07.379008+00:00",
+            "method": "public_html",
+            "sha256": "93494c89dc465ebc102aa1b4f2705680d8b208e331002639ea293670f9efbc17",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 508,
+      "offer_id": "693bd095b10b37b699b36ef9",
+      "at": "2026-12-16T08:36:13.385792+00:00",
+      "payload": {
+        "id": "693bd095b10b37b699b36ef9",
+        "name": "Lendan Cosmetics · su pack de lanzamientos 2026",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+        "request_url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-15T19:20:34+00:00",
+        "discovered_at": "2026-12-16T08:36:01.728769+00:00",
+        "checked_at": "2026-12-16T08:36:01.728769+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-16T08:36:01.728769+00:00",
+            "method": "public_rss",
+            "sha256": "5e48d46fa54b6884bb3b288ffc94e05f5140e6b3819f22f53f3eb970a62e7070",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+            "checked_at": "2026-12-16T08:36:04.381809+00:00",
+            "method": "public_html",
+            "sha256": "517fbed663e8ee807a5e0d82d7e5abdcb724eade4d7aa141508bfb0823143d66",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 507,
       "offer_id": "dc15b65ad81e2b0b26d18760",
