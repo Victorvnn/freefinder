@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:08:40.936253+00:00",
-  "last_successful_scan": "2026-12-17T13:08:40.903921+00:00",
+  "generated_at": "2026-12-17T22:09:00.623124+00:00",
+  "last_successful_scan": "2026-12-17T22:09:00.542575+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -208,7 +208,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -221,17 +221,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-12-17T08:01:48+00:00",
       "discovered_at": "2026-12-17T13:08:26.293681+00:00",
-      "checked_at": "2026-12-17T13:08:26.293681+00:00",
+      "checked_at": "2026-12-17T22:07:27.723376+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,17 +516,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T13:08:26.293681+00:00",
+          "checked_at": "2026-12-17T22:07:27.723376+00:00",
           "method": "public_rss",
-          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
-          "checked_at": "2026-12-17T13:08:28.888664+00:00",
+          "checked_at": "2026-12-17T22:07:36.412698+00:00",
           "method": "public_html",
-          "sha256": "46e228ef07cdb6e63413c2da707a6267f29c9041979d779b225f740faaf081cc",
+          "sha256": "f7d69c771ba9f9797a3c24d982313e084641a0d0fdf0d73796c966693a243e80",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -770,6 +770,65 @@
       "source_status": "missing"
     },
     {
+      "id": "2bb5c2ae2f143e9e8cd42eb7",
+      "name": "Bezoya · un jersey navideño bordado a mano: pieza única",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+      "request_url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-17T16:01:25+00:00",
+      "discovered_at": "2026-12-17T22:07:27.720887+00:00",
+      "checked_at": "2026-12-17T22:07:27.720887+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-17T22:07:27.720887+00:00",
+          "method": "public_rss",
+          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+          "checked_at": "2026-12-17T22:07:30.406203+00:00",
+          "method": "public_html",
+          "sha256": "dd6e45de674ce8622fa4be547b55d94868584e133ac2935175167c9b63c08315",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "2c289469c8ecf4e1eb6a7db7",
       "name": "Chocolates Valor · 52 productos: un año de chocolate",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -857,7 +916,7 @@
       "ends_at": null,
       "published_at": "2026-12-16T15:01:43+00:00",
       "discovered_at": "2026-12-16T21:06:11.196048+00:00",
-      "checked_at": "2026-12-17T13:08:26.295479+00:00",
+      "checked_at": "2026-12-17T22:07:27.726217+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -870,17 +929,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T13:08:26.295479+00:00",
+          "checked_at": "2026-12-17T22:07:27.726217+00:00",
           "method": "public_rss",
-          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
-          "checked_at": "2026-12-17T13:08:31.894489+00:00",
+          "checked_at": "2026-12-17T22:07:39.792507+00:00",
           "method": "public_html",
-          "sha256": "60fbc6524da98b3ed78a89c44cfa86f864fe8a8b5d43a1cf180764c1f00f7db9",
+          "sha256": "42530aa928fff33bfc30edbf44c2e3476d082381932c4ae30429fa8405cd870f",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1004,6 +1063,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "33c9edaef76bda92f3bba6b1",
+      "name": "Caudalie · su cofre Best-sellers Luminosidad para 2 ganadores",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+      "request_url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-17T15:00:48+00:00",
+      "discovered_at": "2026-12-17T22:07:27.721739+00:00",
+      "checked_at": "2026-12-17T22:07:27.721739+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-17T22:07:27.721739+00:00",
+          "method": "public_rss",
+          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+          "checked_at": "2026-12-17T22:07:33.407494+00:00",
+          "method": "public_html",
+          "sha256": "616a92e3ac36bed219985bd98c867ce37808d6f1c9d2b4bc2465cc7f5c1c8e9f",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "3430b3913f804bf5d45633b0",
@@ -1210,7 +1328,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1223,17 +1341,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -1268,7 +1386,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1281,17 +1399,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -1385,7 +1503,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1398,17 +1516,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -1561,7 +1679,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1574,17 +1692,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -1619,7 +1737,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1632,17 +1750,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -1678,7 +1796,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:58:56.670841+00:00",
-      "checked_at": "2026-12-16T21:07:23.629243+00:00",
+      "checked_at": "2026-12-17T22:08:40.394668+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1689,17 +1807,17 @@
         {
           "field": "price_stock",
           "source": "https://mgl-southasian.com/product/gospel-coin-gujarati/",
-          "checked_at": "2026-12-16T21:07:23.629243+00:00",
+          "checked_at": "2026-12-17T22:08:40.394668+00:00",
           "method": "public_html",
-          "sha256": "a0ac9a4bbcdeec2a9efab7112ade3cdab6e6c55fc8c47187dc50dd18bf7295e8",
+          "sha256": "d66a61f3890f35c04749e1562417b3fbf8759b2bf648f00de034db73a5930cff",
           "note": "Complete physical outreach coin, zero numeric price, in-stock marker and order action observed."
         },
         {
           "field": "conditions",
           "source": "https://mgl-southasian.com/product-category/free-products/",
-          "checked_at": "2026-12-16T21:07:23.629243+00:00",
+          "checked_at": "2026-12-17T22:08:40.394668+00:00",
           "method": "public_html",
-          "sha256": "760be4343fd2726b50fe242d50369972e66bd3b65aa1ce50925dca033121175e",
+          "sha256": "c5563c60a9cff8cf5dd82c7d8086b9304d484c5544bb9406b2d1833417ae025f",
           "note": "Free grant catalog: quantities may be limited and intended-use explanation requested. No shipping promise."
         }
       ],
@@ -1735,7 +1853,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1746,9 +1864,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -1853,7 +1971,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:59:16.650491+00:00",
-      "checked_at": "2026-12-16T21:07:43.645074+00:00",
+      "checked_at": "2026-12-17T22:09:00.537257+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1864,17 +1982,17 @@
         {
           "field": "price_stock",
           "source": "https://mgl-southasian.com/product/gospel-coin-hungarian/",
-          "checked_at": "2026-12-16T21:07:43.645074+00:00",
+          "checked_at": "2026-12-17T22:09:00.537257+00:00",
           "method": "public_html",
-          "sha256": "5291fd682e6e7a6b6c5d361de95072aa56b94aeec2e47b084136de1f2128d5bb",
+          "sha256": "3f3431fdad392ed070b351d07268e5bac4a532d11acc7607e5fcbe05a7fe1ec0",
           "note": "Complete physical outreach coin, zero numeric price, in-stock marker and order action observed."
         },
         {
           "field": "conditions",
           "source": "https://mgl-southasian.com/product-category/free-products/",
-          "checked_at": "2026-12-16T21:07:43.645074+00:00",
+          "checked_at": "2026-12-17T22:09:00.537257+00:00",
           "method": "public_html",
-          "sha256": "760be4343fd2726b50fe242d50369972e66bd3b65aa1ce50925dca033121175e",
+          "sha256": "c5563c60a9cff8cf5dd82c7d8086b9304d484c5544bb9406b2d1833417ae025f",
           "note": "Free grant catalog: quantities may be limited and intended-use explanation requested. No shipping promise."
         }
       ],
@@ -1968,7 +2086,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -1981,17 +2099,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -2027,7 +2145,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -2038,9 +2156,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -2173,7 +2291,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "5e6e41ae5be323dcff13ba9b",
@@ -2322,7 +2440,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -2333,9 +2451,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -2527,7 +2645,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "70ca1e5cd2e38213cca0a921",
@@ -2852,7 +2970,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -2865,17 +2983,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -2969,7 +3087,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -2982,17 +3100,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -3440,7 +3558,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -3453,17 +3571,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -3499,7 +3617,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -3510,9 +3628,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -3617,7 +3735,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -3628,9 +3746,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -3676,7 +3794,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -3687,9 +3805,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -3792,7 +3910,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-17T13:07:48.453875+00:00",
+      "checked_at": "2026-12-17T22:06:35.335723+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3805,9 +3923,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-17T13:07:48.453875+00:00",
+          "checked_at": "2026-12-17T22:06:35.335723+00:00",
           "method": "public_html",
-          "sha256": "b4e11e78c4efe87bf94724f84e146cb2744855a2ad66ba4ef5fd72fc4af20784",
+          "sha256": "f0b2cbe4e758d485e5d86440298342349dc17219e8461912e937ff0e09ed3fd0",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4738,7 +4856,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:58:36.636901+00:00",
-      "checked_at": "2026-12-16T21:07:03.577062+00:00",
+      "checked_at": "2026-12-17T22:08:20.420025+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -4749,17 +4867,17 @@
         {
           "field": "price_stock",
           "source": "https://mgl-southasian.com/product/gospel-coin-greek/",
-          "checked_at": "2026-12-16T21:07:03.577062+00:00",
+          "checked_at": "2026-12-17T22:08:20.420025+00:00",
           "method": "public_html",
-          "sha256": "00f4679385123880bbc43e31ef8b4e2f2294af1c4ca764986921f2dbd2e3f34c",
+          "sha256": "d89c331e7bc4f868a1178ef6801e5a10e746d8233038eea214bc7ba7572173ba",
           "note": "Complete physical outreach coin, zero numeric price, in-stock marker and order action observed."
         },
         {
           "field": "conditions",
           "source": "https://mgl-southasian.com/product-category/free-products/",
-          "checked_at": "2026-12-16T21:07:03.577062+00:00",
+          "checked_at": "2026-12-17T22:08:20.420025+00:00",
           "method": "public_html",
-          "sha256": "760be4343fd2726b50fe242d50369972e66bd3b65aa1ce50925dca033121175e",
+          "sha256": "c5563c60a9cff8cf5dd82c7d8086b9304d484c5544bb9406b2d1833417ae025f",
           "note": "Free grant catalog: quantities may be limited and intended-use explanation requested. No shipping promise."
         }
       ],
@@ -4913,7 +5031,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -4924,9 +5042,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -4971,7 +5089,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -4984,17 +5102,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -5058,7 +5176,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "cc62023f81087daf1f42b431",
@@ -5088,7 +5206,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:28.441015+00:00",
-      "checked_at": "2026-12-16T21:06:04.266810+00:00",
+      "checked_at": "2026-12-17T22:07:21.006175+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -5099,9 +5217,9 @@
         {
           "field": "conditions",
           "source": "https://www.kvik.es/",
-          "checked_at": "2026-12-16T21:06:04.266810+00:00",
+          "checked_at": "2026-12-17T22:07:21.006175+00:00",
           "method": "public_html",
-          "sha256": "df3814867b7c4b908f0e8aa41ecdcd3e82ed8d20a0c991948db6fb1bc72824db",
+          "sha256": "9447f56e64486d0903ac16b988b3e675bf5320e5bb320e4ecf879125847e44cb",
           "note": "Matched named physical colour samples, free claim, home delivery and request card; no form submitted."
         }
       ],
@@ -5314,7 +5432,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -5325,9 +5443,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         },
         {
@@ -5491,7 +5609,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:51:27.457044+00:00",
-      "checked_at": "2026-12-16T21:05:53.569050+00:00",
+      "checked_at": "2026-12-17T22:07:10.750179+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -5502,9 +5620,9 @@
         {
           "field": "conditions",
           "source": "https://www.agrisera.com/en/info/educational-posters.html",
-          "checked_at": "2026-12-16T21:05:53.569050+00:00",
+          "checked_at": "2026-12-17T22:07:10.750179+00:00",
           "method": "public_html",
-          "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+          "sha256": "8a0b100ce0d6104c3125e49871725c72e79caaa19f3ebfbed480547bd8e4eef0",
           "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
         }
       ],
@@ -5656,7 +5774,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-17T13:07:51.228928+00:00",
+      "checked_at": "2026-12-17T22:06:38.507877+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5669,9 +5787,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-17T13:07:51.228928+00:00",
+          "checked_at": "2026-12-17T22:06:38.507877+00:00",
           "method": "public_html",
-          "sha256": "00be299fb03307934f0186a2f8a42629e5aebfb1fbe9a06143d63c73c589b7b7",
+          "sha256": "c47f1d7bfb7c1f07d1f348474b50615510e246b0e55d243dca0efb73acefba33",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5834,7 +5952,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-02T07:57:24.989908+00:00",
-      "checked_at": "2026-12-16T21:06:00.677402+00:00",
+      "checked_at": "2026-12-17T22:07:17.554374+00:00",
       "status": "conditional",
       "purchase_required": false,
       "keepable": true,
@@ -5847,17 +5965,17 @@
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/fabrics",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "f56fc5836a0d0ffd583e2ca3dfa9d850fc42bf42d98a7520d9c989eb573d3e0b",
+          "sha256": "5cdc13a6e3135ddab2ca210efe1920c46c39464ef8fb68bd97a12364a57655bf",
           "note": "Individual catalog cards advertise a free physical fabric sample; stock and request not tested."
         },
         {
           "field": "conditions",
           "source": "https://bemz.com/es-es/information/terminos-y-condiciones",
-          "checked_at": "2026-12-16T21:06:00.677402+00:00",
+          "checked_at": "2026-12-17T22:07:17.554374+00:00",
           "method": "public_html",
-          "sha256": "6afd4c548818ae8a5067efa949348c1b96dc712e9f6cd05d4fdd7ba1a1a514ad",
+          "sha256": "a901b7b4ef01713a115c8c809f5215d223da15b9fcc5df4d6362e8486fe13ce4",
           "note": "Terms allow three samples without charge; catalog advertises five. Personal noncommercial metadata use only."
         }
       ],
@@ -5984,6 +6102,60 @@
     }
   ],
   "runs": [
+    {
+      "id": 317,
+      "source": "mgl_zero_products",
+      "started_at": "2026-12-17T22:07:39.805303+00:00",
+      "finished_at": "2026-12-17T22:09:00.542575+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 316,
+      "source": "promotion_rss",
+      "started_at": "2026-12-17T22:07:21.013681+00:00",
+      "finished_at": "2026-12-17T22:07:39.802163+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 315,
+      "source": "kvik_samples",
+      "started_at": "2026-12-17T22:07:17.578905+00:00",
+      "finished_at": "2026-12-17T22:07:21.011459+00:00",
+      "status": "ok",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": 314,
+      "source": "bemz_samples",
+      "started_at": "2026-12-17T22:07:10.904529+00:00",
+      "finished_at": "2026-12-17T22:07:17.576547+00:00",
+      "status": "ok",
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": 313,
+      "source": "agrisera_posters",
+      "started_at": "2026-12-17T22:07:06.193677+00:00",
+      "finished_at": "2026-12-17T22:07:10.901533+00:00",
+      "status": "ok",
+      "count": 9,
+      "error": null
+    },
+    {
+      "id": 312,
+      "source": "usgs_education",
+      "started_at": "2026-12-17T22:06:25.634067+00:00",
+      "finished_at": "2026-12-17T22:07:06.190126+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 311,
       "source": "promotion_rss",
@@ -6831,60 +7003,6 @@
       "error": null
     },
     {
-      "id": 217,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-01T02:06:55.146272+00:00",
-      "finished_at": "2026-12-01T02:08:15.984644+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 216,
-      "source": "promotion_rss",
-      "started_at": "2026-12-01T02:06:42.870800+00:00",
-      "finished_at": "2026-12-01T02:06:55.143633+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": 215,
-      "source": "kvik_samples",
-      "started_at": "2026-12-01T02:06:39.491820+00:00",
-      "finished_at": "2026-12-01T02:06:42.868648+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 214,
-      "source": "bemz_samples",
-      "started_at": "2026-12-01T02:06:32.923597+00:00",
-      "finished_at": "2026-12-01T02:06:39.489409+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
-      "id": 213,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-01T02:06:29.000360+00:00",
-      "finished_at": "2026-12-01T02:06:32.920673+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 212,
-      "source": "usgs_education",
-      "started_at": "2026-12-01T02:05:48.499853+00:00",
-      "finished_at": "2026-12-01T02:06:28.997748+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6895,6 +7013,838 @@
     }
   ],
   "revisions": [
+    {
+      "id": 535,
+      "offer_id": "cb631e579d5935387e5e8c01",
+      "at": "2026-12-17T22:07:39.799538+00:00",
+      "payload": {
+        "id": "cb631e579d5935387e5e8c01",
+        "name": "El Mueble e IKEA · 2.500 € para un proyecto de decoración",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "home",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+        "request_url": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-15T18:34:41+00:00",
+        "discovered_at": "2026-12-16T08:36:01.729480+00:00",
+        "checked_at": "2026-12-17T13:08:26.297541+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T13:08:26.297541+00:00",
+            "method": "public_rss",
+            "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
+            "checked_at": "2026-12-17T13:08:40.896253+00:00",
+            "method": "public_html",
+            "sha256": "c5e63f10db72c65a980da3e33357efd3ae916fdfb8f4a4068c23ded3d6ed6336",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 534,
+      "offer_id": "693bd095b10b37b699b36ef9",
+      "at": "2026-12-17T22:07:39.799028+00:00",
+      "payload": {
+        "id": "693bd095b10b37b699b36ef9",
+        "name": "Lendan Cosmetics · su pack de lanzamientos 2026",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+        "request_url": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-15T19:20:34+00:00",
+        "discovered_at": "2026-12-16T08:36:01.728769+00:00",
+        "checked_at": "2026-12-17T13:08:26.296947+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T13:08:26.296947+00:00",
+            "method": "public_rss",
+            "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
+            "checked_at": "2026-12-17T13:08:37.887981+00:00",
+            "method": "public_html",
+            "sha256": "8289b5121631baf35a04370ba14e93d8f14f8793ded7f29a0dd901f498d976a7",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 533,
+      "offer_id": "5c008674bfc7b41194cc7808",
+      "at": "2026-12-17T22:07:39.798882+00:00",
+      "payload": {
+        "id": "5c008674bfc7b41194cc7808",
+        "name": "ALDI · cuatro freidoras de aire de cristal Ambiano",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/aldi-sortea-cuatro-freidoras-de-aire-de-cristal-ambiano.html",
+        "request_url": "https://regalosymuestrasgratis.com/aldi-sortea-cuatro-freidoras-de-aire-de-cristal-ambiano.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-16T12:10:28+00:00",
+        "discovered_at": "2026-12-16T21:06:11.196517+00:00",
+        "checked_at": "2026-12-17T13:08:26.295897+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T13:08:26.295897+00:00",
+            "method": "public_rss",
+            "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/aldi-sortea-cuatro-freidoras-de-aire-de-cristal-ambiano.html",
+            "checked_at": "2026-12-17T13:08:34.888126+00:00",
+            "method": "public_html",
+            "sha256": "71ff0b3126aaac8698ef7810550e36e8265223cbd081ccdacce65772f9d286fc",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 532,
+      "offer_id": "33c9edaef76bda92f3bba6b1",
+      "at": "2026-12-17T22:07:39.794541+00:00",
+      "payload": {
+        "id": "33c9edaef76bda92f3bba6b1",
+        "name": "Caudalie · su cofre Best-sellers Luminosidad para 2 ganadores",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+        "request_url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-17T15:00:48+00:00",
+        "discovered_at": "2026-12-17T22:07:27.721739+00:00",
+        "checked_at": "2026-12-17T22:07:27.721739+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T22:07:27.721739+00:00",
+            "method": "public_rss",
+            "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+            "checked_at": "2026-12-17T22:07:33.407494+00:00",
+            "method": "public_html",
+            "sha256": "616a92e3ac36bed219985bd98c867ce37808d6f1c9d2b4bc2465cc7f5c1c8e9f",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 531,
+      "offer_id": "2bb5c2ae2f143e9e8cd42eb7",
+      "at": "2026-12-17T22:07:39.793398+00:00",
+      "payload": {
+        "id": "2bb5c2ae2f143e9e8cd42eb7",
+        "name": "Bezoya · un jersey navideño bordado a mano: pieza única",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+        "request_url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-17T16:01:25+00:00",
+        "discovered_at": "2026-12-17T22:07:27.720887+00:00",
+        "checked_at": "2026-12-17T22:07:27.720887+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T22:07:27.720887+00:00",
+            "method": "public_rss",
+            "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+            "checked_at": "2026-12-17T22:07:30.406203+00:00",
+            "method": "public_html",
+            "sha256": "dd6e45de674ce8622fa4be547b55d94868584e133ac2935175167c9b63c08315",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 530,
+      "offer_id": "64b0c07a88cb37781ad9e05a",
+      "at": "2026-12-17T22:07:10.898542+00:00",
+      "payload": {
+        "id": "64b0c07a88cb37781ad9e05a",
+        "name": "Poster 9: Western Blotting",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-9-Western-blotting-updated-2025-05.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-9-Western-blotting-updated-2025-05.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/29086685",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Joanna Porankiewicz-Asplund · Dmitry Shevela · Agrisera · 10.6084/m9.figshare.29086685.v1",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 529,
+      "offer_id": "974086a3774f136218119eb0",
+      "at": "2026-12-17T22:07:10.897413+00:00",
+      "payload": {
+        "id": "974086a3774f136218119eb0",
+        "name": "Poster 7: Plant Argonautes",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-7-Plant-Argonautes-Protein-Effectors-of-Small-RNAs.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-7-Plant-Argonautes-Protein-Effectors-of-Small-RNAs.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/24006819",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Blake C. Meyers · Junpeng Zhan · Dmitry Shevela · Nicolas Bologna · Rebecca Mosher · Agrisera · 10.6084/m9.figshare.24006819.v1",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 528,
+      "offer_id": "e022cc3114e2f2be5dfcb045",
+      "at": "2026-12-17T22:07:10.896722+00:00",
+      "payload": {
+        "id": "e022cc3114e2f2be5dfcb045",
+        "name": "Poster 6: Plant small RNAs",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-6-Plant-Small-RNAs-Biogenesis-and-Functions.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-6-Plant-Small-RNAs-Biogenesis-and-Functions.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/21186073",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Blake C. Meyers · Junpeng Zhan · Dmitry Shevela · R. Keith Slotkin · Agrisera · 10.6084/m9.figshare.21186073.v1",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 527,
+      "offer_id": "c33a5b95831d841c23614c82",
+      "at": "2026-12-17T22:07:10.896031+00:00",
+      "payload": {
+        "id": "c33a5b95831d841c23614c82",
+        "name": "Poster 5: Photosystem II",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-5-Photosystem-II-Enzyme-That-Gives-Us-Molecular-Oxygen-updated-2024-12.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-5-Photosystem-II-Enzyme-That-Gives-Us-Molecular-Oxygen-updated-2024-12.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/14802924",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Dmitry Shevela · Jan F. Kern · John Whitmarsh · Johannes Messinger · Govindjee Govindjee · Agrisera · 10.6084/m9.figshare.14802924.v3",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 526,
+      "offer_id": "9b59fe1140da173ba5916094",
+      "at": "2026-12-17T22:07:10.895353+00:00",
+      "payload": {
+        "id": "9b59fe1140da173ba5916094",
+        "name": "Poster 4: Rubisco",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-4-Rubisco-An-Enzyme-of-Global-Importance-updated-2024-12.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-4-Rubisco-An-Enzyme-of-Global-Importance-updated-2024-12.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/24061755",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Dmitry Shevela · Manajit Hayer-Hartl · Inger Andersson · Govindjee Govindjee · Agrisera · 10.6084/m9.figshare.24061755.v2",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 525,
+      "offer_id": "571705d4ccdd2353115c3251",
+      "at": "2026-12-17T22:07:10.894615+00:00",
+      "payload": {
+        "id": "571705d4ccdd2353115c3251",
+        "name": "Poster 3: Photosynthesis and Respiration",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-3-Photosynthesis-and-Respiration-updated-2024-12.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-3-Photosynthesis-and-Respiration-updated-2024-12.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/14794281",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Dmitry Shevela · Govindjee Govindjee · Agrisera · 10.6084/m9.figshare.14794281.v6",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 524,
+      "offer_id": "9a0ff7004dac2b767d8f1024",
+      "at": "2026-12-17T22:07:10.893883+00:00",
+      "payload": {
+        "id": "9a0ff7004dac2b767d8f1024",
+        "name": "Poster 2: Z-Scheme",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-2-Z-Scheme-of-Electron-Transport-in-Photosynthesis-updated-2024-12.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-2-Z-Scheme-of-Electron-Transport-in-Photosynthesis-updated-2024-12.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/24045549",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Dmitry Shevela · Lars Olof Björn · Govindjee Govindjee · Agrisera · 10.6084/m9.figshare.24045549.v3",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": 523,
+      "offer_id": "486c5e566bdc71f122e1c62b",
+      "at": "2026-12-17T22:07:10.892533+00:00",
+      "payload": {
+        "id": "486c5e566bdc71f122e1c62b",
+        "name": "Poster 1: Oxygenic Photosynthesis",
+        "description": "Póster impreso educativo anunciado sin coste del producto. La página ofrece solicitar copias al suscribirse al boletín. No se ha realizado una solicitud.",
+        "brand": "Agrisera",
+        "category": "office",
+        "platform": "Agrisera",
+        "url": "https://www.agrisera.com/dokument/bibliotek/File/Agrisera-Poster-1-Oxygenic-Photosynthesis-updated-2024-12.pdf",
+        "request_url": "https://www.agrisera.com/en/info/educational-posters.html",
+        "image_url": "https://www.agrisera.com/dokument/bibliotek/Image/Agrisera-Poster-1-Oxygenic-Photosynthesis-updated-2024-12.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "EUR",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "La página exige suscribirse al boletín para solicitar ejemplares impresos.",
+          "Disponibilidad de cada ejemplar y transporte pendientes de confirmar.",
+          "El enlace de referencia es el PDF del póster; Ver oferta abre las instrucciones de solicitud física."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:51:27.457044+00:00",
+        "checked_at": "2026-12-16T21:05:53.569050+00:00",
+        "status": "conditional",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.4,
+        "rejection_reason": null,
+        "risk_reasons": [],
+        "evidence": [
+          {
+            "field": "conditions",
+            "source": "https://www.agrisera.com/en/info/educational-posters.html",
+            "checked_at": "2026-12-16T21:05:53.569050+00:00",
+            "method": "public_html",
+            "sha256": "bb03fa74c921462c08666e419ddbaaedbcd87aa7dccde827d09774090e342007",
+            "note": "La página ofrece hard copies free of charge con suscripción al boletín; no se confirma solicitud, porte ni stock individual."
+          },
+          {
+            "field": "image_license",
+            "source": "https://api.figshare.com/v2/articles/24039480",
+            "checked_at": "2026-11-01T19:50:52.608805+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "agrisera_posters",
+        "source_status": "current",
+        "image_credit": "Dmitry Shevela · Govindjee Govindjee · Agrisera · 10.6084/m9.figshare.24039480.v3",
+        "image_license": "CC BY 4.0",
+        "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
     {
       "id": 522,
       "offer_id": "199b1d5a3d5eb147b8091297",
