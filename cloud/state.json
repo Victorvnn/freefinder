@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:54:27.755904+00:00",
-  "last_successful_scan": "2026-12-17T05:54:27.725855+00:00",
+  "generated_at": "2026-12-17T13:08:40.936253+00:00",
+  "last_successful_scan": "2026-12-17T13:08:40.903921+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -475,6 +475,65 @@
       "source_status": "missing"
     },
     {
+      "id": "199b1d5a3d5eb147b8091297",
+      "name": "De’Longhi · una cafetera Rivelia y un año de café y leche",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "appliances",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+      "request_url": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-17T08:01:48+00:00",
+      "discovered_at": "2026-12-17T13:08:26.293681+00:00",
+      "checked_at": "2026-12-17T13:08:26.293681+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-17T13:08:26.293681+00:00",
+          "method": "public_rss",
+          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+          "checked_at": "2026-12-17T13:08:28.888664+00:00",
+          "method": "public_html",
+          "sha256": "46e228ef07cdb6e63413c2da707a6267f29c9041979d779b225f740faaf081cc",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "1fac5c4ffb8ec0e4a39aa8df",
       "name": "The Body Shop · 1 Calendario de Adviento Classic 2026",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -798,7 +857,7 @@
       "ends_at": null,
       "published_at": "2026-12-16T15:01:43+00:00",
       "discovered_at": "2026-12-16T21:06:11.196048+00:00",
-      "checked_at": "2026-12-17T05:54:16.029071+00:00",
+      "checked_at": "2026-12-17T13:08:26.295479+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -811,17 +870,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T05:54:16.029071+00:00",
+          "checked_at": "2026-12-17T13:08:26.295479+00:00",
           "method": "public_rss",
-          "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
+          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
-          "checked_at": "2026-12-17T05:54:18.714571+00:00",
+          "checked_at": "2026-12-17T13:08:31.894489+00:00",
           "method": "public_html",
-          "sha256": "7a8c8f71fba10918f998e6dd568d3365f8c9ea58ac2c8ed1c5ff7546c57e7a29",
+          "sha256": "60fbc6524da98b3ed78a89c44cfa86f864fe8a8b5d43a1cf180764c1f00f7db9",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2086,7 +2145,7 @@
       "ends_at": null,
       "published_at": "2026-12-16T12:10:28+00:00",
       "discovered_at": "2026-12-16T21:06:11.196517+00:00",
-      "checked_at": "2026-12-17T05:54:16.029534+00:00",
+      "checked_at": "2026-12-17T13:08:26.295897+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2099,17 +2158,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T05:54:16.029534+00:00",
+          "checked_at": "2026-12-17T13:08:26.295897+00:00",
           "method": "public_rss",
-          "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
+          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/aldi-sortea-cuatro-freidoras-de-aire-de-cristal-ambiano.html",
-          "checked_at": "2026-12-17T05:54:21.716700+00:00",
+          "checked_at": "2026-12-17T13:08:34.888126+00:00",
           "method": "public_html",
-          "sha256": "b4e91890eeddf91e2740193a4e20f709e6d56906c9fa8648f47e67dec5225f86",
+          "sha256": "71ff0b3126aaac8698ef7810550e36e8265223cbd081ccdacce65772f9d286fc",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2440,7 +2499,7 @@
       "ends_at": null,
       "published_at": "2026-12-15T19:20:34+00:00",
       "discovered_at": "2026-12-16T08:36:01.728769+00:00",
-      "checked_at": "2026-12-17T05:54:16.030479+00:00",
+      "checked_at": "2026-12-17T13:08:26.296947+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2453,17 +2512,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T05:54:16.030479+00:00",
+          "checked_at": "2026-12-17T13:08:26.296947+00:00",
           "method": "public_rss",
-          "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
+          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
-          "checked_at": "2026-12-17T05:54:24.720152+00:00",
+          "checked_at": "2026-12-17T13:08:37.887981+00:00",
           "method": "public_html",
-          "sha256": "ebd310d25d7dc6731876e6e9a685b9225b28dd2f25cb107833f8f3f554898ef6",
+          "sha256": "8289b5121631baf35a04370ba14e93d8f14f8793ded7f29a0dd901f498d976a7",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3733,7 +3792,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-17T05:53:38.253143+00:00",
+      "checked_at": "2026-12-17T13:07:48.453875+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3746,9 +3805,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-17T05:53:38.253143+00:00",
+          "checked_at": "2026-12-17T13:07:48.453875+00:00",
           "method": "public_html",
-          "sha256": "187f47d98ebfff938dacc146be3efd0fd8ea1df8e85fa1934182faff12012060",
+          "sha256": "b4e11e78c4efe87bf94724f84e146cb2744855a2ad66ba4ef5fd72fc4af20784",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4971,7 +5030,7 @@
       "ends_at": null,
       "published_at": "2026-12-15T18:34:41+00:00",
       "discovered_at": "2026-12-16T08:36:01.729480+00:00",
-      "checked_at": "2026-12-17T05:54:16.030993+00:00",
+      "checked_at": "2026-12-17T13:08:26.297541+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4984,17 +5043,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-17T05:54:16.030993+00:00",
+          "checked_at": "2026-12-17T13:08:26.297541+00:00",
           "method": "public_rss",
-          "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
+          "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
-          "checked_at": "2026-12-17T05:54:27.719872+00:00",
+          "checked_at": "2026-12-17T13:08:40.896253+00:00",
           "method": "public_html",
-          "sha256": "d1906d95809b3bb743506073afec4da8a9b3df7b06649d638917d5ca84d482f7",
+          "sha256": "c5e63f10db72c65a980da3e33357efd3ae916fdfb8f4a4068c23ded3d6ed6336",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5597,7 +5656,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-17T05:53:41.421661+00:00",
+      "checked_at": "2026-12-17T13:07:51.228928+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5610,9 +5669,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-17T05:53:41.421661+00:00",
+          "checked_at": "2026-12-17T13:07:51.228928+00:00",
           "method": "public_html",
-          "sha256": "2699d0b3c9d45f297fc5d040046aaff6c03ac5567b811ff3a9a445f049e4310d",
+          "sha256": "00be299fb03307934f0186a2f8a42629e5aebfb1fbe9a06143d63c73c589b7b7",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5925,6 +5984,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 311,
+      "source": "promotion_rss",
+      "started_at": "2026-12-17T13:08:19.387750+00:00",
+      "finished_at": "2026-12-17T13:08:40.903921+00:00",
+      "status": "ok",
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": 310,
+      "source": "usgs_education",
+      "started_at": "2026-12-17T13:07:39.031261+00:00",
+      "finished_at": "2026-12-17T13:08:19.384523+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 309,
       "source": "promotion_rss",
@@ -6808,24 +6885,6 @@
       "error": null
     },
     {
-      "id": 211,
-      "source": "promotion_rss",
-      "started_at": "2026-11-30T08:26:02.158358+00:00",
-      "finished_at": "2026-11-30T08:26:17.539758+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 210,
-      "source": "usgs_education",
-      "started_at": "2026-11-30T08:25:21.553532+00:00",
-      "finished_at": "2026-11-30T08:26:02.151305+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -6836,6 +6895,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 522,
+      "offer_id": "199b1d5a3d5eb147b8091297",
+      "at": "2026-12-17T13:08:40.897103+00:00",
+      "payload": {
+        "id": "199b1d5a3d5eb147b8091297",
+        "name": "De’Longhi · una cafetera Rivelia y un año de café y leche",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+        "request_url": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-17T08:01:48+00:00",
+        "discovered_at": "2026-12-17T13:08:26.293681+00:00",
+        "checked_at": "2026-12-17T13:08:26.293681+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-17T13:08:26.293681+00:00",
+            "method": "public_rss",
+            "sha256": "eb969497005228524fcfe59fee4ebe5c30a96ca25223feb41ecb7546285948c9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
+            "checked_at": "2026-12-17T13:08:28.888664+00:00",
+            "method": "public_html",
+            "sha256": "46e228ef07cdb6e63413c2da707a6267f29c9041979d779b225f740faaf081cc",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 521,
       "offer_id": "f9ecf9eddfdc20864a76b5c3",
