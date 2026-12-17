@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:07:43.745228+00:00",
-  "last_successful_scan": "2026-12-16T21:07:43.649566+00:00",
+  "generated_at": "2026-12-17T05:54:27.755904+00:00",
+  "last_successful_scan": "2026-12-17T05:54:27.725855+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -798,7 +798,7 @@
       "ends_at": null,
       "published_at": "2026-12-16T15:01:43+00:00",
       "discovered_at": "2026-12-16T21:06:11.196048+00:00",
-      "checked_at": "2026-12-16T21:06:11.196048+00:00",
+      "checked_at": "2026-12-17T05:54:16.029071+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -811,7 +811,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-16T21:06:11.196048+00:00",
+          "checked_at": "2026-12-17T05:54:16.029071+00:00",
           "method": "public_rss",
           "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -819,9 +819,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
-          "checked_at": "2026-12-16T21:06:13.806192+00:00",
+          "checked_at": "2026-12-17T05:54:18.714571+00:00",
           "method": "public_html",
-          "sha256": "cc594e14b6a687671fb10bc029b92e7198eed667f257944a4d706ad5078d51ae",
+          "sha256": "7a8c8f71fba10918f998e6dd568d3365f8c9ea58ac2c8ed1c5ff7546c57e7a29",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2086,7 +2086,7 @@
       "ends_at": null,
       "published_at": "2026-12-16T12:10:28+00:00",
       "discovered_at": "2026-12-16T21:06:11.196517+00:00",
-      "checked_at": "2026-12-16T21:06:11.196517+00:00",
+      "checked_at": "2026-12-17T05:54:16.029534+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2099,7 +2099,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-16T21:06:11.196517+00:00",
+          "checked_at": "2026-12-17T05:54:16.029534+00:00",
           "method": "public_rss",
           "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -2107,9 +2107,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/aldi-sortea-cuatro-freidoras-de-aire-de-cristal-ambiano.html",
-          "checked_at": "2026-12-16T21:06:16.806717+00:00",
+          "checked_at": "2026-12-17T05:54:21.716700+00:00",
           "method": "public_html",
-          "sha256": "fdb64366673363dc27d2d0e0e5e8988dfb4dd2b469773ae9de87b056c3708c4f",
+          "sha256": "b4e91890eeddf91e2740193a4e20f709e6d56906c9fa8648f47e67dec5225f86",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2440,7 +2440,7 @@
       "ends_at": null,
       "published_at": "2026-12-15T19:20:34+00:00",
       "discovered_at": "2026-12-16T08:36:01.728769+00:00",
-      "checked_at": "2026-12-16T21:06:11.197570+00:00",
+      "checked_at": "2026-12-17T05:54:16.030479+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2453,7 +2453,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-16T21:06:11.197570+00:00",
+          "checked_at": "2026-12-17T05:54:16.030479+00:00",
           "method": "public_rss",
           "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -2461,9 +2461,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/lendan-cosmetics-sortea-su-pack-de-lanzamientos-2026.html",
-          "checked_at": "2026-12-16T21:06:19.812664+00:00",
+          "checked_at": "2026-12-17T05:54:24.720152+00:00",
           "method": "public_html",
-          "sha256": "5d649a511aa21c3846615a8e88b4103049d3fd666de8db4c5a5d71943a818d79",
+          "sha256": "ebd310d25d7dc6731876e6e9a685b9225b28dd2f25cb107833f8f3f554898ef6",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3733,7 +3733,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-16T21:05:18.962657+00:00",
+      "checked_at": "2026-12-17T05:53:38.253143+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3746,9 +3746,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-16T21:05:18.962657+00:00",
+          "checked_at": "2026-12-17T05:53:38.253143+00:00",
           "method": "public_html",
-          "sha256": "39c793bfbd484ffa19632fca927fa8f2edd50e3f645e5f4b59898e22cadb57d5",
+          "sha256": "187f47d98ebfff938dacc146be3efd0fd8ea1df8e85fa1934182faff12012060",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4971,7 +4971,7 @@
       "ends_at": null,
       "published_at": "2026-12-15T18:34:41+00:00",
       "discovered_at": "2026-12-16T08:36:01.729480+00:00",
-      "checked_at": "2026-12-16T21:06:11.198252+00:00",
+      "checked_at": "2026-12-17T05:54:16.030993+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4984,7 +4984,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-16T21:06:11.198252+00:00",
+          "checked_at": "2026-12-17T05:54:16.030993+00:00",
           "method": "public_rss",
           "sha256": "62e891ebfc7ebaa9e8b4b5c02b7e6b5a0709ebb77ab60e22c7196da435b705c3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -4992,9 +4992,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/el-mueble-e-ikea-sortean-2-500-e-para-un-proyecto-de-decoracion.html",
-          "checked_at": "2026-12-16T21:06:22.806881+00:00",
+          "checked_at": "2026-12-17T05:54:27.719872+00:00",
           "method": "public_html",
-          "sha256": "5e0988d1f85d622e6a053be95964e8e3e572d2508e89b1f765ce0cbde7eb9574",
+          "sha256": "d1906d95809b3bb743506073afec4da8a9b3df7b06649d638917d5ca84d482f7",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5597,7 +5597,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-16T21:05:21.633979+00:00",
+      "checked_at": "2026-12-17T05:53:41.421661+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5610,9 +5610,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-16T21:05:21.633979+00:00",
+          "checked_at": "2026-12-17T05:53:41.421661+00:00",
           "method": "public_html",
-          "sha256": "99213ae88e83144237f1dd25f2583f91aaaf36dae4ec790405eac897f22862db",
+          "sha256": "2699d0b3c9d45f297fc5d040046aaff6c03ac5567b811ff3a9a445f049e4310d",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5925,6 +5925,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 309,
+      "source": "promotion_rss",
+      "started_at": "2026-12-17T05:54:09.364394+00:00",
+      "finished_at": "2026-12-17T05:54:27.725855+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 308,
+      "source": "usgs_education",
+      "started_at": "2026-12-17T05:53:28.923634+00:00",
+      "finished_at": "2026-12-17T05:54:09.359807+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 307,
       "source": "mgl_zero_products",
@@ -6805,24 +6823,6 @@
       "finished_at": "2026-11-30T08:26:02.151305+00:00",
       "status": "ok",
       "count": 2,
-      "error": null
-    },
-    {
-      "id": 209,
-      "source": "mgl_zero_products",
-      "started_at": "2026-11-29T20:33:36.303173+00:00",
-      "finished_at": "2026-11-29T20:34:56.805335+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 208,
-      "source": "promotion_rss",
-      "started_at": "2026-11-29T20:33:20.912071+00:00",
-      "finished_at": "2026-11-29T20:33:36.300553+00:00",
-      "status": "ok",
-      "count": 3,
       "error": null
     },
     {
