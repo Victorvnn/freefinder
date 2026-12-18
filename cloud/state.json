@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:26:04.934802+00:00",
-  "last_successful_scan": "2026-12-18T05:26:04.908739+00:00",
+  "generated_at": "2026-12-18T12:48:17.664701+00:00",
+  "last_successful_scan": "2026-12-18T12:48:17.637373+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-12-17T08:01:48+00:00",
       "discovered_at": "2026-12-17T13:08:26.293681+00:00",
-      "checked_at": "2026-12-18T05:25:52.946898+00:00",
+      "checked_at": "2026-12-18T12:48:05.984685+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,17 +516,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-18T05:25:52.946898+00:00",
+          "checked_at": "2026-12-18T12:48:05.984685+00:00",
           "method": "public_rss",
-          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+          "sha256": "c16febd73dd284bb9d8707b318635551fafb1290328a628469fc49a5b943942b",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/delonghi-sortea-una-cafetera-rivelia-y-un-ano-de-cafe-y-leche.html",
-          "checked_at": "2026-12-18T05:26:01.583607+00:00",
+          "checked_at": "2026-12-18T12:48:17.630730+00:00",
           "method": "public_html",
-          "sha256": "dd6cb34f614e1764545155480eb609672402eeedc38ab8329fe0547faf9c5983",
+          "sha256": "c1c6c9b23f0cc83331ebde2cacf2a6abed85b5d94d5b812b87b69165efc90796",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -798,7 +798,7 @@
       "ends_at": null,
       "published_at": "2026-12-17T16:01:25+00:00",
       "discovered_at": "2026-12-17T22:07:27.720887+00:00",
-      "checked_at": "2026-12-18T05:25:52.945383+00:00",
+      "checked_at": "2026-12-18T12:48:05.983248+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -811,17 +811,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-18T05:25:52.945383+00:00",
+          "checked_at": "2026-12-18T12:48:05.983248+00:00",
           "method": "public_rss",
-          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+          "sha256": "c16febd73dd284bb9d8707b318635551fafb1290328a628469fc49a5b943942b",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
-          "checked_at": "2026-12-18T05:25:55.583906+00:00",
+          "checked_at": "2026-12-18T12:48:11.633756+00:00",
           "method": "public_html",
-          "sha256": "4556e032605ca935166e38a9e4bdfcbc03343ba2ee80b72e513516c9da753c8b",
+          "sha256": "baf73386bfd8a150460f44fcff3494a8edb80e271afa8391b0b95cad1fd65a17",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -944,7 +944,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "321a5f2166a4d72af700e792",
@@ -1093,7 +1093,7 @@
       "ends_at": null,
       "published_at": "2026-12-17T15:00:48+00:00",
       "discovered_at": "2026-12-17T22:07:27.721739+00:00",
-      "checked_at": "2026-12-18T05:25:52.945986+00:00",
+      "checked_at": "2026-12-18T12:48:05.983746+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1106,17 +1106,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-18T05:25:52.945986+00:00",
+          "checked_at": "2026-12-18T12:48:05.983746+00:00",
           "method": "public_rss",
-          "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+          "sha256": "c16febd73dd284bb9d8707b318635551fafb1290328a628469fc49a5b943942b",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
-          "checked_at": "2026-12-18T05:25:58.995505+00:00",
+          "checked_at": "2026-12-18T12:48:14.631669+00:00",
           "method": "public_html",
-          "sha256": "a24f33b3f83f6f72686f918229d73e01fe297fe85dc6dcf11b609d9baa16ac54",
+          "sha256": "8623c0f2ddf451f4fe93df678c05d7737624d3fb9365ab7823319ff9751ed7d3",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3910,7 +3910,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-18T05:25:15.204178+00:00",
+      "checked_at": "2026-12-18T12:47:28.546330+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3923,9 +3923,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-18T05:25:15.204178+00:00",
+          "checked_at": "2026-12-18T12:47:28.546330+00:00",
           "method": "public_html",
-          "sha256": "eb857014deb14bb7094e4486bfd4dce18bcc3faea361bbbac23a895ab6a3345f",
+          "sha256": "437b6a631dfa482ddcbf0b7533e7c55013287ae7d7be68ac17a0b0eed4ab37e2",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4354,6 +4354,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "b48f241f691f6badf3c164fd",
+      "name": "Blissim · sus 4 cajas Splendist de 2026",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+      "request_url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-18T11:01:31+00:00",
+      "discovered_at": "2026-12-18T12:48:05.980897+00:00",
+      "checked_at": "2026-12-18T12:48:05.980897+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-18T12:48:05.980897+00:00",
+          "method": "public_rss",
+          "sha256": "c16febd73dd284bb9d8707b318635551fafb1290328a628469fc49a5b943942b",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+          "checked_at": "2026-12-18T12:48:08.626796+00:00",
+          "method": "public_html",
+          "sha256": "4fae70380ad36c813cae4612374b0fec3e73b3e1a628cd3584bf6ed7f32f7087",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "b4f4a63ab1916cb4fbf0a38b",
@@ -5774,7 +5833,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-18T05:25:18.004656+00:00",
+      "checked_at": "2026-12-18T12:47:31.334333+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5787,9 +5846,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-18T05:25:18.004656+00:00",
+          "checked_at": "2026-12-18T12:47:31.334333+00:00",
           "method": "public_html",
-          "sha256": "5689480dbde74a332d6708a1b52842c75bc7e09169c179cd4a6893eb72ae289e",
+          "sha256": "9d751217d8666ea226b489dc4bd66aa0f01523fd26ba10ca6930d87d9f407d08",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6102,6 +6161,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 321,
+      "source": "promotion_rss",
+      "started_at": "2026-12-18T12:47:59.240278+00:00",
+      "finished_at": "2026-12-18T12:48:17.637373+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 320,
+      "source": "usgs_education",
+      "started_at": "2026-12-18T12:47:19.181305+00:00",
+      "finished_at": "2026-12-18T12:47:59.236407+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 319,
       "source": "promotion_rss",
@@ -6985,24 +7062,6 @@
       "error": null
     },
     {
-      "id": 221,
-      "source": "kvik_samples",
-      "started_at": "2026-12-02T02:33:51.575281+00:00",
-      "finished_at": "2026-12-02T02:33:54.997924+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 220,
-      "source": "bemz_samples",
-      "started_at": "2026-12-02T02:33:45.106463+00:00",
-      "finished_at": "2026-12-02T02:33:51.572310+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7013,6 +7072,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 537,
+      "offer_id": "3081214c116ee7204a69fc95",
+      "at": "2026-12-18T12:48:17.635633+00:00",
+      "payload": {
+        "id": "3081214c116ee7204a69fc95",
+        "name": "Ki Care · en tres semanas 60 lotes de cara y cuerpo",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
+        "request_url": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-16T15:01:43+00:00",
+        "discovered_at": "2026-12-16T21:06:11.196048+00:00",
+        "checked_at": "2026-12-18T05:25:52.948472+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-18T05:25:52.948472+00:00",
+            "method": "public_rss",
+            "sha256": "b2f818fb27458723c6c708aa47829278dee0de64352ed7cfd007a47e7ed42028",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/ki-care-sortea-en-tres-semanas-60-lotes-de-cara-y-cuerpo.html",
+            "checked_at": "2026-12-18T05:26:04.903172+00:00",
+            "method": "public_html",
+            "sha256": "98b0ed3ebf46338de6da65c31aac5a7103b0190b31bc58db4e9d34d74c2b93c3",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 536,
+      "offer_id": "b48f241f691f6badf3c164fd",
+      "at": "2026-12-18T12:48:17.631662+00:00",
+      "payload": {
+        "id": "b48f241f691f6badf3c164fd",
+        "name": "Blissim · sus 4 cajas Splendist de 2026",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+        "request_url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-18T11:01:31+00:00",
+        "discovered_at": "2026-12-18T12:48:05.980897+00:00",
+        "checked_at": "2026-12-18T12:48:05.980897+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-18T12:48:05.980897+00:00",
+            "method": "public_rss",
+            "sha256": "c16febd73dd284bb9d8707b318635551fafb1290328a628469fc49a5b943942b",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+            "checked_at": "2026-12-18T12:48:08.626796+00:00",
+            "method": "public_html",
+            "sha256": "4fae70380ad36c813cae4612374b0fec3e73b3e1a628cd3584bf6ed7f32f7087",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 535,
       "offer_id": "cb631e579d5935387e5e8c01",
