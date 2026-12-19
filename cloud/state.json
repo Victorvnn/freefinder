@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:06:41.152449+00:00",
-  "last_successful_scan": "2026-12-19T12:10:35.700432+00:00",
+  "generated_at": "2026-12-19T21:20:43.192605+00:00",
+  "last_successful_scan": "2026-12-19T21:20:43.165831+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -826,7 +826,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "2c289469c8ecf4e1eb6a7db7",
@@ -1387,7 +1387,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T16:01:45+00:00",
       "discovered_at": "2026-12-18T22:01:05.667867+00:00",
-      "checked_at": "2026-12-19T12:10:26.912636+00:00",
+      "checked_at": "2026-12-19T21:20:34.510706+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1400,17 +1400,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T12:10:26.912636+00:00",
+          "checked_at": "2026-12-19T21:20:34.510706+00:00",
           "method": "public_rss",
-          "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
+          "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-ipad-rosa-de-128-gb-y-un-lote-de-hada-labo-tokyo.html",
-          "checked_at": "2026-12-19T12:10:29.693088+00:00",
+          "checked_at": "2026-12-19T21:20:40.158592+00:00",
           "method": "public_html",
-          "sha256": "6792aa70f4f07fa84e417deb6e33964a149b170ccc71c69b8847bf8616186716",
+          "sha256": "eca6462951edeb5e45bfa03ae360aa8d72db210561c237d4af025a51ba4ae276",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3354,6 +3354,65 @@
       "source_status": "missing"
     },
     {
+      "id": "8b463acf8058f90991519258",
+      "name": "Neksus · el regalo que elijas, como una airfryer o un smartwatch, si Papá Noel contesta",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "electronics",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+      "request_url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-19T20:01:31+00:00",
+      "discovered_at": "2026-12-19T21:20:34.507887+00:00",
+      "checked_at": "2026-12-19T21:20:34.507887+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-19T21:20:34.507887+00:00",
+          "method": "public_rss",
+          "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+          "checked_at": "2026-12-19T21:20:37.158628+00:00",
+          "method": "public_html",
+          "sha256": "162f40d8b6e994af2de5306c4af7aad4158ba661a55d6444e89cc0a9031e873e",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "8ec9e779320f3171b84c93fd",
       "name": "Kokonote, Caja Roja y Benefit · un lote de Navidad",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -3969,7 +4028,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-19T12:09:49.150239+00:00",
+      "checked_at": "2026-12-19T21:19:56.702963+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3982,9 +4041,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-19T12:09:49.150239+00:00",
+          "checked_at": "2026-12-19T21:19:56.702963+00:00",
           "method": "public_html",
-          "sha256": "a3d644897025b3260b0e5a1929d3652eb432dec2f0d88f91b5865318ad1c7f3e",
+          "sha256": "29915754d62f6387cac144b6b8f2ee0297ca17bd6cd0c390a120b7f04a5c8921",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4443,7 +4502,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T11:01:31+00:00",
       "discovered_at": "2026-12-18T12:48:05.980897+00:00",
-      "checked_at": "2026-12-19T12:10:26.913845+00:00",
+      "checked_at": "2026-12-19T21:20:34.511690+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4456,17 +4515,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T12:10:26.913845+00:00",
+          "checked_at": "2026-12-19T21:20:34.511690+00:00",
           "method": "public_rss",
-          "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
+          "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
-          "checked_at": "2026-12-19T12:10:32.688995+00:00",
+          "checked_at": "2026-12-19T21:20:43.159612+00:00",
           "method": "public_html",
-          "sha256": "9b8cf03bf4a62b777ab01dd38e1d049f156367c19935f91f205daf0551a6d15e",
+          "sha256": "e965a7e1ff02ca428302f5636520a62b6e1a29b1b2d8f134989a59e753b6133c",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5892,7 +5951,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-19T12:09:52.127568+00:00",
+      "checked_at": "2026-12-19T21:19:59.875627+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5905,9 +5964,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-19T12:09:52.127568+00:00",
+          "checked_at": "2026-12-19T21:19:59.875627+00:00",
           "method": "public_html",
-          "sha256": "7835f30daabbbf3d1b46954b1935191fb466fa02f3d1cff49fb4f1c82a408619",
+          "sha256": "14bb7057969d7af67658526aff31d2214f29f097fb8882daedd0b102887221b3",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6220,6 +6279,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 333,
+      "source": "promotion_rss",
+      "started_at": "2026-12-19T21:20:27.730318+00:00",
+      "finished_at": "2026-12-19T21:20:43.165831+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 332,
+      "source": "usgs_education",
+      "started_at": "2026-12-19T21:19:47.343414+00:00",
+      "finished_at": "2026-12-19T21:20:27.727407+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 331,
       "source": "promotion_rss",
@@ -7103,24 +7180,6 @@
       "error": null
     },
     {
-      "id": 233,
-      "source": "kvik_samples",
-      "started_at": "2026-12-04T07:58:08.369664+00:00",
-      "finished_at": "2026-12-04T07:58:11.846489+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 232,
-      "source": "bemz_samples",
-      "started_at": "2026-12-04T07:58:01.798584+00:00",
-      "finished_at": "2026-12-04T07:58:08.366717+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7131,6 +7190,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 554,
+      "offer_id": "2bb5c2ae2f143e9e8cd42eb7",
+      "at": "2026-12-19T21:20:43.164000+00:00",
+      "payload": {
+        "id": "2bb5c2ae2f143e9e8cd42eb7",
+        "name": "Bezoya · un jersey navideño bordado a mano: pieza única",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+        "request_url": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-17T16:01:25+00:00",
+        "discovered_at": "2026-12-17T22:07:27.720887+00:00",
+        "checked_at": "2026-12-19T12:10:26.916284+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-19T12:10:26.916284+00:00",
+            "method": "public_rss",
+            "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
+            "checked_at": "2026-12-19T12:10:35.693309+00:00",
+            "method": "public_html",
+            "sha256": "8d39ae980a5a1229510abed7a538d14ad4b80c3709e306a6cc4e417337fc508d",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 553,
+      "offer_id": "8b463acf8058f90991519258",
+      "at": "2026-12-19T21:20:43.160516+00:00",
+      "payload": {
+        "id": "8b463acf8058f90991519258",
+        "name": "Neksus · el regalo que elijas, como una airfryer o un smartwatch, si Papá Noel contesta",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "electronics",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+        "request_url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-19T20:01:31+00:00",
+        "discovered_at": "2026-12-19T21:20:34.507887+00:00",
+        "checked_at": "2026-12-19T21:20:34.507887+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-19T21:20:34.507887+00:00",
+            "method": "public_rss",
+            "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+            "checked_at": "2026-12-19T21:20:37.158628+00:00",
+            "method": "public_html",
+            "sha256": "162f40d8b6e994af2de5306c4af7aad4158ba661a55d6444e89cc0a9031e873e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 552,
       "offer_id": "33c9edaef76bda92f3bba6b1",
