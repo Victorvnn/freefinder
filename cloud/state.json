@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T05:16:49.550989+00:00",
-  "last_successful_scan": "2026-12-19T05:16:49.488218+00:00",
+  "generated_at": "2026-12-19T12:10:35.735148+00:00",
+  "last_successful_scan": "2026-12-19T12:10:35.700432+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -798,7 +798,7 @@
       "ends_at": null,
       "published_at": "2026-12-17T16:01:25+00:00",
       "discovered_at": "2026-12-17T22:07:27.720887+00:00",
-      "checked_at": "2026-12-19T05:15:17.180649+00:00",
+      "checked_at": "2026-12-19T12:10:26.916284+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -811,17 +811,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T05:15:17.180649+00:00",
+          "checked_at": "2026-12-19T12:10:26.916284+00:00",
           "method": "public_rss",
-          "sha256": "2915186b4cfe47053ff59180dc86636c64fb892185c1af505d0b15426831c9b9",
+          "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/bezoya-sortea-un-jersey-navideno-bordado-a-mano-pieza-unica.html",
-          "checked_at": "2026-12-19T05:15:25.876476+00:00",
+          "checked_at": "2026-12-19T12:10:35.693309+00:00",
           "method": "public_html",
-          "sha256": "03268c59dc84ef2575531f3c510683a6d10abfa1e48c586e8c87227ab4cd2819",
+          "sha256": "8d39ae980a5a1229510abed7a538d14ad4b80c3709e306a6cc4e417337fc508d",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1121,7 +1121,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "3430b3913f804bf5d45633b0",
@@ -1387,7 +1387,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T16:01:45+00:00",
       "discovered_at": "2026-12-18T22:01:05.667867+00:00",
-      "checked_at": "2026-12-19T05:15:17.178156+00:00",
+      "checked_at": "2026-12-19T12:10:26.912636+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1400,17 +1400,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T05:15:17.178156+00:00",
+          "checked_at": "2026-12-19T12:10:26.912636+00:00",
           "method": "public_rss",
-          "sha256": "2915186b4cfe47053ff59180dc86636c64fb892185c1af505d0b15426831c9b9",
+          "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-ipad-rosa-de-128-gb-y-un-lote-de-hada-labo-tokyo.html",
-          "checked_at": "2026-12-19T05:15:20.017226+00:00",
+          "checked_at": "2026-12-19T12:10:29.693088+00:00",
           "method": "public_html",
-          "sha256": "e1dd80f9b52adc446e64bb1a1d026ffdafae6d4f56c4ba28fa311d18bd627b0f",
+          "sha256": "6792aa70f4f07fa84e417deb6e33964a149b170ccc71c69b8847bf8616186716",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3969,7 +3969,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-19T05:14:24.973474+00:00",
+      "checked_at": "2026-12-19T12:09:49.150239+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -3982,9 +3982,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-19T05:14:24.973474+00:00",
+          "checked_at": "2026-12-19T12:09:49.150239+00:00",
           "method": "public_html",
-          "sha256": "78d9fe156e1099f4ffa2bb111a81f2acf6deb4bdbb3e05809716a42b28e0b9ce",
+          "sha256": "a3d644897025b3260b0e5a1929d3652eb432dec2f0d88f91b5865318ad1c7f3e",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4443,7 +4443,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T11:01:31+00:00",
       "discovered_at": "2026-12-18T12:48:05.980897+00:00",
-      "checked_at": "2026-12-19T05:15:17.179005+00:00",
+      "checked_at": "2026-12-19T12:10:26.913845+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4456,17 +4456,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T05:15:17.179005+00:00",
+          "checked_at": "2026-12-19T12:10:26.913845+00:00",
           "method": "public_rss",
-          "sha256": "2915186b4cfe47053ff59180dc86636c64fb892185c1af505d0b15426831c9b9",
+          "sha256": "c00b15a6cc258b3b6563274605ca5e64d92ef475719f740cae78eb3b1664a3ed",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
-          "checked_at": "2026-12-19T05:15:22.876930+00:00",
+          "checked_at": "2026-12-19T12:10:32.688995+00:00",
           "method": "public_html",
-          "sha256": "35cb59d2a81edea10d429bbf847b76394a8594bc7f54a7c231f170a3793057ff",
+          "sha256": "9b8cf03bf4a62b777ab01dd38e1d049f156367c19935f91f205daf0551a6d15e",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5892,7 +5892,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-19T05:14:27.865425+00:00",
+      "checked_at": "2026-12-19T12:09:52.127568+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5905,9 +5905,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-19T05:14:27.865425+00:00",
+          "checked_at": "2026-12-19T12:09:52.127568+00:00",
           "method": "public_html",
-          "sha256": "c9c8548de14e4f2b35e5bd8f0657bea32c2f3a567cfdee0a97a75348cd9f4f18",
+          "sha256": "7835f30daabbbf3d1b46954b1935191fb466fa02f3d1cff49fb4f1c82a408619",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6220,6 +6220,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 331,
+      "source": "promotion_rss",
+      "started_at": "2026-12-19T12:10:20.389228+00:00",
+      "finished_at": "2026-12-19T12:10:35.700432+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 330,
+      "source": "usgs_education",
+      "started_at": "2026-12-19T12:09:39.771239+00:00",
+      "finished_at": "2026-12-19T12:10:20.384531+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 329,
       "source": "mgl_zero_products",
@@ -7103,24 +7121,6 @@
       "error": null
     },
     {
-      "id": 231,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-04T07:57:57.489760+00:00",
-      "finished_at": "2026-12-04T07:58:01.795094+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 230,
-      "source": "usgs_education",
-      "started_at": "2026-12-04T07:57:17.007017+00:00",
-      "finished_at": "2026-12-04T07:57:57.485423+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7131,6 +7131,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 552,
+      "offer_id": "33c9edaef76bda92f3bba6b1",
+      "at": "2026-12-19T12:10:35.697863+00:00",
+      "payload": {
+        "id": "33c9edaef76bda92f3bba6b1",
+        "name": "Caudalie · su cofre Best-sellers Luminosidad para 2 ganadores",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+        "request_url": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-17T15:00:48+00:00",
+        "discovered_at": "2026-12-17T22:07:27.721739+00:00",
+        "checked_at": "2026-12-19T05:15:17.181029+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-19T05:15:17.181029+00:00",
+            "method": "public_rss",
+            "sha256": "2915186b4cfe47053ff59180dc86636c64fb892185c1af505d0b15426831c9b9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-best-sellers-luminosidad-para-2-ganadores.html",
+            "checked_at": "2026-12-19T05:15:29.008478+00:00",
+            "method": "public_html",
+            "sha256": "1844d54583c52e2a5ab99aa5a8ace3e83fc4f05e79221cd3eb622c94fc57aa90",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 551,
       "offer_id": "64b0c07a88cb37781ad9e05a",
