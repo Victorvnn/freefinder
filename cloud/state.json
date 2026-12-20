@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:21:09.193415+00:00",
-  "last_successful_scan": "2026-12-20T12:21:09.124621+00:00",
+  "generated_at": "2026-12-20T21:38:48.201361+00:00",
+  "last_successful_scan": "2026-12-20T21:38:48.173914+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -61,6 +61,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "046fe1ff99bba028a86d19d0",
+      "name": "Pesasur · un pack de 20 latas de conservas",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "food",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+      "request_url": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-20T12:30:22+00:00",
+      "discovered_at": "2026-12-20T21:38:36.443898+00:00",
+      "checked_at": "2026-12-20T21:38:36.443898+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-20T21:38:36.443898+00:00",
+          "method": "public_rss",
+          "sha256": "0eb318bb4cd14c6cfffb07df120dca75034b3214070ac8c74a7028645280b70d",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+          "checked_at": "2026-12-20T21:38:39.168229+00:00",
+          "method": "public_html",
+          "sha256": "2ee523433d984361b867b32259f2cf37a82b09be12f74d4fd80f95cc9c8ec42b",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "0498c1f510d349765264af02",
@@ -1387,7 +1446,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T16:01:45+00:00",
       "discovered_at": "2026-12-18T22:01:05.667867+00:00",
-      "checked_at": "2026-12-20T12:19:36.709513+00:00",
+      "checked_at": "2026-12-20T21:38:36.447220+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1400,17 +1459,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-20T12:19:36.709513+00:00",
+          "checked_at": "2026-12-20T21:38:36.447220+00:00",
           "method": "public_rss",
-          "sha256": "5ae4121bbf92b904f8a1ec6a61ecdd7cf92be1f2b67cc97abf1efe93379c647c",
+          "sha256": "0eb318bb4cd14c6cfffb07df120dca75034b3214070ac8c74a7028645280b70d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-ipad-rosa-de-128-gb-y-un-lote-de-hada-labo-tokyo.html",
-          "checked_at": "2026-12-20T12:19:45.373070+00:00",
+          "checked_at": "2026-12-20T21:38:48.167652+00:00",
           "method": "public_html",
-          "sha256": "6201e56e185f2e052675a4fdf243d81a907b9dcc443e392fcfb7448ed578fe9f",
+          "sha256": "22767aa9b3cfe15e06349611977989c6ae84502939eb09b02bae8e5999a6fead",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1971,7 +2030,7 @@
       "ends_at": null,
       "published_at": "2026-12-20T08:01:50+00:00",
       "discovered_at": "2026-12-20T12:19:36.705584+00:00",
-      "checked_at": "2026-12-20T12:19:36.705584+00:00",
+      "checked_at": "2026-12-20T21:38:36.444350+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1984,17 +2043,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-20T12:19:36.705584+00:00",
+          "checked_at": "2026-12-20T21:38:36.444350+00:00",
           "method": "public_rss",
-          "sha256": "5ae4121bbf92b904f8a1ec6a61ecdd7cf92be1f2b67cc97abf1efe93379c647c",
+          "sha256": "0eb318bb4cd14c6cfffb07df120dca75034b3214070ac8c74a7028645280b70d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/wasa-y-ariete-sortean-un-lote-brunch-club-de-300-e.html",
-          "checked_at": "2026-12-20T12:19:39.367185+00:00",
+          "checked_at": "2026-12-20T21:38:42.173099+00:00",
           "method": "public_html",
-          "sha256": "db0ab8fb07d9b273d3b9bc80c1a1b6d811cc3006bc8ee0aa7e3eccc2a246333b",
+          "sha256": "ab85fae5def0aee69886bdef80aacbd8fd3a03fcf60aa03500e4f68cafd935df",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3441,7 +3500,7 @@
       "ends_at": null,
       "published_at": "2026-12-19T20:01:31+00:00",
       "discovered_at": "2026-12-19T21:20:34.507887+00:00",
-      "checked_at": "2026-12-20T12:19:36.706223+00:00",
+      "checked_at": "2026-12-20T21:38:36.444863+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -3454,17 +3513,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-20T12:19:36.706223+00:00",
+          "checked_at": "2026-12-20T21:38:36.444863+00:00",
           "method": "public_rss",
-          "sha256": "5ae4121bbf92b904f8a1ec6a61ecdd7cf92be1f2b67cc97abf1efe93379c647c",
+          "sha256": "0eb318bb4cd14c6cfffb07df120dca75034b3214070ac8c74a7028645280b70d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
-          "checked_at": "2026-12-20T12:19:42.372943+00:00",
+          "checked_at": "2026-12-20T21:38:45.172217+00:00",
           "method": "public_html",
-          "sha256": "048d94daf3b356f75a575e609229fabbbafd1b77fff2154f3100f659034731fa",
+          "sha256": "6c0aaba9906c93287a4ba82578348b1960f1d7880c59d8452c1494a590681dfd",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4087,7 +4146,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-20T12:18:44.053759+00:00",
+      "checked_at": "2026-12-20T21:37:58.482792+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4100,9 +4159,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-20T12:18:44.053759+00:00",
+          "checked_at": "2026-12-20T21:37:58.482792+00:00",
           "method": "public_html",
-          "sha256": "cacd2c3700e2ce4f93671244b681c60ac2056485340bea45305a78baac86b0e6",
+          "sha256": "74ddb66b1ea0d1343c9a82c5d699a0d843b4b91dc5890d666b642e993c21b764",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4589,7 +4648,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "b4f4a63ab1916cb4fbf0a38b",
@@ -6010,7 +6069,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-20T12:18:47.398733+00:00",
+      "checked_at": "2026-12-20T21:38:01.559793+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6023,9 +6082,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-20T12:18:47.398733+00:00",
+          "checked_at": "2026-12-20T21:38:01.559793+00:00",
           "method": "public_html",
-          "sha256": "fd793775aa6cad091bf96fa5dbc1fdf804910323a4b38ac6b62f533615cd7524",
+          "sha256": "66b51cba4deb3cb7641c1c0b1e7ac70a756cc55dc9f3e85a6b3842ad1f51c87c",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6338,6 +6397,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 343,
+      "source": "promotion_rss",
+      "started_at": "2026-12-20T21:38:29.719373+00:00",
+      "finished_at": "2026-12-20T21:38:48.173914+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 342,
+      "source": "usgs_education",
+      "started_at": "2026-12-20T21:37:49.128224+00:00",
+      "finished_at": "2026-12-20T21:38:29.715925+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 341,
       "source": "mgl_zero_products",
@@ -7221,24 +7298,6 @@
       "error": null
     },
     {
-      "id": 243,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-05T20:31:47.137209+00:00",
-      "finished_at": "2026-12-05T20:33:07.782615+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 242,
-      "source": "promotion_rss",
-      "started_at": "2026-12-05T20:31:28.729669+00:00",
-      "finished_at": "2026-12-05T20:31:47.134792+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7249,6 +7308,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 565,
+      "offer_id": "b48f241f691f6badf3c164fd",
+      "at": "2026-12-20T21:38:48.172635+00:00",
+      "payload": {
+        "id": "b48f241f691f6badf3c164fd",
+        "name": "Blissim · sus 4 cajas Splendist de 2026",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+        "request_url": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-18T11:01:31+00:00",
+        "discovered_at": "2026-12-18T12:48:05.980897+00:00",
+        "checked_at": "2026-12-20T12:19:36.710771+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-20T12:19:36.710771+00:00",
+            "method": "public_rss",
+            "sha256": "5ae4121bbf92b904f8a1ec6a61ecdd7cf92be1f2b67cc97abf1efe93379c647c",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
+            "checked_at": "2026-12-20T12:19:48.373204+00:00",
+            "method": "public_html",
+            "sha256": "e5b11a368abd6702adabcc32ef0bd4d70312f3a25a518d4feb34e62369782f25",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 564,
+      "offer_id": "046fe1ff99bba028a86d19d0",
+      "at": "2026-12-20T21:38:48.168529+00:00",
+      "payload": {
+        "id": "046fe1ff99bba028a86d19d0",
+        "name": "Pesasur · un pack de 20 latas de conservas",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+        "request_url": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-20T12:30:22+00:00",
+        "discovered_at": "2026-12-20T21:38:36.443898+00:00",
+        "checked_at": "2026-12-20T21:38:36.443898+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-20T21:38:36.443898+00:00",
+            "method": "public_rss",
+            "sha256": "0eb318bb4cd14c6cfffb07df120dca75034b3214070ac8c74a7028645280b70d",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
+            "checked_at": "2026-12-20T21:38:39.168229+00:00",
+            "method": "public_html",
+            "sha256": "2ee523433d984361b867b32259f2cf37a82b09be12f74d4fd80f95cc9c8ec42b",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 563,
       "offer_id": "4db5ca71f8ce3d690bc8d9d3",
