@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:20:43.192605+00:00",
-  "last_successful_scan": "2026-12-19T21:20:43.165831+00:00",
+  "generated_at": "2026-12-20T05:02:46.737199+00:00",
+  "last_successful_scan": "2026-12-20T05:02:46.707599+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -1387,7 +1387,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T16:01:45+00:00",
       "discovered_at": "2026-12-18T22:01:05.667867+00:00",
-      "checked_at": "2026-12-19T21:20:34.510706+00:00",
+      "checked_at": "2026-12-20T05:02:38.002716+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1400,7 +1400,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T21:20:34.510706+00:00",
+          "checked_at": "2026-12-20T05:02:38.002716+00:00",
           "method": "public_rss",
           "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -1408,9 +1408,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-ipad-rosa-de-128-gb-y-un-lote-de-hada-labo-tokyo.html",
-          "checked_at": "2026-12-19T21:20:40.158592+00:00",
+          "checked_at": "2026-12-20T05:02:43.701517+00:00",
           "method": "public_html",
-          "sha256": "eca6462951edeb5e45bfa03ae360aa8d72db210561c237d4af025a51ba4ae276",
+          "sha256": "98f9e643ee688b6d74d6df41725fff65e1d85bd64573997a7f9b1915f7335888",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3382,7 +3382,7 @@
       "ends_at": null,
       "published_at": "2026-12-19T20:01:31+00:00",
       "discovered_at": "2026-12-19T21:20:34.507887+00:00",
-      "checked_at": "2026-12-19T21:20:34.507887+00:00",
+      "checked_at": "2026-12-20T05:02:37.999557+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -3395,7 +3395,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T21:20:34.507887+00:00",
+          "checked_at": "2026-12-20T05:02:37.999557+00:00",
           "method": "public_rss",
           "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -3403,9 +3403,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
-          "checked_at": "2026-12-19T21:20:37.158628+00:00",
+          "checked_at": "2026-12-20T05:02:40.699672+00:00",
           "method": "public_html",
-          "sha256": "162f40d8b6e994af2de5306c4af7aad4158ba661a55d6444e89cc0a9031e873e",
+          "sha256": "76baf3afca8d89d0496f36003cacf4832ac3fca80428b3048d0e96dc06c61e7c",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4028,7 +4028,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-19T21:19:56.702963+00:00",
+      "checked_at": "2026-12-20T05:02:00.656867+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4041,9 +4041,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-19T21:19:56.702963+00:00",
+          "checked_at": "2026-12-20T05:02:00.656867+00:00",
           "method": "public_html",
-          "sha256": "29915754d62f6387cac144b6b8f2ee0297ca17bd6cd0c390a120b7f04a5c8921",
+          "sha256": "f4b7b64f4587a8c5dd4243b956392f286081949ea0cc1cd735a45b2476dd6d15",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4502,7 +4502,7 @@
       "ends_at": null,
       "published_at": "2026-12-18T11:01:31+00:00",
       "discovered_at": "2026-12-18T12:48:05.980897+00:00",
-      "checked_at": "2026-12-19T21:20:34.511690+00:00",
+      "checked_at": "2026-12-20T05:02:38.003767+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4515,7 +4515,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-19T21:20:34.511690+00:00",
+          "checked_at": "2026-12-20T05:02:38.003767+00:00",
           "method": "public_rss",
           "sha256": "7f913f3c6fb0770a430b21a8a3c19406863c7612efb13ac04790ca51c640f4d6",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -4523,9 +4523,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/blissim-sortea-sus-4-cajas-splendist-de-2026-para-reyes.html",
-          "checked_at": "2026-12-19T21:20:43.159612+00:00",
+          "checked_at": "2026-12-20T05:02:46.702048+00:00",
           "method": "public_html",
-          "sha256": "e965a7e1ff02ca428302f5636520a62b6e1a29b1b2d8f134989a59e753b6133c",
+          "sha256": "ee5e8118950443f7c986117ba6a4a9244b25512aab6871529f0727ecee580ea2",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5951,7 +5951,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-19T21:19:59.875627+00:00",
+      "checked_at": "2026-12-20T05:02:03.342517+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5964,9 +5964,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-19T21:19:59.875627+00:00",
+          "checked_at": "2026-12-20T05:02:03.342517+00:00",
           "method": "public_html",
-          "sha256": "14bb7057969d7af67658526aff31d2214f29f097fb8882daedd0b102887221b3",
+          "sha256": "a464179c6246dd01ea63c5c0e8dd6588f90c039b5fb7a84663ba1c7300eb11a9",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6279,6 +6279,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 335,
+      "source": "promotion_rss",
+      "started_at": "2026-12-20T05:02:31.200180+00:00",
+      "finished_at": "2026-12-20T05:02:46.707599+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 334,
+      "source": "usgs_education",
+      "started_at": "2026-12-20T05:01:50.801848+00:00",
+      "finished_at": "2026-12-20T05:02:31.196847+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 333,
       "source": "promotion_rss",
@@ -7159,24 +7177,6 @@
       "finished_at": "2026-12-05T07:48:13.377748+00:00",
       "status": "ok",
       "count": 2,
-      "error": null
-    },
-    {
-      "id": 235,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-04T07:58:33.339233+00:00",
-      "finished_at": "2026-12-04T07:59:54.011113+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 234,
-      "source": "promotion_rss",
-      "started_at": "2026-12-04T07:58:11.849306+00:00",
-      "finished_at": "2026-12-04T07:58:33.334866+00:00",
-      "status": "ok",
-      "count": 5,
       "error": null
     },
     {
