@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:27:03.920423+00:00",
-  "last_successful_scan": "2026-12-21T15:27:03.821555+00:00",
+  "generated_at": "2026-12-22T00:38:35.113712+00:00",
+  "last_successful_scan": "2026-12-22T00:38:35.085213+00:00",
   "offers": [
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -91,7 +91,7 @@
       "ends_at": null,
       "published_at": "2026-12-20T12:30:22+00:00",
       "discovered_at": "2026-12-20T21:38:36.443898+00:00",
-      "checked_at": "2026-12-21T15:25:31.561296+00:00",
+      "checked_at": "2026-12-22T00:38:26.407368+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -104,17 +104,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-21T15:25:31.561296+00:00",
+          "checked_at": "2026-12-22T00:38:26.407368+00:00",
           "method": "public_rss",
-          "sha256": "d81e41153c8852f1722e9a8fb9c0734fa57213ccc8d2630b9a29f5bbdc666804",
+          "sha256": "f6f0d2a64b11e74e2688e9ebc474bed2d9c76b591ef8a09d98ffd206be2c8b66",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/pesasur-sortea-un-pack-de-20-latas-de-conservas.html",
-          "checked_at": "2026-12-21T15:25:37.256379+00:00",
+          "checked_at": "2026-12-22T00:38:32.078490+00:00",
           "method": "public_html",
-          "sha256": "167caa21d26b164a4e700adbcaa0c2120c7d7d942ccb9191ccd5b6da6c38eeac",
+          "sha256": "44a9e4d3542e9f62d8031774906c21005fa9d803c9444df002f694e0cf753da8",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -857,7 +857,7 @@
       "ends_at": null,
       "published_at": "2026-12-21T13:01:33+00:00",
       "discovered_at": "2026-12-21T15:25:31.558193+00:00",
-      "checked_at": "2026-12-21T15:25:31.558193+00:00",
+      "checked_at": "2026-12-22T00:38:26.405177+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -870,17 +870,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-21T15:25:31.558193+00:00",
+          "checked_at": "2026-12-22T00:38:26.405177+00:00",
           "method": "public_rss",
-          "sha256": "d81e41153c8852f1722e9a8fb9c0734fa57213ccc8d2630b9a29f5bbdc666804",
+          "sha256": "f6f0d2a64b11e74e2688e9ebc474bed2d9c76b591ef8a09d98ffd206be2c8b66",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/conservas-dani-sortea-por-navidad-6-cajas-de-sus-productos.html",
-          "checked_at": "2026-12-21T15:25:34.256838+00:00",
+          "checked_at": "2026-12-22T00:38:29.078781+00:00",
           "method": "public_html",
-          "sha256": "c187fcfed796b53bec2ea2e1913e6c46c6598ba882b04cbeabfaa78b1dc5bbb5",
+          "sha256": "34d67aebdeceef72f96527b0c5b51a443a049f66fc7623990fb577f5c73e3906",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -2089,7 +2089,7 @@
       "ends_at": null,
       "published_at": "2026-12-20T08:01:50+00:00",
       "discovered_at": "2026-12-20T12:19:36.705584+00:00",
-      "checked_at": "2026-12-21T15:25:31.561990+00:00",
+      "checked_at": "2026-12-22T00:38:26.407760+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -2102,17 +2102,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-21T15:25:31.561990+00:00",
+          "checked_at": "2026-12-22T00:38:26.407760+00:00",
           "method": "public_rss",
-          "sha256": "d81e41153c8852f1722e9a8fb9c0734fa57213ccc8d2630b9a29f5bbdc666804",
+          "sha256": "f6f0d2a64b11e74e2688e9ebc474bed2d9c76b591ef8a09d98ffd206be2c8b66",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/wasa-y-ariete-sortean-un-lote-brunch-club-de-300-e.html",
-          "checked_at": "2026-12-21T15:25:40.257378+00:00",
+          "checked_at": "2026-12-22T00:38:35.078905+00:00",
           "method": "public_html",
-          "sha256": "70e6ad6e3cf22ef8abaa398a4d43ad9551b1a3c3eaf93793fa963fd4933113d5",
+          "sha256": "f6382bbefbd6b4c2b1839be8876ea3b97d9d5cf9a6d22244a3d58be8b95ff874",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3587,7 +3587,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "8ec9e779320f3171b84c93fd",
@@ -4205,7 +4205,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-21T15:24:39.966492+00:00",
+      "checked_at": "2026-12-22T00:37:48.963512+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4218,9 +4218,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-21T15:24:39.966492+00:00",
+          "checked_at": "2026-12-22T00:37:48.963512+00:00",
           "method": "public_html",
-          "sha256": "4ee0a50b82a00f4278214f055d01bd17f7e317581e7c7c88d70092ede48baffe",
+          "sha256": "f159591fc9ae40e841ce69d4ffc4d6856d696b861198774c20d6135341b5dba6",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6128,7 +6128,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-21T15:24:42.879180+00:00",
+      "checked_at": "2026-12-22T00:37:52.025914+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6141,9 +6141,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-21T15:24:42.879180+00:00",
+          "checked_at": "2026-12-22T00:37:52.025914+00:00",
           "method": "public_html",
-          "sha256": "4c4ebce0a85f241747ed7e2a515ef5b701431e466dfc076d78eb1a4fab5e9dce",
+          "sha256": "639bd4fca1f713720f3dcbcef758525db49a92e4b46179ce7aeeb1267de5220a",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6456,6 +6456,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 353,
+      "source": "promotion_rss",
+      "started_at": "2026-12-22T00:38:19.694875+00:00",
+      "finished_at": "2026-12-22T00:38:35.085213+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 352,
+      "source": "usgs_education",
+      "started_at": "2026-12-22T00:37:39.579967+00:00",
+      "finished_at": "2026-12-22T00:38:19.691611+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 351,
       "source": "mgl_zero_products",
@@ -7339,24 +7357,6 @@
       "error": null
     },
     {
-      "id": 253,
-      "source": "promotion_rss",
-      "started_at": "2026-12-07T08:15:00.112082+00:00",
-      "finished_at": "2026-12-07T08:15:12.561303+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": 252,
-      "source": "usgs_education",
-      "started_at": "2026-12-07T08:14:19.665356+00:00",
-      "finished_at": "2026-12-07T08:15:00.108795+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7367,6 +7367,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 580,
+      "offer_id": "8b463acf8058f90991519258",
+      "at": "2026-12-22T00:38:35.083167+00:00",
+      "payload": {
+        "id": "8b463acf8058f90991519258",
+        "name": "Neksus · el regalo que elijas, como una airfryer o un smartwatch, si Papá Noel contesta",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "electronics",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+        "request_url": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-19T20:01:31+00:00",
+        "discovered_at": "2026-12-19T21:20:34.507887+00:00",
+        "checked_at": "2026-12-21T15:25:31.562588+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-21T15:25:31.562588+00:00",
+            "method": "public_rss",
+            "sha256": "d81e41153c8852f1722e9a8fb9c0734fa57213ccc8d2630b9a29f5bbdc666804",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/neksus-sortea-el-regalo-que-elijas-como-una-airfryer-o-un-smartwatch-si-papa-noel-contesta.html",
+            "checked_at": "2026-12-21T15:25:43.257057+00:00",
+            "method": "public_html",
+            "sha256": "02f9b534ccad5c678ff6e5d454ddfdaa8d98f1b259249dd5f4307390f9d3363d",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 579,
       "offer_id": "3900ffe5d7cc0d5810d272c7",
