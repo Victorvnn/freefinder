@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:02:08.368322+00:00",
-  "last_successful_scan": "2026-12-23T06:02:08.337493+00:00",
+  "generated_at": "2026-12-23T13:51:22.412380+00:00",
+  "last_successful_scan": "2026-12-23T13:51:22.372480+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -32,7 +32,7 @@
       "ends_at": null,
       "published_at": "2026-12-22T18:01:38+00:00",
       "discovered_at": "2026-12-22T23:08:57.548664+00:00",
-      "checked_at": "2026-12-23T06:02:02.569778+00:00",
+      "checked_at": "2026-12-23T13:51:10.583824+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -45,17 +45,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-23T06:02:02.569778+00:00",
+          "checked_at": "2026-12-23T13:51:10.583824+00:00",
           "method": "public_rss",
-          "sha256": "7bc1ac1f18bb80a32251a8fe51397c47a3ced570b16eefcafd567fbce5fefe79",
+          "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sanicentro-sortea-su-friegasuelos-antipelusas-en-3-packs.html",
-          "checked_at": "2026-12-23T06:02:08.331238+00:00",
+          "checked_at": "2026-12-23T13:51:22.362805+00:00",
           "method": "public_html",
-          "sha256": "825e01fe5599ac8a780e0922bcaa7b65bc90f1acae889699336e10d91e5189a3",
+          "sha256": "89c5ada48277b82a3cd8bac6ad6f5626333a94b38e06cf44d3c625dba5578939",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -473,6 +473,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "140cf67a4793becd98227a81",
+      "name": "Gullón · con Tea Shop 3 packs de galletas y té",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "food",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+      "request_url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-23T08:01:30+00:00",
+      "discovered_at": "2026-12-23T13:51:10.582273+00:00",
+      "checked_at": "2026-12-23T13:51:10.582273+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-23T13:51:10.582273+00:00",
+          "method": "public_rss",
+          "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+          "checked_at": "2026-12-23T13:51:16.364370+00:00",
+          "method": "public_html",
+          "sha256": "dfcab9af7dacc565fb45d7f2e08787595d8d74e2722c9db5554c9eb6874703b0",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "15c14c5ae0c0bdbd6300e7e7",
@@ -1093,7 +1152,7 @@
       "ends_at": null,
       "published_at": "2026-12-22T20:01:44+00:00",
       "discovered_at": "2026-12-22T23:08:57.548037+00:00",
-      "checked_at": "2026-12-23T06:02:02.569233+00:00",
+      "checked_at": "2026-12-23T13:51:10.583069+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1106,17 +1165,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-23T06:02:02.569233+00:00",
+          "checked_at": "2026-12-23T13:51:10.583069+00:00",
           "method": "public_rss",
-          "sha256": "7bc1ac1f18bb80a32251a8fe51397c47a3ced570b16eefcafd567fbce5fefe79",
+          "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
-          "checked_at": "2026-12-23T06:02:05.340038+00:00",
+          "checked_at": "2026-12-23T13:51:19.750467+00:00",
           "method": "public_html",
-          "sha256": "82e502aed7b554bbdd87add405fa632a2e8c66606e463bb7ee88640e7496ea02",
+          "sha256": "d708c55484fb7acadd87c2ef0a0b94ce022e65cd81850aa0bae95597a6892ca5",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1240,6 +1299,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "32ef6423598b2f4c12b6717e",
+      "name": "Vichy · diez lotes de firmas de L’Oréal: 765 € cada uno",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+      "request_url": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-23T11:01:21+00:00",
+      "discovered_at": "2026-12-23T13:51:10.580079+00:00",
+      "checked_at": "2026-12-23T13:51:10.580079+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-23T13:51:10.580079+00:00",
+          "method": "public_rss",
+          "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+          "checked_at": "2026-12-23T13:51:13.365304+00:00",
+          "method": "public_html",
+          "sha256": "132042c09ec02321df0630967be71af16f1178b93ae4b690c2c745bb2738abed",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "33b93823f83ef059a01b6fe2",
@@ -4323,7 +4441,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-22T23:08:05.206812+00:00",
+      "checked_at": "2026-12-23T13:50:33.283051+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4336,9 +4454,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-22T23:08:05.206812+00:00",
+          "checked_at": "2026-12-23T13:50:33.283051+00:00",
           "method": "public_html",
-          "sha256": "699ace2327b9bc43be505ef92dd2909a31e295542cf98274f8ee103c324c21b8",
+          "sha256": "d1bfdc1644fcdf67f192834c2fba2a814bf4fd56784cbfabf5560e70748d59d8",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4350,7 +4468,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -6246,7 +6364,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-22T23:08:08.132322+00:00",
+      "checked_at": "2026-12-23T13:50:36.168851+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6259,9 +6377,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-22T23:08:08.132322+00:00",
+          "checked_at": "2026-12-23T13:50:36.168851+00:00",
           "method": "public_html",
-          "sha256": "0307727a88615fd3463c85fe5c2fd43a060eecd1570090ace5c67299a4fe8c28",
+          "sha256": "856630562bc5f0848b230391c389972c601f6f082b4dc42dbb8eaa9197760c50",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6273,7 +6391,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -6574,6 +6692,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 365,
+      "source": "promotion_rss",
+      "started_at": "2026-12-23T13:51:04.046205+00:00",
+      "finished_at": "2026-12-23T13:51:22.372480+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 364,
+      "source": "usgs_education",
+      "started_at": "2026-12-23T13:50:23.538369+00:00",
+      "finished_at": "2026-12-23T13:51:04.041557+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 363,
       "source": "promotion_rss",
@@ -7457,24 +7593,6 @@
       "error": null
     },
     {
-      "id": 265,
-      "source": "kvik_samples",
-      "started_at": "2026-12-09T11:25:29.904886+00:00",
-      "finished_at": "2026-12-09T11:25:33.277078+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 264,
-      "source": "bemz_samples",
-      "started_at": "2026-12-09T11:25:22.307536+00:00",
-      "finished_at": "2026-12-09T11:25:29.902454+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7485,6 +7603,262 @@
     }
   ],
   "revisions": [
+    {
+      "id": 599,
+      "offer_id": "140cf67a4793becd98227a81",
+      "at": "2026-12-23T13:51:22.364902+00:00",
+      "payload": {
+        "id": "140cf67a4793becd98227a81",
+        "name": "Gullón · con Tea Shop 3 packs de galletas y té",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+        "request_url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-23T08:01:30+00:00",
+        "discovered_at": "2026-12-23T13:51:10.582273+00:00",
+        "checked_at": "2026-12-23T13:51:10.582273+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-23T13:51:10.582273+00:00",
+            "method": "public_rss",
+            "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+            "checked_at": "2026-12-23T13:51:16.364370+00:00",
+            "method": "public_html",
+            "sha256": "dfcab9af7dacc565fb45d7f2e08787595d8d74e2722c9db5554c9eb6874703b0",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 598,
+      "offer_id": "32ef6423598b2f4c12b6717e",
+      "at": "2026-12-23T13:51:22.363683+00:00",
+      "payload": {
+        "id": "32ef6423598b2f4c12b6717e",
+        "name": "Vichy · diez lotes de firmas de L’Oréal: 765 € cada uno",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+        "request_url": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-23T11:01:21+00:00",
+        "discovered_at": "2026-12-23T13:51:10.580079+00:00",
+        "checked_at": "2026-12-23T13:51:10.580079+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-23T13:51:10.580079+00:00",
+            "method": "public_rss",
+            "sha256": "12a439b9dc8e2fbf9c575aafb8f89bc3aa94591c8a4928f7594af234974e7b9d",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
+            "checked_at": "2026-12-23T13:51:13.365304+00:00",
+            "method": "public_html",
+            "sha256": "132042c09ec02321df0630967be71af16f1178b93ae4b690c2c745bb2738abed",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 597,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-23T13:51:04.037030+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-22T23:08:08.132322+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-22T23:08:08.132322+00:00",
+            "method": "public_html",
+            "sha256": "0307727a88615fd3463c85fe5c2fd43a060eecd1570090ace5c67299a4fe8c28",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 596,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-23T13:51:04.035300+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-22T23:08:05.206812+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-22T23:08:05.206812+00:00",
+            "method": "public_html",
+            "sha256": "699ace2327b9bc43be505ef92dd2909a31e295542cf98274f8ee103c324c21b8",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 595,
       "offer_id": "f6e5a3d57532a058c515d605",
