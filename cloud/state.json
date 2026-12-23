@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:10:23.920974+00:00",
-  "last_successful_scan": "2026-12-22T23:10:23.835438+00:00",
+  "generated_at": "2026-12-23T06:02:08.368322+00:00",
+  "last_successful_scan": "2026-12-23T06:02:08.337493+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -32,7 +32,7 @@
       "ends_at": null,
       "published_at": "2026-12-22T18:01:38+00:00",
       "discovered_at": "2026-12-22T23:08:57.548664+00:00",
-      "checked_at": "2026-12-22T23:08:57.548664+00:00",
+      "checked_at": "2026-12-23T06:02:02.569778+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -45,7 +45,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-22T23:08:57.548664+00:00",
+          "checked_at": "2026-12-23T06:02:02.569778+00:00",
           "method": "public_rss",
           "sha256": "7bc1ac1f18bb80a32251a8fe51397c47a3ced570b16eefcafd567fbce5fefe79",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -53,9 +53,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sanicentro-sortea-su-friegasuelos-antipelusas-en-3-packs.html",
-          "checked_at": "2026-12-22T23:09:03.264030+00:00",
+          "checked_at": "2026-12-23T06:02:08.331238+00:00",
           "method": "public_html",
-          "sha256": "c2427929f42c0fd707958eaf761007dd00ad2c41b0928ae78a506fec8f6f888f",
+          "sha256": "825e01fe5599ac8a780e0922bcaa7b65bc90f1acae889699336e10d91e5189a3",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1093,7 +1093,7 @@
       "ends_at": null,
       "published_at": "2026-12-22T20:01:44+00:00",
       "discovered_at": "2026-12-22T23:08:57.548037+00:00",
-      "checked_at": "2026-12-22T23:08:57.548037+00:00",
+      "checked_at": "2026-12-23T06:02:02.569233+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1106,7 +1106,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-22T23:08:57.548037+00:00",
+          "checked_at": "2026-12-23T06:02:02.569233+00:00",
           "method": "public_rss",
           "sha256": "7bc1ac1f18bb80a32251a8fe51397c47a3ced570b16eefcafd567fbce5fefe79",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -1114,9 +1114,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
-          "checked_at": "2026-12-22T23:09:00.725752+00:00",
+          "checked_at": "2026-12-23T06:02:05.340038+00:00",
           "method": "public_html",
-          "sha256": "6a4a2d5598d134dd22bc98009b04e387c2e593a60bc9d69dc86a99e42f1d5743",
+          "sha256": "82e502aed7b554bbdd87add405fa632a2e8c66606e463bb7ee88640e7496ea02",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4350,7 +4350,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "current",
+      "source_status": "unreachable",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -6273,7 +6273,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "current",
+      "source_status": "unreachable",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -6574,6 +6574,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 363,
+      "source": "promotion_rss",
+      "started_at": "2026-12-23T06:01:55.904396+00:00",
+      "finished_at": "2026-12-23T06:02:08.337493+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": 362,
+      "source": "usgs_education",
+      "started_at": "2026-12-23T06:01:45.445941+00:00",
+      "finished_at": "2026-12-23T06:01:55.900639+00:00",
+      "status": "error",
+      "count": 0,
+      "error": "HTTPStatusError"
+    },
     {
       "id": 361,
       "source": "mgl_zero_products",
@@ -7457,24 +7475,6 @@
       "error": null
     },
     {
-      "id": 263,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-09T11:25:18.350853+00:00",
-      "finished_at": "2026-12-09T11:25:22.304695+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 262,
-      "source": "usgs_education",
-      "started_at": "2026-12-09T11:24:37.539703+00:00",
-      "finished_at": "2026-12-09T11:25:18.348139+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7485,6 +7485,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 595,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-23T06:01:55.898197+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-22T23:08:08.132322+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-22T23:08:08.132322+00:00",
+            "method": "public_html",
+            "sha256": "0307727a88615fd3463c85fe5c2fd43a060eecd1570090ace5c67299a4fe8c28",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "current",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 594,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-23T06:01:55.898097+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-22T23:08:05.206812+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-22T23:08:05.206812+00:00",
+            "method": "public_html",
+            "sha256": "699ace2327b9bc43be505ef92dd2909a31e295542cf98274f8ee103c324c21b8",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "current",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 593,
       "offer_id": "2a71d6b841f9cb274eef62e7",
