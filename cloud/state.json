@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:55:48.651990+00:00",
-  "last_successful_scan": "2026-12-24T13:55:48.611210+00:00",
+  "generated_at": "2026-12-24T22:57:18.513366+00:00",
+  "last_successful_scan": "2026-12-24T22:57:18.480485+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -268,7 +268,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T18:01:49+00:00",
       "discovered_at": "2026-12-23T22:58:10.013045+00:00",
-      "checked_at": "2026-12-24T13:55:27.811350+00:00",
+      "checked_at": "2026-12-24T22:57:03.285938+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -281,17 +281,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T13:55:27.811350+00:00",
+          "checked_at": "2026-12-24T22:57:03.285938+00:00",
           "method": "public_rss",
-          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
-          "checked_at": "2026-12-24T13:55:39.599153+00:00",
+          "checked_at": "2026-12-24T22:57:15.066437+00:00",
           "method": "public_html",
-          "sha256": "e2e7b2014cfa0a022bb2123464141721dd7d3633d518afcb89a11203972c122e",
+          "sha256": "334a1d92949e053b918a8bc5b485805de0014c7dacac1211e10a3c04d93c2836",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -327,7 +327,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T11:01:39+00:00",
       "discovered_at": "2026-12-24T13:55:27.809247+00:00",
-      "checked_at": "2026-12-24T13:55:27.809247+00:00",
+      "checked_at": "2026-12-24T22:57:03.284439+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -340,17 +340,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T13:55:27.809247+00:00",
+          "checked_at": "2026-12-24T22:57:03.284439+00:00",
           "method": "public_rss",
-          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-24T13:55:30.594437+00:00",
+          "checked_at": "2026-12-24T22:57:06.065865+00:00",
           "method": "public_html",
-          "sha256": "ec330276e9d3cd9dcd0f67e15af9941ca8b1bbbc3bf492502c9afa865cf3133e",
+          "sha256": "1c7602158f5d1949d18c2336aaddaaf6c023f000c727320f2a03cafef927c941",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -649,7 +649,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "15c14c5ae0c0bdbd6300e7e7",
@@ -1270,7 +1270,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T20:01:58+00:00",
       "discovered_at": "2026-12-23T22:58:10.012523+00:00",
-      "checked_at": "2026-12-24T13:55:27.810589+00:00",
+      "checked_at": "2026-12-24T22:57:03.285444+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1283,17 +1283,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T13:55:27.810589+00:00",
+          "checked_at": "2026-12-24T22:57:03.285444+00:00",
           "method": "public_rss",
-          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
-          "checked_at": "2026-12-24T13:55:36.594704+00:00",
+          "checked_at": "2026-12-24T22:57:12.061025+00:00",
           "method": "public_html",
-          "sha256": "a31cf804cbf99fabc78ed6efc7339703ff9dd44b5db858afbeacaa69326fdca7",
+          "sha256": "7c6ac90244c58142e7872ac5663eb93acf4a582de248bcc636de91ded0a81a40",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1357,7 +1357,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "3081214c116ee7204a69fc95",
@@ -1506,7 +1506,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T11:01:21+00:00",
       "discovered_at": "2026-12-23T13:51:10.580079+00:00",
-      "checked_at": "2026-12-24T13:55:27.812959+00:00",
+      "checked_at": "2026-12-24T22:57:03.287051+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1519,17 +1519,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T13:55:27.812959+00:00",
+          "checked_at": "2026-12-24T22:57:03.287051+00:00",
           "method": "public_rss",
-          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
-          "checked_at": "2026-12-24T13:55:42.601460+00:00",
+          "checked_at": "2026-12-24T22:57:18.472405+00:00",
           "method": "public_html",
-          "sha256": "1fc5c16a8e18da162a2eaae7fe7fc7621d66f8b6c06b3c15793dfad9389b8e24",
+          "sha256": "49452e1aa565e82a3d34f1a65130c6631e1f7e391f760f5f259db1dada813bd8",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4618,7 +4618,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-24T13:54:50.713127+00:00",
+      "checked_at": "2026-12-24T22:56:26.033360+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4631,9 +4631,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-24T13:54:50.713127+00:00",
+          "checked_at": "2026-12-24T22:56:26.033360+00:00",
           "method": "public_html",
-          "sha256": "179e1c46801624b2cbe5a7c1b7764fceb832b5f2daa3054c5c3ba365ab562c38",
+          "sha256": "7eb66df4d6d2452b1f2c1d278dbb442fdd00379b18e6f72cf03ddcc83c6d8121",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5033,7 +5033,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T08:01:10+00:00",
       "discovered_at": "2026-12-24T13:55:27.809927+00:00",
-      "checked_at": "2026-12-24T13:55:27.809927+00:00",
+      "checked_at": "2026-12-24T22:57:03.284926+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5046,17 +5046,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T13:55:27.809927+00:00",
+          "checked_at": "2026-12-24T22:57:03.284926+00:00",
           "method": "public_rss",
-          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
-          "checked_at": "2026-12-24T13:55:33.600965+00:00",
+          "checked_at": "2026-12-24T22:57:09.444027+00:00",
           "method": "public_html",
-          "sha256": "21e25378a349dc09cb61d5a186e7720c4fd78fc905c572b5f60c448eebb96709",
+          "sha256": "ac9969144ad82613a7cd94dcc0258edc3ab3452d64b28f830293b4e936daec94",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6600,7 +6600,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-24T13:54:53.738210+00:00",
+      "checked_at": "2026-12-24T22:56:28.958449+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6613,9 +6613,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-24T13:54:53.738210+00:00",
+          "checked_at": "2026-12-24T22:56:28.958449+00:00",
           "method": "public_html",
-          "sha256": "17f0e09c5682c92457b49f098e448e4165f1913a49298470a32cedd8e42883ac",
+          "sha256": "91e65f92d57d11b51be4715d231d5c7144064299aa0a9bbfa919dca6e724b4b1",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6928,6 +6928,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 377,
+      "source": "promotion_rss",
+      "started_at": "2026-12-24T22:56:56.761679+00:00",
+      "finished_at": "2026-12-24T22:57:18.480485+00:00",
+      "status": "ok",
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": 376,
+      "source": "usgs_education",
+      "started_at": "2026-12-24T22:56:16.248014+00:00",
+      "finished_at": "2026-12-24T22:56:56.757792+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 375,
       "source": "promotion_rss",
@@ -7811,24 +7829,6 @@
       "error": "ReadTimeout"
     },
     {
-      "id": 277,
-      "source": "promotion_rss",
-      "started_at": "2026-12-11T15:09:06.004195+00:00",
-      "finished_at": "2026-12-11T15:09:27.277598+00:00",
-      "status": "ok",
-      "count": 5,
-      "error": null
-    },
-    {
-      "id": 276,
-      "source": "usgs_education",
-      "started_at": "2026-12-11T15:08:25.285733+00:00",
-      "finished_at": "2026-12-11T15:09:06.001304+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7839,6 +7839,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 618,
+      "offer_id": "2fea04879a5154bf9a88dc17",
+      "at": "2026-12-24T22:57:18.477552+00:00",
+      "payload": {
+        "id": "2fea04879a5154bf9a88dc17",
+        "name": "Sephora · un año de maquillaje gratis",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
+        "request_url": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-22T20:01:44+00:00",
+        "discovered_at": "2026-12-22T23:08:57.548037+00:00",
+        "checked_at": "2026-12-24T13:55:27.815096+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-24T13:55:27.815096+00:00",
+            "method": "public_rss",
+            "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
+            "checked_at": "2026-12-24T13:55:48.599674+00:00",
+            "method": "public_html",
+            "sha256": "ba7f6849d409e2823ca5117506cdad875a78bc5755f1bb8c3e09a2b0dfe88939",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 617,
+      "offer_id": "140cf67a4793becd98227a81",
+      "at": "2026-12-24T22:57:18.477368+00:00",
+      "payload": {
+        "id": "140cf67a4793becd98227a81",
+        "name": "Gullón · con Tea Shop 3 packs de galletas y té",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "food",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+        "request_url": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-23T08:01:30+00:00",
+        "discovered_at": "2026-12-23T13:51:10.582273+00:00",
+        "checked_at": "2026-12-24T13:55:27.814476+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-24T13:55:27.814476+00:00",
+            "method": "public_rss",
+            "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
+            "checked_at": "2026-12-24T13:55:45.594642+00:00",
+            "method": "public_html",
+            "sha256": "0610f94595fb907f28f910f3363d7f9b843eac169d477bbda2ab43e189933c7d",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 616,
       "offer_id": "020c7e83391232f3047a8787",
