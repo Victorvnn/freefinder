@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:08:56.605438+00:00",
-  "last_successful_scan": "2026-12-24T06:08:56.546366+00:00",
+  "generated_at": "2026-12-24T13:55:48.651990+00:00",
+  "last_successful_scan": "2026-12-24T13:55:48.611210+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -60,7 +60,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "0307807c656c20dfa8f0a5f4",
@@ -268,7 +268,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T18:01:49+00:00",
       "discovered_at": "2026-12-23T22:58:10.013045+00:00",
-      "checked_at": "2026-12-24T06:07:18.097914+00:00",
+      "checked_at": "2026-12-24T13:55:27.811350+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -281,17 +281,76 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T06:07:18.097914+00:00",
+          "checked_at": "2026-12-24T13:55:27.811350+00:00",
           "method": "public_rss",
-          "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
-          "checked_at": "2026-12-24T06:07:23.716699+00:00",
+          "checked_at": "2026-12-24T13:55:39.599153+00:00",
           "method": "public_html",
-          "sha256": "681f69ad9b0b5ffbd1d1d814ee648ad8866d54946e58af2c557b1932aca39201",
+          "sha256": "e2e7b2014cfa0a022bb2123464141721dd7d3633d518afcb89a11203972c122e",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
+      "id": "090e6cd062615e23dab1f9ad",
+      "name": "Eucerin · 10 protocolos Hyaluron-Filler +Elasticity",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+      "request_url": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-24T11:01:39+00:00",
+      "discovered_at": "2026-12-24T13:55:27.809247+00:00",
+      "checked_at": "2026-12-24T13:55:27.809247+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-24T13:55:27.809247+00:00",
+          "method": "public_rss",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+          "checked_at": "2026-12-24T13:55:30.594437+00:00",
+          "method": "public_html",
+          "sha256": "ec330276e9d3cd9dcd0f67e15af9941ca8b1bbbc3bf492502c9afa865cf3133e",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -562,7 +621,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T08:01:30+00:00",
       "discovered_at": "2026-12-23T13:51:10.582273+00:00",
-      "checked_at": "2026-12-24T06:07:18.100412+00:00",
+      "checked_at": "2026-12-24T13:55:27.814476+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -575,17 +634,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T06:07:18.100412+00:00",
+          "checked_at": "2026-12-24T13:55:27.814476+00:00",
           "method": "public_rss",
-          "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/gullon-sortea-con-tea-shop-3-packs-de-galletas-y-te.html",
-          "checked_at": "2026-12-24T06:07:30.093357+00:00",
+          "checked_at": "2026-12-24T13:55:45.594642+00:00",
           "method": "public_html",
-          "sha256": "33c0133b719cd0f7191cfcd4bb7093c11b7d4ca45ad638a6da3494f05df83d7e",
+          "sha256": "0610f94595fb907f28f910f3363d7f9b843eac169d477bbda2ab43e189933c7d",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1211,7 +1270,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T20:01:58+00:00",
       "discovered_at": "2026-12-23T22:58:10.012523+00:00",
-      "checked_at": "2026-12-24T06:07:18.097345+00:00",
+      "checked_at": "2026-12-24T13:55:27.810589+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1224,17 +1283,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T06:07:18.097345+00:00",
+          "checked_at": "2026-12-24T13:55:27.810589+00:00",
           "method": "public_rss",
-          "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
-          "checked_at": "2026-12-24T06:07:20.719152+00:00",
+          "checked_at": "2026-12-24T13:55:36.594704+00:00",
           "method": "public_html",
-          "sha256": "3ce2168830e8ae6ca1eb61c0ee57568d3bd4bb13d07a6cf13dbf33be17cd89f6",
+          "sha256": "a31cf804cbf99fabc78ed6efc7339703ff9dd44b5db858afbeacaa69326fdca7",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1270,7 +1329,7 @@
       "ends_at": null,
       "published_at": "2026-12-22T20:01:44+00:00",
       "discovered_at": "2026-12-22T23:08:57.548037+00:00",
-      "checked_at": "2026-12-24T06:07:18.101034+00:00",
+      "checked_at": "2026-12-24T13:55:27.815096+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1283,17 +1342,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T06:07:18.101034+00:00",
+          "checked_at": "2026-12-24T13:55:27.815096+00:00",
           "method": "public_rss",
-          "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sephora-sortea-un-ano-de-maquillaje-gratis-2.html",
-          "checked_at": "2026-12-24T06:07:32.713663+00:00",
+          "checked_at": "2026-12-24T13:55:48.599674+00:00",
           "method": "public_html",
-          "sha256": "a50bf954db289c11a6194c03e9f5e2d804d48ddd216bf3fdfa4b93f0144f16b8",
+          "sha256": "ba7f6849d409e2823ca5117506cdad875a78bc5755f1bb8c3e09a2b0dfe88939",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1447,7 +1506,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T11:01:21+00:00",
       "discovered_at": "2026-12-23T13:51:10.580079+00:00",
-      "checked_at": "2026-12-24T06:07:18.099182+00:00",
+      "checked_at": "2026-12-24T13:55:27.812959+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1460,17 +1519,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T06:07:18.099182+00:00",
+          "checked_at": "2026-12-24T13:55:27.812959+00:00",
           "method": "public_rss",
-          "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
-          "checked_at": "2026-12-24T06:07:26.718827+00:00",
+          "checked_at": "2026-12-24T13:55:42.601460+00:00",
           "method": "public_html",
-          "sha256": "7bc82e94c18ba1bed739c428d427eebfd855ac8f0000b3d5d3d940d6600600bd",
+          "sha256": "1fc5c16a8e18da162a2eaae7fe7fc7621d66f8b6c06b3c15793dfad9389b8e24",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4559,7 +4618,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-23T22:57:31.966805+00:00",
+      "checked_at": "2026-12-24T13:54:50.713127+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4572,9 +4631,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-23T22:57:31.966805+00:00",
+          "checked_at": "2026-12-24T13:54:50.713127+00:00",
           "method": "public_html",
-          "sha256": "09b19c4559d691ad74626adf6ca9db07c42e1670099498224876e6f8583913a9",
+          "sha256": "179e1c46801624b2cbe5a7c1b7764fceb832b5f2daa3054c5c3ba365ab562c38",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4586,7 +4645,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -4944,6 +5003,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "b3d7b242dafc6ef1205163f8",
+      "name": "Leche Celta · dos packs +Proteína con pistola de masaje",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "electronics",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+      "request_url": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-24T08:01:10+00:00",
+      "discovered_at": "2026-12-24T13:55:27.809927+00:00",
+      "checked_at": "2026-12-24T13:55:27.809927+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-24T13:55:27.809927+00:00",
+          "method": "public_rss",
+          "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+          "checked_at": "2026-12-24T13:55:33.600965+00:00",
+          "method": "public_html",
+          "sha256": "21e25378a349dc09cb61d5a186e7720c4fd78fc905c572b5f60c448eebb96709",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "b3f0a05b213f55d8b1e621b0",
@@ -6482,7 +6600,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-23T22:57:35.015864+00:00",
+      "checked_at": "2026-12-24T13:54:53.738210+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6495,9 +6613,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-23T22:57:35.015864+00:00",
+          "checked_at": "2026-12-24T13:54:53.738210+00:00",
           "method": "public_html",
-          "sha256": "fe7161434e7e94158129a745fe5ec5ea06fcf2698935777dd85e7054e306ef90",
+          "sha256": "17f0e09c5682c92457b49f098e448e4165f1913a49298470a32cedd8e42883ac",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6509,7 +6627,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -6810,6 +6928,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 375,
+      "source": "promotion_rss",
+      "started_at": "2026-12-24T13:55:21.302334+00:00",
+      "finished_at": "2026-12-24T13:55:48.611210+00:00",
+      "status": "ok",
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": 374,
+      "source": "usgs_education",
+      "started_at": "2026-12-24T13:54:40.847988+00:00",
+      "finished_at": "2026-12-24T13:55:21.298051+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 373,
       "source": "mgl_zero_products",
@@ -7693,24 +7829,6 @@
       "error": null
     },
     {
-      "id": 275,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-10T22:47:02.618113+00:00",
-      "finished_at": "2026-12-10T22:48:23.297145+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 274,
-      "source": "promotion_rss",
-      "started_at": "2026-12-10T22:46:38.227323+00:00",
-      "finished_at": "2026-12-10T22:47:02.614963+00:00",
-      "status": "ok",
-      "count": 6,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7721,6 +7839,326 @@
     }
   ],
   "revisions": [
+    {
+      "id": 616,
+      "offer_id": "020c7e83391232f3047a8787",
+      "at": "2026-12-24T13:55:48.608316+00:00",
+      "payload": {
+        "id": "020c7e83391232f3047a8787",
+        "name": "Sanicentro · su Friegasuelos Antipelusas en 3 packs",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "pets",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/sanicentro-sortea-su-friegasuelos-antipelusas-en-3-packs.html",
+        "request_url": "https://regalosymuestrasgratis.com/sanicentro-sortea-su-friegasuelos-antipelusas-en-3-packs.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-22T18:01:38+00:00",
+        "discovered_at": "2026-12-22T23:08:57.548664+00:00",
+        "checked_at": "2026-12-24T06:07:18.101521+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-24T06:07:18.101521+00:00",
+            "method": "public_rss",
+            "sha256": "da4fb7f4fa8051194c09b8698a9290dce63a35c04c79aeb1a871285c7237ad22",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/sanicentro-sortea-su-friegasuelos-antipelusas-en-3-packs.html",
+            "checked_at": "2026-12-24T06:07:35.753425+00:00",
+            "method": "public_html",
+            "sha256": "b2f0d5a26bf86c7e8bcfa14e250964f2b6ceb3c871c305b0a2f18c988a97cc7f",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 615,
+      "offer_id": "b3d7b242dafc6ef1205163f8",
+      "at": "2026-12-24T13:55:48.601822+00:00",
+      "payload": {
+        "id": "b3d7b242dafc6ef1205163f8",
+        "name": "Leche Celta · dos packs +Proteína con pistola de masaje",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "electronics",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+        "request_url": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-24T08:01:10+00:00",
+        "discovered_at": "2026-12-24T13:55:27.809927+00:00",
+        "checked_at": "2026-12-24T13:55:27.809927+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-24T13:55:27.809927+00:00",
+            "method": "public_rss",
+            "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
+            "checked_at": "2026-12-24T13:55:33.600965+00:00",
+            "method": "public_html",
+            "sha256": "21e25378a349dc09cb61d5a186e7720c4fd78fc905c572b5f60c448eebb96709",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 614,
+      "offer_id": "090e6cd062615e23dab1f9ad",
+      "at": "2026-12-24T13:55:48.600663+00:00",
+      "payload": {
+        "id": "090e6cd062615e23dab1f9ad",
+        "name": "Eucerin · 10 protocolos Hyaluron-Filler +Elasticity",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+        "request_url": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-24T11:01:39+00:00",
+        "discovered_at": "2026-12-24T13:55:27.809247+00:00",
+        "checked_at": "2026-12-24T13:55:27.809247+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-24T13:55:27.809247+00:00",
+            "method": "public_rss",
+            "sha256": "5df9dd10f8b3c65351a98ab4832f06b5192037167adeb1c5d001deffd79e7749",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
+            "checked_at": "2026-12-24T13:55:30.594437+00:00",
+            "method": "public_html",
+            "sha256": "ec330276e9d3cd9dcd0f67e15af9941ca8b1bbbc3bf492502c9afa865cf3133e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 613,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-24T13:55:21.293485+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-23T22:57:35.015864+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-23T22:57:35.015864+00:00",
+            "method": "public_html",
+            "sha256": "fe7161434e7e94158129a745fe5ec5ea06fcf2698935777dd85e7054e306ef90",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 612,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-24T13:55:21.291791+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-23T22:57:31.966805+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-23T22:57:31.966805+00:00",
+            "method": "public_html",
+            "sha256": "09b19c4559d691ad74626adf6ca9db07c42e1670099498224876e6f8583913a9",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 611,
       "offer_id": "64b0c07a88cb37781ad9e05a",
