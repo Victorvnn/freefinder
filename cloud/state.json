@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:57:18.513366+00:00",
-  "last_successful_scan": "2026-12-24T22:57:18.480485+00:00",
+  "generated_at": "2026-12-25T06:02:11.874648+00:00",
+  "last_successful_scan": "2026-12-25T06:02:11.833690+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -268,7 +268,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T18:01:49+00:00",
       "discovered_at": "2026-12-23T22:58:10.013045+00:00",
-      "checked_at": "2026-12-24T22:57:03.285938+00:00",
+      "checked_at": "2026-12-25T06:01:57.124349+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -281,7 +281,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T22:57:03.285938+00:00",
+          "checked_at": "2026-12-25T06:01:57.124349+00:00",
           "method": "public_rss",
           "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -289,9 +289,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
-          "checked_at": "2026-12-24T22:57:15.066437+00:00",
+          "checked_at": "2026-12-25T06:02:08.816922+00:00",
           "method": "public_html",
-          "sha256": "334a1d92949e053b918a8bc5b485805de0014c7dacac1211e10a3c04d93c2836",
+          "sha256": "cde473e5f87855cb2fffbbdbd331d6d7aa0071a697fb1efae0499c90d362ab19",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -327,7 +327,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T11:01:39+00:00",
       "discovered_at": "2026-12-24T13:55:27.809247+00:00",
-      "checked_at": "2026-12-24T22:57:03.284439+00:00",
+      "checked_at": "2026-12-25T06:01:57.122846+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -340,7 +340,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T22:57:03.284439+00:00",
+          "checked_at": "2026-12-25T06:01:57.122846+00:00",
           "method": "public_rss",
           "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -348,9 +348,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-24T22:57:06.065865+00:00",
+          "checked_at": "2026-12-25T06:01:59.835177+00:00",
           "method": "public_html",
-          "sha256": "1c7602158f5d1949d18c2336aaddaaf6c023f000c727320f2a03cafef927c941",
+          "sha256": "8ac2b3086dea00a2541a67ef3a58400f48304c544ba12b9653cfe1ff4df7b157",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1270,7 +1270,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T20:01:58+00:00",
       "discovered_at": "2026-12-23T22:58:10.012523+00:00",
-      "checked_at": "2026-12-24T22:57:03.285444+00:00",
+      "checked_at": "2026-12-25T06:01:57.123865+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1283,7 +1283,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T22:57:03.285444+00:00",
+          "checked_at": "2026-12-25T06:01:57.123865+00:00",
           "method": "public_rss",
           "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -1291,9 +1291,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
-          "checked_at": "2026-12-24T22:57:12.061025+00:00",
+          "checked_at": "2026-12-25T06:02:06.211712+00:00",
           "method": "public_html",
-          "sha256": "7c6ac90244c58142e7872ac5663eb93acf4a582de248bcc636de91ded0a81a40",
+          "sha256": "150620c6d5d1495b4adff884e4f913ae5647190d2c2227e55a9a4a4ad47fffb2",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1506,7 +1506,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T11:01:21+00:00",
       "discovered_at": "2026-12-23T13:51:10.580079+00:00",
-      "checked_at": "2026-12-24T22:57:03.287051+00:00",
+      "checked_at": "2026-12-25T06:01:57.125415+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1519,7 +1519,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T22:57:03.287051+00:00",
+          "checked_at": "2026-12-25T06:01:57.125415+00:00",
           "method": "public_rss",
           "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -1527,9 +1527,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/vichy-sortea-diez-lotes-de-firmas-de-loreal-765-e-cada-uno.html",
-          "checked_at": "2026-12-24T22:57:18.472405+00:00",
+          "checked_at": "2026-12-25T06:02:11.824989+00:00",
           "method": "public_html",
-          "sha256": "49452e1aa565e82a3d34f1a65130c6631e1f7e391f760f5f259db1dada813bd8",
+          "sha256": "5d52f35a788c8ce5b9648d18d71bf02e8e6a93105e2bf0b523dcf507abc7b0df",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4645,7 +4645,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "current",
+      "source_status": "unreachable",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -5033,7 +5033,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T08:01:10+00:00",
       "discovered_at": "2026-12-24T13:55:27.809927+00:00",
-      "checked_at": "2026-12-24T22:57:03.284926+00:00",
+      "checked_at": "2026-12-25T06:01:57.123366+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5046,7 +5046,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-24T22:57:03.284926+00:00",
+          "checked_at": "2026-12-25T06:01:57.123366+00:00",
           "method": "public_rss",
           "sha256": "837d95d3cc32aaf14816601941d36d332f1fe80b7a1ab9ff39d38c8f4bdc1721",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -5054,9 +5054,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
-          "checked_at": "2026-12-24T22:57:09.444027+00:00",
+          "checked_at": "2026-12-25T06:02:02.816799+00:00",
           "method": "public_html",
-          "sha256": "ac9969144ad82613a7cd94dcc0258edc3ab3452d64b28f830293b4e936daec94",
+          "sha256": "f19f1541cf3f151a73e2e777b9b1188b77eb54105d8e8398c49f769428fc5630",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6627,7 +6627,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "current",
+      "source_status": "unreachable",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -6928,6 +6928,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 379,
+      "source": "promotion_rss",
+      "started_at": "2026-12-25T06:01:50.380213+00:00",
+      "finished_at": "2026-12-25T06:02:11.833690+00:00",
+      "status": "ok",
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": 378,
+      "source": "usgs_education",
+      "started_at": "2026-12-25T06:01:30.160239+00:00",
+      "finished_at": "2026-12-25T06:01:50.345336+00:00",
+      "status": "error",
+      "count": 0,
+      "error": "ReadTimeout"
+    },
     {
       "id": 377,
       "source": "promotion_rss",
@@ -7811,24 +7829,6 @@
       "error": null
     },
     {
-      "id": 279,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-12T09:36:14.418384+00:00",
-      "finished_at": "2026-12-12T09:36:18.353619+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 278,
-      "source": "usgs_education",
-      "started_at": "2026-12-12T09:35:49.683763+00:00",
-      "finished_at": "2026-12-12T09:36:14.413290+00:00",
-      "status": "error",
-      "count": 0,
-      "error": "ReadTimeout"
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7839,6 +7839,134 @@
     }
   ],
   "revisions": [
+    {
+      "id": 620,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-25T06:01:50.342382+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-24T22:56:28.958449+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-24T22:56:28.958449+00:00",
+            "method": "public_html",
+            "sha256": "91e65f92d57d11b51be4715d231d5c7144064299aa0a9bbfa919dca6e724b4b1",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "current",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 619,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-25T06:01:50.342254+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-24T22:56:26.033360+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-24T22:56:26.033360+00:00",
+            "method": "public_html",
+            "sha256": "7eb66df4d6d2452b1f2c1d278dbb442fdd00379b18e6f72cf03ddcc83c6d8121",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "current",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 618,
       "offer_id": "2fea04879a5154bf9a88dc17",
