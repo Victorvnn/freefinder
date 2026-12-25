@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:51:18.648413+00:00",
-  "last_successful_scan": "2026-12-25T13:51:18.564305+00:00",
+  "generated_at": "2026-12-25T22:57:31.487809+00:00",
+  "last_successful_scan": "2026-12-25T22:57:31.459369+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -296,7 +296,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "090e6cd062615e23dab1f9ad",
@@ -327,7 +327,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T11:01:39+00:00",
       "discovered_at": "2026-12-24T13:55:27.809247+00:00",
-      "checked_at": "2026-12-25T13:49:43.156166+00:00",
+      "checked_at": "2026-12-25T22:57:19.650596+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -340,17 +340,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-25T13:49:43.156166+00:00",
+          "checked_at": "2026-12-25T22:57:19.650596+00:00",
           "method": "public_rss",
-          "sha256": "66f0e2b3f57c8c2252f496852a824ea82786dadaf7c880eb6807f4d43c90f32d",
+          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-25T13:49:49.145573+00:00",
+          "checked_at": "2026-12-25T22:57:25.456683+00:00",
           "method": "public_html",
-          "sha256": "3848462ed6613da7a98ddd77e8200b3c7b2aa1bc414869e9fb831f94f1541cc0",
+          "sha256": "eeba7c34c8fb04aa8dd480487c258d6f4e43ad370a78c5b84d9120390ad792aa",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1270,7 +1270,7 @@
       "ends_at": null,
       "published_at": "2026-12-23T20:01:58+00:00",
       "discovered_at": "2026-12-23T22:58:10.012523+00:00",
-      "checked_at": "2026-12-25T13:49:43.157251+00:00",
+      "checked_at": "2026-12-25T22:57:19.651492+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1283,17 +1283,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-25T13:49:43.157251+00:00",
+          "checked_at": "2026-12-25T22:57:19.651492+00:00",
           "method": "public_rss",
-          "sha256": "66f0e2b3f57c8c2252f496852a824ea82786dadaf7c880eb6807f4d43c90f32d",
+          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
-          "checked_at": "2026-12-25T13:49:55.185438+00:00",
+          "checked_at": "2026-12-25T22:57:31.451204+00:00",
           "method": "public_html",
-          "sha256": "1494833c8458c9e69e9b41458b150de103cd9b00a06785032c4ed151b73e9b38",
+          "sha256": "ad4475e2775ae7d7f1efbe6b1f11bd5899d911536aeee072bea3feb054c03ce8",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4618,7 +4618,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-25T13:48:51.906734+00:00",
+      "checked_at": "2026-12-25T22:56:42.201731+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4631,9 +4631,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-25T13:48:51.906734+00:00",
+          "checked_at": "2026-12-25T22:56:42.201731+00:00",
           "method": "public_html",
-          "sha256": "4c841ef8817f84329c0a6051b39ae140e029a0334eb871e6074112b75cc73dc7",
+          "sha256": "3da53e877cd6f365146a53fa8c991ae42975d87bc371bbfd783e32a0ee119fa9",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5033,7 +5033,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T08:01:10+00:00",
       "discovered_at": "2026-12-24T13:55:27.809927+00:00",
-      "checked_at": "2026-12-25T13:49:43.156744+00:00",
+      "checked_at": "2026-12-25T22:57:19.651019+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5046,17 +5046,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-25T13:49:43.156744+00:00",
+          "checked_at": "2026-12-25T22:57:19.651019+00:00",
           "method": "public_rss",
-          "sha256": "66f0e2b3f57c8c2252f496852a824ea82786dadaf7c880eb6807f4d43c90f32d",
+          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
-          "checked_at": "2026-12-25T13:49:51.801978+00:00",
+          "checked_at": "2026-12-25T22:57:28.456284+00:00",
           "method": "public_html",
-          "sha256": "c1461c15778c656a33e5d83ebb30a8431346aee81d680eca7db7ee5a26ad93bd",
+          "sha256": "b3ce1da86c46c78791da18980cde7964879c00c1e75565b73d2dc60073864dbf",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6602,7 +6602,7 @@
       "ends_at": null,
       "published_at": "2026-12-25T12:01:50+00:00",
       "discovered_at": "2026-12-25T13:49:43.152904+00:00",
-      "checked_at": "2026-12-25T13:49:43.152904+00:00",
+      "checked_at": "2026-12-25T22:57:19.647716+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6615,17 +6615,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-25T13:49:43.152904+00:00",
+          "checked_at": "2026-12-25T22:57:19.647716+00:00",
           "method": "public_rss",
-          "sha256": "66f0e2b3f57c8c2252f496852a824ea82786dadaf7c880eb6807f4d43c90f32d",
+          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/two-poles-sortea-3-premios-de-cosmetica-y-joyas-de-murona.html",
-          "checked_at": "2026-12-25T13:49:45.801100+00:00",
+          "checked_at": "2026-12-25T22:57:22.456254+00:00",
           "method": "public_html",
-          "sha256": "52377a977145bcba488f88996286ecd8ed5f1b660e9c9c3d8bfbe784bb74aa55",
+          "sha256": "765034557d93804d2a5e0ddaba14241d47d48df3557ab4b20854e31d2ea59425",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6659,7 +6659,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-25T13:48:54.521814+00:00",
+      "checked_at": "2026-12-25T22:56:45.184344+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6672,9 +6672,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-25T13:48:54.521814+00:00",
+          "checked_at": "2026-12-25T22:56:45.184344+00:00",
           "method": "public_html",
-          "sha256": "f8f654f52f9e4820d9ce1b3d8c95279cb65dcda7641f29e24b8f1118cdfb2255",
+          "sha256": "1e42cae27b38fdc19d7a87df4cfce3b5ed9fbedc98beed20a73205e4efd7182e",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6987,6 +6987,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 387,
+      "source": "promotion_rss",
+      "started_at": "2026-12-25T22:57:13.191884+00:00",
+      "finished_at": "2026-12-25T22:57:31.459369+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 386,
+      "source": "usgs_education",
+      "started_at": "2026-12-25T22:56:32.932702+00:00",
+      "finished_at": "2026-12-25T22:57:13.188073+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 385,
       "source": "mgl_zero_products",
@@ -7870,24 +7888,6 @@
       "error": null
     },
     {
-      "id": 287,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-13T21:39:35.347209+00:00",
-      "finished_at": "2026-12-13T21:39:39.406488+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 286,
-      "source": "usgs_education",
-      "started_at": "2026-12-13T21:38:54.956566+00:00",
-      "finished_at": "2026-12-13T21:39:35.344726+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7898,6 +7898,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 633,
+      "offer_id": "0727000e65a71e4993fc63b0",
+      "at": "2026-12-25T22:57:31.456874+00:00",
+      "payload": {
+        "id": "0727000e65a71e4993fc63b0",
+        "name": "El Corte Inglés Beauty · 9 cofres de belleza",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
+        "request_url": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-23T18:01:49+00:00",
+        "discovered_at": "2026-12-23T22:58:10.013045+00:00",
+        "checked_at": "2026-12-25T13:49:43.157717+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-25T13:49:43.157717+00:00",
+            "method": "public_rss",
+            "sha256": "66f0e2b3f57c8c2252f496852a824ea82786dadaf7c880eb6807f4d43c90f32d",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/el-corte-ingles-beauty-sortea-9-cofres-de-belleza.html",
+            "checked_at": "2026-12-25T13:49:57.799836+00:00",
+            "method": "public_html",
+            "sha256": "b39921025d5e9d71412c2d42dad8608f29a313baa056ac7cc2cf2148faffd49e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 632,
       "offer_id": "32ef6423598b2f4c12b6717e",
