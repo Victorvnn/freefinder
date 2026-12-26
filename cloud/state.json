@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T05:55:30.169127+00:00",
-  "last_successful_scan": "2026-12-26T05:55:30.128524+00:00",
+  "generated_at": "2026-12-26T13:05:50.317412+00:00",
+  "last_successful_scan": "2026-12-26T13:05:50.276669+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -327,7 +327,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T11:01:39+00:00",
       "discovered_at": "2026-12-24T13:55:27.809247+00:00",
-      "checked_at": "2026-12-26T05:55:18.417807+00:00",
+      "checked_at": "2026-12-26T13:05:41.496505+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -340,17 +340,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-26T05:55:18.417807+00:00",
+          "checked_at": "2026-12-26T13:05:41.496505+00:00",
           "method": "public_rss",
-          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
+          "sha256": "8cdab0da92bcc2d3ce6e9d495f6b01f054b00afec672fb201a537726da50a858",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/eucerin-sortea-10-protocolos-hyaluron-filler-elasticity.html",
-          "checked_at": "2026-12-26T05:55:24.117933+00:00",
+          "checked_at": "2026-12-26T13:05:47.268611+00:00",
           "method": "public_html",
-          "sha256": "4a8e2e80b9d3b8ba90188993f7fbadcb6f2a8e8a7b9cfda88e24620394159fe3",
+          "sha256": "c29755a0b07fe19fc66c122fc0771c63feb67a870723cc8099cb24e602493a72",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1298,7 +1298,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "2fea04879a5154bf9a88dc17",
@@ -4618,7 +4618,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-26T05:54:41.182252+00:00",
+      "checked_at": "2026-12-26T13:05:03.911226+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4631,9 +4631,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-26T05:54:41.182252+00:00",
+          "checked_at": "2026-12-26T13:05:03.911226+00:00",
           "method": "public_html",
-          "sha256": "15e466707de165c59091f6314e987e7a6902635205e2a660429de811f5c643f7",
+          "sha256": "5873788e4c6c7845e3f34701e89680aa9c77ee4bd7f313f5841ede75863996ea",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5033,7 +5033,7 @@
       "ends_at": null,
       "published_at": "2026-12-24T08:01:10+00:00",
       "discovered_at": "2026-12-24T13:55:27.809927+00:00",
-      "checked_at": "2026-12-26T05:55:18.418525+00:00",
+      "checked_at": "2026-12-26T13:05:41.497260+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5046,17 +5046,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-26T05:55:18.418525+00:00",
+          "checked_at": "2026-12-26T13:05:41.497260+00:00",
           "method": "public_rss",
-          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
+          "sha256": "8cdab0da92bcc2d3ce6e9d495f6b01f054b00afec672fb201a537726da50a858",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/leche-celta-sortea-dos-packs-proteina-con-pistola-de-masaje.html",
-          "checked_at": "2026-12-26T05:55:27.117158+00:00",
+          "checked_at": "2026-12-26T13:05:50.268366+00:00",
           "method": "public_html",
-          "sha256": "18ae4eb490e3ce0b79c377d0b034372403b8207913b633d4874d3f643570ae7f",
+          "sha256": "47ca0dda99bfd211756ced28a38b2ba156bb5fec7287d8e2d0648eb16047cd74",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6602,7 +6602,7 @@
       "ends_at": null,
       "published_at": "2026-12-25T12:01:50+00:00",
       "discovered_at": "2026-12-25T13:49:43.152904+00:00",
-      "checked_at": "2026-12-26T05:55:18.413245+00:00",
+      "checked_at": "2026-12-26T13:05:41.491761+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6615,17 +6615,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-26T05:55:18.413245+00:00",
+          "checked_at": "2026-12-26T13:05:41.491761+00:00",
           "method": "public_rss",
-          "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
+          "sha256": "8cdab0da92bcc2d3ce6e9d495f6b01f054b00afec672fb201a537726da50a858",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/two-poles-sortea-3-premios-de-cosmetica-y-joyas-de-murona.html",
-          "checked_at": "2026-12-26T05:55:21.121715+00:00",
+          "checked_at": "2026-12-26T13:05:44.272894+00:00",
           "method": "public_html",
-          "sha256": "22914d4a0f8a80e77a8dff2dfa5fa061ee625d6259061960f0ced05dac618fce",
+          "sha256": "24ed72edeb71fc8b68faa0faeaf2b5fc25c025bb1e9c94f474f922b22a7f3b69",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6659,7 +6659,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-26T05:54:44.149370+00:00",
+      "checked_at": "2026-12-26T13:05:07.446046+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6672,9 +6672,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-26T05:54:44.149370+00:00",
+          "checked_at": "2026-12-26T13:05:07.446046+00:00",
           "method": "public_html",
-          "sha256": "a66ed6180c4d96a5b3d748860ffc41048b4e4c740163d2e113f7839cef4227a8",
+          "sha256": "777dc497460d0344a7943216c989a40871766443e7df6e8e18ab847edd0983ea",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6987,6 +6987,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 391,
+      "source": "promotion_rss",
+      "started_at": "2026-12-26T13:05:34.998428+00:00",
+      "finished_at": "2026-12-26T13:05:50.276669+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 390,
+      "source": "usgs_education",
+      "started_at": "2026-12-26T13:04:54.570471+00:00",
+      "finished_at": "2026-12-26T13:05:34.992988+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 389,
       "source": "promotion_rss",
@@ -7870,24 +7888,6 @@
       "error": null
     },
     {
-      "id": 291,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-13T21:40:07.663411+00:00",
-      "finished_at": "2026-12-13T21:41:28.173338+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 290,
-      "source": "promotion_rss",
-      "started_at": "2026-12-13T21:39:49.242394+00:00",
-      "finished_at": "2026-12-13T21:40:07.661280+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7898,6 +7898,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 634,
+      "offer_id": "2ddb14dce5a385ac5db61432",
+      "at": "2026-12-26T13:05:50.273676+00:00",
+      "payload": {
+        "id": "2ddb14dce5a385ac5db61432",
+        "name": "Philadelphia y Carmencita · 5 lotes de quesos y sazonadores",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
+        "request_url": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-23T20:01:58+00:00",
+        "discovered_at": "2026-12-23T22:58:10.012523+00:00",
+        "checked_at": "2026-12-26T05:55:18.419286+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-26T05:55:18.419286+00:00",
+            "method": "public_rss",
+            "sha256": "a9cb50bd0d3e4c3682059765ceabadb580e5266498dce79f637f0b33b5d5880d",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/philadelphia-y-carmencita-sortean-5-lotes-de-quesos-y-sazonadores.html",
+            "checked_at": "2026-12-26T05:55:30.119086+00:00",
+            "method": "public_html",
+            "sha256": "f315cb83adecc70536c7635f194be1a1ffc2aaba220a8a68cb5a8b1a6f5b7c7e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 633,
       "offer_id": "0727000e65a71e4993fc63b0",
