@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:47:38.620227+00:00",
-  "last_successful_scan": "2026-12-27T05:47:38.583453+00:00",
+  "generated_at": "2026-12-27T13:19:43.111762+00:00",
+  "last_successful_scan": "2026-12-27T13:19:43.069724+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -472,6 +472,65 @@
         }
       ],
       "source_id": "bemz_samples",
+      "source_status": "current"
+    },
+    {
+      "id": "126ac3f41a36fded62a262fa",
+      "name": "Planeta Huerto · una cafetera Breville Barista Sense",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "appliances",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+      "request_url": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-27T08:01:12+00:00",
+      "discovered_at": "2026-12-27T13:19:34.265115+00:00",
+      "checked_at": "2026-12-27T13:19:34.265115+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-27T13:19:34.265115+00:00",
+          "method": "public_rss",
+          "sha256": "6b99ecc32437296318e7da9a7510d72f88fabb4c14c35ee3790e9eb0d12d57d9",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+          "checked_at": "2026-12-27T13:19:37.062310+00:00",
+          "method": "public_html",
+          "sha256": "98c4798fef3aba4057f76be82adbc54acc7026dae7bc60ad8c8f2db055ded97c",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
       "source_status": "current"
     },
     {
@@ -4618,7 +4677,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-27T05:46:55.541627+00:00",
+      "checked_at": "2026-12-27T13:18:56.483147+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4631,9 +4690,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-27T05:46:55.541627+00:00",
+          "checked_at": "2026-12-27T13:18:56.483147+00:00",
           "method": "public_html",
-          "sha256": "e53ba926142e43154ab6ea3c3b3b3e24de79d64d57a905940379086479187a0c",
+          "sha256": "89d3e4f236fd4cf0c0a5d57b49ce4413f726a8258da96196ca79c22113f6328d",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6258,7 +6317,7 @@
       "ends_at": null,
       "published_at": "2026-12-26T20:01:18+00:00",
       "discovered_at": "2026-12-26T21:52:15.000252+00:00",
-      "checked_at": "2026-12-27T05:47:32.878522+00:00",
+      "checked_at": "2026-12-27T13:19:34.266056+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6271,17 +6330,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-27T05:47:32.878522+00:00",
+          "checked_at": "2026-12-27T13:19:34.266056+00:00",
           "method": "public_rss",
-          "sha256": "3818f0a6266d3d179219fc5a4ad90a51f221ff79445fd057723b88a5b89646da",
+          "sha256": "6b99ecc32437296318e7da9a7510d72f88fabb4c14c35ee3790e9eb0d12d57d9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-vinohydra-para-2-ganadores.html",
-          "checked_at": "2026-12-27T05:47:35.947424+00:00",
+          "checked_at": "2026-12-27T13:19:40.062067+00:00",
           "method": "public_html",
-          "sha256": "e2c4aa842d4d0ef0aaf34ebcfc40122bc62f4f46d15f19d6ebc96d4fcef242a0",
+          "sha256": "39c038c459e260b0dc397258d751b13cf684a2bb9eb16482030856a875bf5bb0",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6661,7 +6720,7 @@
       "ends_at": null,
       "published_at": "2026-12-25T12:01:50+00:00",
       "discovered_at": "2026-12-25T13:49:43.152904+00:00",
-      "checked_at": "2026-12-27T05:47:32.881445+00:00",
+      "checked_at": "2026-12-27T13:19:34.269004+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6674,17 +6733,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-27T05:47:32.881445+00:00",
+          "checked_at": "2026-12-27T13:19:34.269004+00:00",
           "method": "public_rss",
-          "sha256": "3818f0a6266d3d179219fc5a4ad90a51f221ff79445fd057723b88a5b89646da",
+          "sha256": "6b99ecc32437296318e7da9a7510d72f88fabb4c14c35ee3790e9eb0d12d57d9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/two-poles-sortea-3-premios-de-cosmetica-y-joyas-de-murona.html",
-          "checked_at": "2026-12-27T05:47:38.577081+00:00",
+          "checked_at": "2026-12-27T13:19:43.061813+00:00",
           "method": "public_html",
-          "sha256": "dca76b2cb5489c748e66350c3da0d5f34e10e1ea79fddc5000d2da6fe460f7be",
+          "sha256": "25040733fd0b1f78bf5f0b959a0e514a43c8bbca2547793635db0b25873c0a9a",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6718,7 +6777,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-27T05:46:58.547742+00:00",
+      "checked_at": "2026-12-27T13:18:59.713734+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6731,9 +6790,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-27T05:46:58.547742+00:00",
+          "checked_at": "2026-12-27T13:18:59.713734+00:00",
           "method": "public_html",
-          "sha256": "dc7d82128b79ebafe6600544a1a4a5cfd2935ebd96fd4e2292b5172b41830fd2",
+          "sha256": "0d30cac187aa936f9ab367b25412c944e936a9040835bd1a9e805a8a2fe0250f",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7046,6 +7105,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 401,
+      "source": "promotion_rss",
+      "started_at": "2026-12-27T13:19:27.757004+00:00",
+      "finished_at": "2026-12-27T13:19:43.069724+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 400,
+      "source": "usgs_education",
+      "started_at": "2026-12-27T13:18:46.999762+00:00",
+      "finished_at": "2026-12-27T13:19:27.750983+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 399,
       "source": "promotion_rss",
@@ -7929,24 +8006,6 @@
       "error": null
     },
     {
-      "id": 301,
-      "source": "promotion_rss",
-      "started_at": "2026-12-16T08:35:54.977558+00:00",
-      "finished_at": "2026-12-16T08:36:13.390979+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
-      "id": 300,
-      "source": "usgs_education",
-      "started_at": "2026-12-16T08:35:14.846568+00:00",
-      "finished_at": "2026-12-16T08:35:54.973823+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -7957,6 +8016,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 646,
+      "offer_id": "126ac3f41a36fded62a262fa",
+      "at": "2026-12-27T13:19:43.062736+00:00",
+      "payload": {
+        "id": "126ac3f41a36fded62a262fa",
+        "name": "Planeta Huerto · una cafetera Breville Barista Sense",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+        "request_url": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-27T08:01:12+00:00",
+        "discovered_at": "2026-12-27T13:19:34.265115+00:00",
+        "checked_at": "2026-12-27T13:19:34.265115+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-27T13:19:34.265115+00:00",
+            "method": "public_rss",
+            "sha256": "6b99ecc32437296318e7da9a7510d72f88fabb4c14c35ee3790e9eb0d12d57d9",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
+            "checked_at": "2026-12-27T13:19:37.062310+00:00",
+            "method": "public_html",
+            "sha256": "98c4798fef3aba4057f76be82adbc54acc7026dae7bc60ad8c8f2db055ded97c",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 645,
       "offer_id": "b3d7b242dafc6ef1205163f8",
