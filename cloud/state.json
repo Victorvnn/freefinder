@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T21:53:41.452867+00:00",
-  "last_successful_scan": "2026-12-26T21:53:41.369399+00:00",
+  "generated_at": "2026-12-27T05:47:38.620227+00:00",
+  "last_successful_scan": "2026-12-27T05:47:38.583453+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -4618,7 +4618,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-26T21:51:23.379580+00:00",
+      "checked_at": "2026-12-27T05:46:55.541627+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4631,9 +4631,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-26T21:51:23.379580+00:00",
+          "checked_at": "2026-12-27T05:46:55.541627+00:00",
           "method": "public_html",
-          "sha256": "344b5213c274068b1c9d867d19bd5e308e398a5b528cae68065784765406904f",
+          "sha256": "e53ba926142e43154ab6ea3c3b3b3e24de79d64d57a905940379086479187a0c",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6258,7 +6258,7 @@
       "ends_at": null,
       "published_at": "2026-12-26T20:01:18+00:00",
       "discovered_at": "2026-12-26T21:52:15.000252+00:00",
-      "checked_at": "2026-12-26T21:52:15.000252+00:00",
+      "checked_at": "2026-12-27T05:47:32.878522+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6271,7 +6271,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-26T21:52:15.000252+00:00",
+          "checked_at": "2026-12-27T05:47:32.878522+00:00",
           "method": "public_rss",
           "sha256": "3818f0a6266d3d179219fc5a4ad90a51f221ff79445fd057723b88a5b89646da",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -6279,9 +6279,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-vinohydra-para-2-ganadores.html",
-          "checked_at": "2026-12-26T21:52:17.814448+00:00",
+          "checked_at": "2026-12-27T05:47:35.947424+00:00",
           "method": "public_html",
-          "sha256": "deab8566d0ff5be69eb96fcd9aa2cd64a796d00b56d6a318092dd9294885da8f",
+          "sha256": "e2c4aa842d4d0ef0aaf34ebcfc40122bc62f4f46d15f19d6ebc96d4fcef242a0",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6661,7 +6661,7 @@
       "ends_at": null,
       "published_at": "2026-12-25T12:01:50+00:00",
       "discovered_at": "2026-12-25T13:49:43.152904+00:00",
-      "checked_at": "2026-12-26T21:52:15.003751+00:00",
+      "checked_at": "2026-12-27T05:47:32.881445+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6674,7 +6674,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-26T21:52:15.003751+00:00",
+          "checked_at": "2026-12-27T05:47:32.881445+00:00",
           "method": "public_rss",
           "sha256": "3818f0a6266d3d179219fc5a4ad90a51f221ff79445fd057723b88a5b89646da",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -6682,9 +6682,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/two-poles-sortea-3-premios-de-cosmetica-y-joyas-de-murona.html",
-          "checked_at": "2026-12-26T21:52:20.817860+00:00",
+          "checked_at": "2026-12-27T05:47:38.577081+00:00",
           "method": "public_html",
-          "sha256": "8d563945dac8d18d051eb1dd959501b40a222fc0f49368352564e41bdfe7dab7",
+          "sha256": "dca76b2cb5489c748e66350c3da0d5f34e10e1ea79fddc5000d2da6fe460f7be",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6718,7 +6718,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-26T21:51:26.182123+00:00",
+      "checked_at": "2026-12-27T05:46:58.547742+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6731,9 +6731,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-26T21:51:26.182123+00:00",
+          "checked_at": "2026-12-27T05:46:58.547742+00:00",
           "method": "public_html",
-          "sha256": "d4da33be8187cf64749a765e4de999506ebfb5bd867ce5393b21a6cff2a8005c",
+          "sha256": "dc7d82128b79ebafe6600544a1a4a5cfd2935ebd96fd4e2292b5172b41830fd2",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7046,6 +7046,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 399,
+      "source": "promotion_rss",
+      "started_at": "2026-12-27T05:47:26.062273+00:00",
+      "finished_at": "2026-12-27T05:47:38.583453+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": 398,
+      "source": "usgs_education",
+      "started_at": "2026-12-27T05:46:45.701650+00:00",
+      "finished_at": "2026-12-27T05:47:26.058067+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 397,
       "source": "mgl_zero_products",
@@ -7924,24 +7942,6 @@
       "source": "usgs_education",
       "started_at": "2026-12-16T08:35:14.846568+00:00",
       "finished_at": "2026-12-16T08:35:54.973823+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": 299,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-15T13:58:27.326364+00:00",
-      "finished_at": "2026-12-15T13:59:48.054338+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 298,
-      "source": "promotion_rss",
-      "started_at": "2026-12-15T13:58:14.786512+00:00",
-      "finished_at": "2026-12-15T13:58:27.323023+00:00",
       "status": "ok",
       "count": 2,
       "error": null
