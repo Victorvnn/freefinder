@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:20:04.080433+00:00",
-  "last_successful_scan": "2026-12-27T22:20:03.990506+00:00",
+  "generated_at": "2026-12-28T06:37:09.938438+00:00",
+  "last_successful_scan": "2026-12-28T06:37:09.910487+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-12-27T08:01:12+00:00",
       "discovered_at": "2026-12-27T13:19:34.265115+00:00",
-      "checked_at": "2026-12-27T22:18:34.614559+00:00",
+      "checked_at": "2026-12-28T06:37:01.158247+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,7 +516,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-27T22:18:34.614559+00:00",
+          "checked_at": "2026-12-28T06:37:01.158247+00:00",
           "method": "public_rss",
           "sha256": "25ca3d39030d0f1cf5813a83e788de9b9c6eaf63b80dba37a3ea9247d66075e3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -524,9 +524,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
-          "checked_at": "2026-12-27T22:18:37.417442+00:00",
+          "checked_at": "2026-12-28T06:37:03.899833+00:00",
           "method": "public_html",
-          "sha256": "073b579d3609714d4023a65cbb7b255db4e601cd1193a6bc812df38a8a48316c",
+          "sha256": "9472a00169287475aa22aae05c0e9182724a9d76939395625cd64fbb76df000a",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4677,7 +4677,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-27T22:17:43.158503+00:00",
+      "checked_at": "2026-12-28T06:36:23.619331+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4690,9 +4690,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-27T22:17:43.158503+00:00",
+          "checked_at": "2026-12-28T06:36:23.619331+00:00",
           "method": "public_html",
-          "sha256": "ba239ca46d55b3ca28a280a24e132df3e1c269d750cf96b3600942608ea696b3",
+          "sha256": "28bdba1391e7b7786e498a1b1f30fe52e8dbfdd1a8867f636525b12ac51fbc35",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6317,7 +6317,7 @@
       "ends_at": null,
       "published_at": "2026-12-26T20:01:18+00:00",
       "discovered_at": "2026-12-26T21:52:15.000252+00:00",
-      "checked_at": "2026-12-27T22:18:34.615499+00:00",
+      "checked_at": "2026-12-28T06:37:01.158941+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6330,7 +6330,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-27T22:18:34.615499+00:00",
+          "checked_at": "2026-12-28T06:37:01.158941+00:00",
           "method": "public_rss",
           "sha256": "25ca3d39030d0f1cf5813a83e788de9b9c6eaf63b80dba37a3ea9247d66075e3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -6338,9 +6338,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-vinohydra-para-2-ganadores.html",
-          "checked_at": "2026-12-27T22:18:40.411361+00:00",
+          "checked_at": "2026-12-28T06:37:06.904706+00:00",
           "method": "public_html",
-          "sha256": "dca0a3c8d4a04a0d7b33a4bbe188320a151d219fabb808b35190472afa33b190",
+          "sha256": "1bfa835611830b053b995c61798ccb9fc1d6337e9e7f8a0319816a11c6b3b21e",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6720,7 +6720,7 @@
       "ends_at": null,
       "published_at": "2026-12-25T12:01:50+00:00",
       "discovered_at": "2026-12-25T13:49:43.152904+00:00",
-      "checked_at": "2026-12-27T22:18:34.618503+00:00",
+      "checked_at": "2026-12-28T06:37:01.160693+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6733,7 +6733,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-27T22:18:34.618503+00:00",
+          "checked_at": "2026-12-28T06:37:01.160693+00:00",
           "method": "public_rss",
           "sha256": "25ca3d39030d0f1cf5813a83e788de9b9c6eaf63b80dba37a3ea9247d66075e3",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -6741,9 +6741,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/two-poles-sortea-3-premios-de-cosmetica-y-joyas-de-murona.html",
-          "checked_at": "2026-12-27T22:18:43.412255+00:00",
+          "checked_at": "2026-12-28T06:37:09.905482+00:00",
           "method": "public_html",
-          "sha256": "8c92a0d603f92413df8d43f6910b6a99a817399520a58aa02d611eb0557d377a",
+          "sha256": "92fb4cfa25d121492f7eb9b553ff61a4e2c41f1064aaef7bf76cdea1bea70e8a",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6777,7 +6777,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-27T22:17:46.232577+00:00",
+      "checked_at": "2026-12-28T06:36:26.513084+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6790,9 +6790,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-27T22:17:46.232577+00:00",
+          "checked_at": "2026-12-28T06:36:26.513084+00:00",
           "method": "public_html",
-          "sha256": "7179fb5fa081c5e56193970aea556bc92787566cc8989a95bc8499c544ea70be",
+          "sha256": "595ba07acf4058367c1ff416ab22caf0f443ae124d93f39160c7e7102f61ed23",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7105,6 +7105,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 409,
+      "source": "promotion_rss",
+      "started_at": "2026-12-28T06:36:54.540550+00:00",
+      "finished_at": "2026-12-28T06:37:09.910487+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 408,
+      "source": "usgs_education",
+      "started_at": "2026-12-28T06:36:13.853473+00:00",
+      "finished_at": "2026-12-28T06:36:54.537613+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 407,
       "source": "mgl_zero_products",
@@ -7983,24 +8001,6 @@
       "source": "usgs_education",
       "started_at": "2026-12-17T13:07:39.031261+00:00",
       "finished_at": "2026-12-17T13:08:19.384523+00:00",
-      "status": "ok",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": 309,
-      "source": "promotion_rss",
-      "started_at": "2026-12-17T05:54:09.364394+00:00",
-      "finished_at": "2026-12-17T05:54:27.725855+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
-      "id": 308,
-      "source": "usgs_education",
-      "started_at": "2026-12-17T05:53:28.923634+00:00",
-      "finished_at": "2026-12-17T05:54:09.359807+00:00",
       "status": "ok",
       "count": 2,
       "error": null
