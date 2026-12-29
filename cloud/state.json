@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:31:43.280847+00:00",
-  "last_successful_scan": "2026-12-28T22:31:43.189741+00:00",
+  "generated_at": "2026-12-29T07:10:40.043046+00:00",
+  "last_successful_scan": "2026-12-29T07:10:39.995227+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -503,7 +503,7 @@
       "ends_at": null,
       "published_at": "2026-12-27T08:01:12+00:00",
       "discovered_at": "2026-12-27T13:19:34.265115+00:00",
-      "checked_at": "2026-12-28T22:30:13.829964+00:00",
+      "checked_at": "2026-12-29T07:10:31.245400+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -516,7 +516,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-28T22:30:13.829964+00:00",
+          "checked_at": "2026-12-29T07:10:31.245400+00:00",
           "method": "public_rss",
           "sha256": "b4cb002fb66fbae12437f4e163b675fa4b2897b9d36f4956c7649a57fff20ab9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -524,9 +524,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/planeta-huerto-sortea-una-cafetera-breville-barista-sense.html",
-          "checked_at": "2026-12-28T22:30:19.636310+00:00",
+          "checked_at": "2026-12-29T07:10:37.368038+00:00",
           "method": "public_html",
-          "sha256": "cf26073c0755e49d7976bef001011ab1849802a85bcdb223c21927e0b68dce8a",
+          "sha256": "20a47e11fb9c0a0c6c410500e8b0030a47be1a4beabf8c39d6b9c95a1de6622c",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4443,7 +4443,7 @@
       "ends_at": null,
       "published_at": "2026-12-28T16:01:39+00:00",
       "discovered_at": "2026-12-28T22:30:13.825788+00:00",
-      "checked_at": "2026-12-28T22:30:13.825788+00:00",
+      "checked_at": "2026-12-29T07:10:31.241978+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4456,7 +4456,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-28T22:30:13.825788+00:00",
+          "checked_at": "2026-12-29T07:10:31.241978+00:00",
           "method": "public_rss",
           "sha256": "b4cb002fb66fbae12437f4e163b675fa4b2897b9d36f4956c7649a57fff20ab9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -4464,9 +4464,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/leti-pharma-sortea-un-lote-de-cuidado-para-toda-la-familia.html",
-          "checked_at": "2026-12-28T22:30:16.637289+00:00",
+          "checked_at": "2026-12-29T07:10:33.991788+00:00",
           "method": "public_html",
-          "sha256": "9be81028dc4d64930b4bcafe28c1caf933b2144dcdf91f19b6e03b7cba3c0132",
+          "sha256": "13ccf8b54c0e1aa90559363ae476d869489b6d06a6ceb37c779a0ca131e2b5b0",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4736,7 +4736,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-28T22:29:22.357125+00:00",
+      "checked_at": "2026-12-29T07:09:34.629859+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4749,9 +4749,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-28T22:29:22.357125+00:00",
+          "checked_at": "2026-12-29T07:09:34.629859+00:00",
           "method": "public_html",
-          "sha256": "e9e20224566e3039d663eefb49120275c84af33e181d6be4c73dd3bb2f5a72f7",
+          "sha256": "5a5dcd13527349be408e8bafaf2d148f386ba020a4144ca0393ce3cf0846dd54",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6376,7 +6376,7 @@
       "ends_at": null,
       "published_at": "2026-12-26T20:01:18+00:00",
       "discovered_at": "2026-12-26T21:52:15.000252+00:00",
-      "checked_at": "2026-12-28T22:30:13.830771+00:00",
+      "checked_at": "2026-12-29T07:10:31.246037+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -6389,7 +6389,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-28T22:30:13.830771+00:00",
+          "checked_at": "2026-12-29T07:10:31.246037+00:00",
           "method": "public_rss",
           "sha256": "b4cb002fb66fbae12437f4e163b675fa4b2897b9d36f4956c7649a57fff20ab9",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -6397,9 +6397,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/caudalie-sortea-su-cofre-vinohydra-para-2-ganadores.html",
-          "checked_at": "2026-12-28T22:30:22.636764+00:00",
+          "checked_at": "2026-12-29T07:10:39.985914+00:00",
           "method": "public_html",
-          "sha256": "d4063ec116e19da410be1a3a7342036f6c76e0ad096c303ec34e78efb511d888",
+          "sha256": "1d7d043ad33cb490cade9c9fefead97ed0f1320e5d89d17afd613add9e6bad52",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6836,7 +6836,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-28T22:29:25.408494+00:00",
+      "checked_at": "2026-12-29T07:09:37.961010+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -6849,9 +6849,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-28T22:29:25.408494+00:00",
+          "checked_at": "2026-12-29T07:09:37.961010+00:00",
           "method": "public_html",
-          "sha256": "7d573e55f942472c08fb150331ebb29f243c5ffffe45c203a60ef48a002ae6d7",
+          "sha256": "a981f8aee76e91ccfa831d562b9c75e0ee6a23f494812c22640411428e0cd46c",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7164,6 +7164,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 417,
+      "source": "promotion_rss",
+      "started_at": "2026-12-29T07:10:24.631588+00:00",
+      "finished_at": "2026-12-29T07:10:39.995227+00:00",
+      "status": "ok",
+      "count": 3,
+      "error": null
+    },
+    {
+      "id": 416,
+      "source": "usgs_education",
+      "started_at": "2026-12-29T07:09:18.313554+00:00",
+      "finished_at": "2026-12-29T07:10:24.627626+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 415,
       "source": "mgl_zero_products",
@@ -8044,24 +8062,6 @@
       "finished_at": "2026-12-18T05:25:46.165346+00:00",
       "status": "ok",
       "count": 2,
-      "error": null
-    },
-    {
-      "id": 317,
-      "source": "mgl_zero_products",
-      "started_at": "2026-12-17T22:07:39.805303+00:00",
-      "finished_at": "2026-12-17T22:09:00.542575+00:00",
-      "status": "ok",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": 316,
-      "source": "promotion_rss",
-      "started_at": "2026-12-17T22:07:21.013681+00:00",
-      "finished_at": "2026-12-17T22:07:39.802163+00:00",
-      "status": "ok",
-      "count": 4,
       "error": null
     },
     {
