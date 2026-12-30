@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:31:52.719614+00:00",
-  "last_successful_scan": "2026-12-30T06:31:52.684080+00:00",
+  "generated_at": "2026-12-30T23:30:41.693969+00:00",
+  "last_successful_scan": "2026-12-30T23:30:41.634722+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -417,6 +417,65 @@
       "source_status": "missing"
     },
     {
+      "id": "0df78b45e6432cbbf6b35adf",
+      "name": "Braun · 12 batidoras Minipimer 9",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "appliances",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+      "request_url": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-30T11:48:40+00:00",
+      "discovered_at": "2026-12-30T23:30:20.846823+00:00",
+      "checked_at": "2026-12-30T23:30:20.846823+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-30T23:30:20.846823+00:00",
+          "method": "public_rss",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+          "checked_at": "2026-12-30T23:30:29.625727+00:00",
+          "method": "public_html",
+          "sha256": "88608dae11be7666c98fefd4394330874789d5a8e3e7a1ffd5c51444047c4c1f",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "0e65f1f8cde16d765e320b6d",
       "name": "Muestra de tela: Organic Panama Cotton Chocolate Plum",
       "description": "Muestra física de tejido anunciada gratuitamente por Bemz. Solicitud y existencias no comprobadas.",
@@ -798,7 +857,7 @@
       "ends_at": null,
       "published_at": "2026-12-29T18:08:30+00:00",
       "discovered_at": "2026-12-29T19:59:28.130372+00:00",
-      "checked_at": "2026-12-30T06:30:20.201328+00:00",
+      "checked_at": "2026-12-30T23:30:20.849296+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -811,17 +870,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-30T06:30:20.201328+00:00",
+          "checked_at": "2026-12-30T23:30:20.849296+00:00",
           "method": "public_rss",
-          "sha256": "805d5faf47dc9bffdbc7d4fd92a1c12c209ea2a9d5ff97614839bd6238c45342",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/selvert-thermal-sortea-5-coffrets-de-cosmetica.html",
-          "checked_at": "2026-12-30T06:30:26.008812+00:00",
+          "checked_at": "2026-12-30T23:30:38.625931+00:00",
           "method": "public_html",
-          "sha256": "08dfcd846686f765d8dce6c65bca11982650917c30280f0e9313307e5f429fa6",
+          "sha256": "696ea85974196de83be9d37f7f199b75a409437a6d8d2ce491d27771376dade4",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4530,7 +4589,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "99e66e46106f6b740e2c2c3a",
@@ -4795,7 +4854,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-29T19:58:50.665844+00:00",
+      "checked_at": "2026-12-30T23:29:43.670920+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -4808,9 +4867,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-29T19:58:50.665844+00:00",
+          "checked_at": "2026-12-30T23:29:43.670920+00:00",
           "method": "public_html",
-          "sha256": "5975747c3dae96647a389bacb3d0816bec0a045a88fd7cdfff4fa61cd541f4a4",
+          "sha256": "ed8c0e118d91d80372b1456d566138c1cce58a2649a14de43150cafa4b714c7a",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -4822,7 +4881,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Meyers y Driedger (2008)",
       "image_license": "Public domain",
       "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
@@ -5092,7 +5151,7 @@
       "ends_at": null,
       "published_at": "2026-12-29T20:01:45+00:00",
       "discovered_at": "2026-12-30T06:30:20.200759+00:00",
-      "checked_at": "2026-12-30T06:30:20.200759+00:00",
+      "checked_at": "2026-12-30T23:30:20.848462+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5105,17 +5164,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-30T06:30:20.200759+00:00",
+          "checked_at": "2026-12-30T23:30:20.848462+00:00",
           "method": "public_rss",
-          "sha256": "805d5faf47dc9bffdbc7d4fd92a1c12c209ea2a9d5ff97614839bd6238c45342",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/sinthesis-salud-sortea-un-ritual-de-cosmetica-natural.html",
-          "checked_at": "2026-12-30T06:30:23.009580+00:00",
+          "checked_at": "2026-12-30T23:30:35.625572+00:00",
           "method": "public_html",
-          "sha256": "fb5b3e9f5137e57c36c1601fd4fc4b115dc297c748ea1f96fa19f6c4df5115a2",
+          "sha256": "087e20d73bc5f83b5fb5d917a8a0474ed4f92e4b5e56cd6b41dcecc3a4ce0f9b",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5713,6 +5772,65 @@
       "source_status": "missing"
     },
     {
+      "id": "bb1a3b27cebd9fd6465d9c78",
+      "name": "Transparent Clinic · cosmética valorada en 300 €",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+      "request_url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-30T16:01:02+00:00",
+      "discovered_at": "2026-12-30T23:30:20.844878+00:00",
+      "checked_at": "2026-12-30T23:30:20.844878+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-30T23:30:20.844878+00:00",
+          "method": "public_rss",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+          "checked_at": "2026-12-30T23:30:26.625198+00:00",
+          "method": "public_html",
+          "sha256": "92187acdeb4b115d1205b296843d2bc41a5b5bacef3b1e01af0eddbe0b562b5e",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "bca9b2da15cb44b70986d20f",
       "name": "Penguin Libros · 5 calendarios de Adviento con 24 adornos navideños",
       "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
@@ -5975,7 +6093,7 @@
       "ends_at": null,
       "published_at": "2026-12-29T16:01:36+00:00",
       "discovered_at": "2026-12-29T19:59:28.131228+00:00",
-      "checked_at": "2026-12-30T06:30:20.201867+00:00",
+      "checked_at": "2026-12-30T23:30:20.850253+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5988,17 +6106,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-30T06:30:20.201867+00:00",
+          "checked_at": "2026-12-30T23:30:20.850253+00:00",
           "method": "public_rss",
-          "sha256": "805d5faf47dc9bffdbc7d4fd92a1c12c209ea2a9d5ff97614839bd6238c45342",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/perfumes-club-sortea-la-bb-cream-de-dr-jart-en-4-lotes.html",
-          "checked_at": "2026-12-30T06:30:29.014025+00:00",
+          "checked_at": "2026-12-30T23:30:41.621855+00:00",
           "method": "public_html",
-          "sha256": "42e1c9b53707ed92790779f0bc4febcfac6004ea1db81b7eaf1b8bc7a712395f",
+          "sha256": "7427b7d06a92fc6d11df9d4ac3ae87aff50b621d7d747c2092e66ec78bd32cbf",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -6298,6 +6416,65 @@
       ],
       "source_id": "promotion_rss",
       "source_status": "missing"
+    },
+    {
+      "id": "cbbef1c256f8a59e58e27c2b",
+      "name": "Be Plus · una tostadora digital y un lote de productos",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+      "request_url": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-30T08:01:44+00:00",
+      "discovered_at": "2026-12-30T23:30:20.847631+00:00",
+      "checked_at": "2026-12-30T23:30:20.847631+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-30T23:30:20.847631+00:00",
+          "method": "public_rss",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+          "checked_at": "2026-12-30T23:30:32.620670+00:00",
+          "method": "public_html",
+          "sha256": "1881f40d516daf8fb83b79221075c4bf89687dcb5d8700af7888d1b3abd69886",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
     },
     {
       "id": "cc62023f81087daf1f42b431",
@@ -6987,6 +7164,65 @@
       "source_status": "missing"
     },
     {
+      "id": "f50a1b86a0da5f9e0dc0de7a",
+      "name": "Primor · un Dyson Airwrap i.d. y cosmética La Cabine",
+      "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+      "brand": null,
+      "category": "beauty",
+      "platform": "Regalos y Muestras Gratis · RSS",
+      "url": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+      "request_url": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+      "image_url": null,
+      "regular_price": null,
+      "promo_price": null,
+      "currency": "EUR",
+      "kind": "giveaway",
+      "shipping_es": "unknown",
+      "shipping_ad": "unknown",
+      "shipping_cost_es": null,
+      "shipping_cost_ad": null,
+      "additional_charges_es": null,
+      "additional_charges_ad": null,
+      "residency": null,
+      "requirements": [
+        "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+        "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+      ],
+      "starts_at": null,
+      "ends_at": null,
+      "published_at": "2026-12-30T18:01:04+00:00",
+      "discovered_at": "2026-12-30T23:30:20.843732+00:00",
+      "checked_at": "2026-12-30T23:30:20.843732+00:00",
+      "status": "pending",
+      "purchase_required": null,
+      "keepable": null,
+      "confidence": 0.15,
+      "rejection_reason": null,
+      "risk_reasons": [
+        "Bases y disponibilidad del organizador sin verificar."
+      ],
+      "evidence": [
+        {
+          "field": "announcement",
+          "source": "https://regalosymuestrasgratis.com/feed/",
+          "checked_at": "2026-12-30T23:30:20.843732+00:00",
+          "method": "public_rss",
+          "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+          "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+        },
+        {
+          "field": "announcement_page",
+          "source": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+          "checked_at": "2026-12-30T23:30:23.626566+00:00",
+          "method": "public_html",
+          "sha256": "9620fa0097dbdfaf736e777527a682c2d0c894f77ecfaaa6a4cbe8376b175019",
+          "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+        }
+      ],
+      "source_id": "promotion_rss",
+      "source_status": "current"
+    },
+    {
       "id": "f6e5a3d57532a058c515d605",
       "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
       "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
@@ -7013,7 +7249,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-29T19:58:53.875797+00:00",
+      "checked_at": "2026-12-30T23:29:46.727344+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -7026,9 +7262,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-29T19:58:53.875797+00:00",
+          "checked_at": "2026-12-30T23:29:46.727344+00:00",
           "method": "public_html",
-          "sha256": "db329c8048aea4a21838b2d3dd3a9e849b8c2ab4e5d3389343a299c4a61dc163",
+          "sha256": "13000ceaba6762138a17657e32be65632e5c257987ca5dfbe3da752ca7a14b48",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7040,7 +7276,7 @@
         }
       ],
       "source_id": "usgs_education",
-      "source_status": "unreachable",
+      "source_status": "current",
       "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
       "image_license": "USGS government publication",
       "image_license_url": "https://pubs.usgs.gov/publication/gip64"
@@ -7341,6 +7577,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 427,
+      "source": "promotion_rss",
+      "started_at": "2026-12-30T23:30:14.336759+00:00",
+      "finished_at": "2026-12-30T23:30:41.634722+00:00",
+      "status": "ok",
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": 426,
+      "source": "usgs_education",
+      "started_at": "2026-12-30T23:29:33.889640+00:00",
+      "finished_at": "2026-12-30T23:30:14.303268+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 425,
       "source": "mgl_zero_products",
@@ -8224,24 +8478,6 @@
       "error": null
     },
     {
-      "id": 327,
-      "source": "kvik_samples",
-      "started_at": "2026-12-19T05:15:07.092150+00:00",
-      "finished_at": "2026-12-19T05:15:10.524563+00:00",
-      "status": "ok",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": 326,
-      "source": "bemz_samples",
-      "started_at": "2026-12-19T05:15:00.620440+00:00",
-      "finished_at": "2026-12-19T05:15:07.090346+00:00",
-      "status": "ok",
-      "count": 12,
-      "error": null
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -8252,6 +8488,454 @@
     }
   ],
   "revisions": [
+    {
+      "id": 686,
+      "offer_id": "97c2c912ee092af692b35c8b",
+      "at": "2026-12-30T23:30:41.632121+00:00",
+      "payload": {
+        "id": "97c2c912ee092af692b35c8b",
+        "name": "LETI Pharma · un lote de cuidado para toda la familia",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/leti-pharma-sortea-un-lote-de-cuidado-para-toda-la-familia.html",
+        "request_url": "https://regalosymuestrasgratis.com/leti-pharma-sortea-un-lote-de-cuidado-para-toda-la-familia.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-28T16:01:39+00:00",
+        "discovered_at": "2026-12-28T22:30:13.825788+00:00",
+        "checked_at": "2026-12-30T06:30:20.205272+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-30T06:30:20.205272+00:00",
+            "method": "public_rss",
+            "sha256": "805d5faf47dc9bffdbc7d4fd92a1c12c209ea2a9d5ff97614839bd6238c45342",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/leti-pharma-sortea-un-lote-de-cuidado-para-toda-la-familia.html",
+            "checked_at": "2026-12-30T06:30:32.010494+00:00",
+            "method": "public_html",
+            "sha256": "2dccd5e837651105269018c8bd05f350e8e6df22c3a031db644dd4802dd5f98e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 685,
+      "offer_id": "cbbef1c256f8a59e58e27c2b",
+      "at": "2026-12-30T23:30:41.625812+00:00",
+      "payload": {
+        "id": "cbbef1c256f8a59e58e27c2b",
+        "name": "Be Plus · una tostadora digital y un lote de productos",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+        "request_url": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-30T08:01:44+00:00",
+        "discovered_at": "2026-12-30T23:30:20.847631+00:00",
+        "checked_at": "2026-12-30T23:30:20.847631+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-30T23:30:20.847631+00:00",
+            "method": "public_rss",
+            "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/be-plus-sortea-una-tostadora-digital-y-un-lote-de-productos.html",
+            "checked_at": "2026-12-30T23:30:32.620670+00:00",
+            "method": "public_html",
+            "sha256": "1881f40d516daf8fb83b79221075c4bf89687dcb5d8700af7888d1b3abd69886",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 684,
+      "offer_id": "0df78b45e6432cbbf6b35adf",
+      "at": "2026-12-30T23:30:41.625154+00:00",
+      "payload": {
+        "id": "0df78b45e6432cbbf6b35adf",
+        "name": "Braun · 12 batidoras Minipimer 9",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "appliances",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+        "request_url": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-30T11:48:40+00:00",
+        "discovered_at": "2026-12-30T23:30:20.846823+00:00",
+        "checked_at": "2026-12-30T23:30:20.846823+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-30T23:30:20.846823+00:00",
+            "method": "public_rss",
+            "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
+            "checked_at": "2026-12-30T23:30:29.625727+00:00",
+            "method": "public_html",
+            "sha256": "88608dae11be7666c98fefd4394330874789d5a8e3e7a1ffd5c51444047c4c1f",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 683,
+      "offer_id": "bb1a3b27cebd9fd6465d9c78",
+      "at": "2026-12-30T23:30:41.624454+00:00",
+      "payload": {
+        "id": "bb1a3b27cebd9fd6465d9c78",
+        "name": "Transparent Clinic · cosmética valorada en 300 €",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+        "request_url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-30T16:01:02+00:00",
+        "discovered_at": "2026-12-30T23:30:20.844878+00:00",
+        "checked_at": "2026-12-30T23:30:20.844878+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-30T23:30:20.844878+00:00",
+            "method": "public_rss",
+            "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+            "checked_at": "2026-12-30T23:30:26.625198+00:00",
+            "method": "public_html",
+            "sha256": "92187acdeb4b115d1205b296843d2bc41a5b5bacef3b1e01af0eddbe0b562b5e",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 682,
+      "offer_id": "f50a1b86a0da5f9e0dc0de7a",
+      "at": "2026-12-30T23:30:41.623062+00:00",
+      "payload": {
+        "id": "f50a1b86a0da5f9e0dc0de7a",
+        "name": "Primor · un Dyson Airwrap i.d. y cosmética La Cabine",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+        "request_url": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-30T18:01:04+00:00",
+        "discovered_at": "2026-12-30T23:30:20.843732+00:00",
+        "checked_at": "2026-12-30T23:30:20.843732+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2026-12-30T23:30:20.843732+00:00",
+            "method": "public_rss",
+            "sha256": "5ea75e0f46b072b13b67af91ad302e6f3f1b4af448966d013b2d855ed1689863",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
+            "checked_at": "2026-12-30T23:30:23.626566+00:00",
+            "method": "public_html",
+            "sha256": "9620fa0097dbdfaf736e777527a682c2d0c894f77ecfaaa6a4cbe8376b175019",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
+    {
+      "id": 681,
+      "offer_id": "f6e5a3d57532a058c515d605",
+      "at": "2026-12-30T23:30:14.294646+00:00",
+      "payload": {
+        "id": "f6e5a3d57532a058c515d605",
+        "name": "GEOLOGIC HAZARDS AT VOLCANOES - POSTER",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208285",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1109.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:25.121619+00:00",
+        "checked_at": "2026-12-29T19:58:53.875797+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208285",
+            "checked_at": "2026-12-29T19:58:53.875797+00:00",
+            "method": "public_html",
+            "sha256": "db329c8048aea4a21838b2d3dd3a9e849b8c2ab4e5d3389343a299c4a61dc163",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://pubs.usgs.gov/publication/gip64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Geologic hazards at volcanoes (GIP 64)",
+        "image_license": "USGS government publication",
+        "image_license_url": "https://pubs.usgs.gov/publication/gip64"
+      }
+    },
+    {
+      "id": 680,
+      "offer_id": "9d48e39df28851cec41eb71d",
+      "at": "2026-12-30T23:30:14.292077+00:00",
+      "payload": {
+        "id": "9d48e39df28851cec41eb71d",
+        "name": "ERUPTIONS IN THE CASCADE RANGE, CA",
+        "description": "Publicación física de USGS anunciada a precio cero. Transporte y elegibilidad territorial pendientes.",
+        "brand": "USGS",
+        "category": "office",
+        "platform": "USGS Store",
+        "url": "https://store.usgs.gov/product/208284",
+        "image_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img1052.jpg",
+        "regular_price": null,
+        "promo_price": 0.0,
+        "currency": "USD",
+        "kind": "promotion",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": 7.5,
+        "additional_charges_ad": 7.5,
+        "residency": null,
+        "requirements": [
+          "Se anuncia un cargo de gestión por pedido; no se ha comprobado el carrito.",
+          "Disponibilidad indicada por la página; solicitud no realizada."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "discovered_at": "2026-11-01T19:21:22.191720+00:00",
+        "checked_at": "2026-12-29T19:58:50.665844+00:00",
+        "status": "pending",
+        "purchase_required": false,
+        "keepable": true,
+        "confidence": 0.35,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Existen gastos de gestión además del transporte."
+        ],
+        "evidence": [
+          {
+            "field": "promo_price",
+            "source": "https://store.usgs.gov/product/208284",
+            "checked_at": "2026-12-29T19:58:50.665844+00:00",
+            "method": "public_html",
+            "sha256": "5975747c3dae96647a389bacb3d0816bec0a045a88fd7cdfff4fa61cd541f4a4",
+            "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
+          },
+          {
+            "field": "image_license",
+            "source": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64",
+            "checked_at": "2026-11-01T19:41:40.931085+00:00",
+            "method": "editorial_rights_review",
+            "note": "Imagen oficial del póster; crédito y licencia en los metadatos. Referencia y derechos revisados; no acredita stock ni envío."
+          }
+        ],
+        "source_id": "usgs_education",
+        "source_status": "unreachable",
+        "image_credit": "USGS · Meyers y Driedger (2008)",
+        "image_license": "Public domain",
+        "image_license_url": "https://www.usgs.gov/media/images/eruptions-cascade-range-during-past-4000-years-usgs-gip-64"
+      }
+    },
     {
       "id": 679,
       "offer_id": "ae980affdeaeb76e6077fb53",
