@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:54:28.337276+00:00",
-  "last_successful_scan": "2026-12-31T19:54:28.308547+00:00",
+  "generated_at": "2027-01-01T06:58:44.600564+00:00",
+  "last_successful_scan": "2027-01-01T06:58:44.568573+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -445,7 +445,7 @@
       "ends_at": null,
       "published_at": "2026-12-30T11:48:40+00:00",
       "discovered_at": "2026-12-30T23:30:20.846823+00:00",
-      "checked_at": "2026-12-31T19:52:49.904957+00:00",
+      "checked_at": "2027-01-01T06:58:26.772832+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -458,7 +458,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.904957+00:00",
+          "checked_at": "2027-01-01T06:58:26.772832+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -466,9 +466,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/braun-sortea-12-batidoras-minipimer-9.html",
-          "checked_at": "2026-12-31T19:53:07.578249+00:00",
+          "checked_at": "2027-01-01T06:58:44.561159+00:00",
           "method": "public_html",
-          "sha256": "1e04f9ee0b0be794fd3c2387085aaec3051bb980db5671f5c055ca6b9bfcc9be",
+          "sha256": "b113c5c8904eae28f3c9bba69e8e6a22f37c11274934db41bd468990e038067d",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -1624,7 +1624,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T11:01:33+00:00",
       "discovered_at": "2026-12-31T19:52:49.901950+00:00",
-      "checked_at": "2026-12-31T19:52:49.901950+00:00",
+      "checked_at": "2027-01-01T06:58:26.770095+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1637,7 +1637,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.901950+00:00",
+          "checked_at": "2027-01-01T06:58:26.770095+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -1645,9 +1645,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/consorcio-sortea-un-lote-de-conservas-consorcio-en-navidad.html",
-          "checked_at": "2026-12-31T19:52:55.580033+00:00",
+          "checked_at": "2027-01-01T06:58:32.444989+00:00",
           "method": "public_html",
-          "sha256": "1da5a08f399754f0b2b85e33f1b88f3315038d71548349ceb02e4d282996b924",
+          "sha256": "6828448a6f544b4173e22a74ca9f1a59d8fbaa393f06bdb945aeb37654802138",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3030,7 +3030,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T18:01:18+00:00",
       "discovered_at": "2026-12-31T19:52:49.901077+00:00",
-      "checked_at": "2026-12-31T19:52:49.901077+00:00",
+      "checked_at": "2027-01-01T06:58:26.768969+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -3043,7 +3043,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.901077+00:00",
+          "checked_at": "2027-01-01T06:58:26.768969+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -3051,9 +3051,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/benefit-y-ferrero-rocher-sortean-una-piramide-de-96-bombones-y-2-kits.html",
-          "checked_at": "2026-12-31T19:52:52.574204+00:00",
+          "checked_at": "2027-01-01T06:58:29.440309+00:00",
           "method": "public_html",
-          "sha256": "052e53afd68aaeec84203cece3ecc5f1d39a7fae6f0d8a9bab59fc7155f5b001",
+          "sha256": "e19a05bd11b1640314f7cc0ffd8d958be7e78adfa393ff35cf1868b70e6faa42",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4620,7 +4620,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T08:01:48+00:00",
       "discovered_at": "2026-12-31T19:52:49.902306+00:00",
-      "checked_at": "2026-12-31T19:52:49.902306+00:00",
+      "checked_at": "2027-01-01T06:58:26.770563+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4633,7 +4633,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.902306+00:00",
+          "checked_at": "2027-01-01T06:58:26.770563+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -4641,9 +4641,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/nescafe-latte-sortea-5-lotes-de-airpods-max-2-y-15-nescafe-latte.html",
-          "checked_at": "2026-12-31T19:52:58.578413+00:00",
+          "checked_at": "2027-01-01T06:58:35.439080+00:00",
           "method": "public_html",
-          "sha256": "f9b2a466dc48e2ceae5814a135a477a45169c9639278a3ef2a2c4e56957ed3a4",
+          "sha256": "c7039561ff71469a3d69dcc34d6a3cc235f1ed811e2e17c7aa48f2edeaf9b091",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5031,7 +5031,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2026-12-31T19:51:57.923636+00:00",
+      "checked_at": "2027-01-01T06:57:05.366633+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5044,9 +5044,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2026-12-31T19:51:57.923636+00:00",
+          "checked_at": "2027-01-01T06:57:05.366633+00:00",
           "method": "public_html",
-          "sha256": "7b4ea1455e8a595689909a76ba72eb458ac4b5dca20a96c52293e324994a13e1",
+          "sha256": "100efbe3efd7ebf95627ed0dd5e06bd5e3704b5c1f1863338226aca915296621",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -5977,7 +5977,7 @@
       "ends_at": null,
       "published_at": "2026-12-30T16:01:02+00:00",
       "discovered_at": "2026-12-30T23:30:20.844878+00:00",
-      "checked_at": "2026-12-31T19:52:49.904272+00:00",
+      "checked_at": "2027-01-01T06:58:26.771979+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -5990,7 +5990,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.904272+00:00",
+          "checked_at": "2027-01-01T06:58:26.771979+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -5998,9 +5998,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
-          "checked_at": "2026-12-31T19:53:04.573454+00:00",
+          "checked_at": "2027-01-01T06:58:41.444837+00:00",
           "method": "public_html",
-          "sha256": "f6789fd34469b46a871d9c2d25f0aa950c3d9202bbb018ea8894e9c6ed55a8b2",
+          "sha256": "1f60707759f9044c65abc05f16612ed837b89a8c32988a331f11edb699da4149",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -7369,7 +7369,7 @@
       "ends_at": null,
       "published_at": "2026-12-30T18:01:04+00:00",
       "discovered_at": "2026-12-30T23:30:20.843732+00:00",
-      "checked_at": "2026-12-31T19:52:49.903066+00:00",
+      "checked_at": "2027-01-01T06:58:26.771516+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -7382,7 +7382,7 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2026-12-31T19:52:49.903066+00:00",
+          "checked_at": "2027-01-01T06:58:26.771516+00:00",
           "method": "public_rss",
           "sha256": "029c1155b4c56eeb235dc02ae6b79451b00368d911cc12acb6f81e4b3a6b8284",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
@@ -7390,9 +7390,9 @@
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
-          "checked_at": "2026-12-31T19:53:01.574705+00:00",
+          "checked_at": "2027-01-01T06:58:38.835582+00:00",
           "method": "public_html",
-          "sha256": "67b1d694c3f94f9fb1b83bb96ab55c7551bd967d2867a470b3c39260f1c57fca",
+          "sha256": "76f48a2b67c25964b69d95bb51dae1f3e79d9710b159abc11d1af312cd2fa756",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -7426,7 +7426,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2026-12-31T19:52:00.946466+00:00",
+      "checked_at": "2027-01-01T06:57:08.360196+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -7439,9 +7439,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2026-12-31T19:52:00.946466+00:00",
+          "checked_at": "2027-01-01T06:57:08.360196+00:00",
           "method": "public_html",
-          "sha256": "b891b75076bd9e5ea0d152adb26d45cfa6586c48aeb320ecba4c9fb7fbf1002c",
+          "sha256": "a6d1f7111dc1fa753e06d27698adb36b5227a3073c83b7082a67964780102a84",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7754,6 +7754,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 437,
+      "source": "promotion_rss",
+      "started_at": "2027-01-01T06:58:20.071045+00:00",
+      "finished_at": "2027-01-01T06:58:44.568573+00:00",
+      "status": "ok",
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": 436,
+      "source": "usgs_education",
+      "started_at": "2027-01-01T06:56:45.600444+00:00",
+      "finished_at": "2027-01-01T06:58:20.067825+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 435,
       "source": "mgl_zero_products",
@@ -8634,24 +8652,6 @@
       "finished_at": "2026-12-20T12:19:26.426426+00:00",
       "status": "ok",
       "count": 12,
-      "error": null
-    },
-    {
-      "id": 337,
-      "source": "agrisera_posters",
-      "started_at": "2026-12-20T12:19:14.947199+00:00",
-      "finished_at": "2026-12-20T12:19:19.232629+00:00",
-      "status": "ok",
-      "count": 9,
-      "error": null
-    },
-    {
-      "id": 336,
-      "source": "usgs_education",
-      "started_at": "2026-12-20T12:18:34.724036+00:00",
-      "finished_at": "2026-12-20T12:19:14.944223+00:00",
-      "status": "ok",
-      "count": 2,
       "error": null
     },
     {
