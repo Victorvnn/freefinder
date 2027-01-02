@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:55:35.883061+00:00",
-  "last_successful_scan": "2027-01-01T19:55:35.841972+00:00",
+  "generated_at": "2027-01-02T06:19:27.879630+00:00",
+  "last_successful_scan": "2027-01-02T06:19:27.842693+00:00",
   "offers": [
     {
       "id": "020c7e83391232f3047a8787",
@@ -1624,7 +1624,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T11:01:33+00:00",
       "discovered_at": "2026-12-31T19:52:49.901950+00:00",
-      "checked_at": "2027-01-01T19:54:00.329051+00:00",
+      "checked_at": "2027-01-02T06:19:16.175215+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -1637,17 +1637,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2027-01-01T19:54:00.329051+00:00",
+          "checked_at": "2027-01-02T06:19:16.175215+00:00",
           "method": "public_rss",
-          "sha256": "ecafe87ad92a0becf6d7f19f5a5467b5e4f3e534d6dc4b09cf05c5ea19143ebc",
+          "sha256": "dfa02222e1c08b59d092abcb1cbfd701796d4a1f1f3ce554201b752b36c5e67e",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/consorcio-sortea-un-lote-de-conservas-consorcio-en-navidad.html",
-          "checked_at": "2027-01-01T19:54:06.123723+00:00",
+          "checked_at": "2027-01-02T06:19:22.191133+00:00",
           "method": "public_html",
-          "sha256": "ab4f2d9ee244f1d94292dff25be76545fccf4142b61da33301e1d437e469b69a",
+          "sha256": "b9730b818712d91be4088469990c6bbe17965f6b04fec5ffe496bac3d94b4f07",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -3030,7 +3030,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T18:01:18+00:00",
       "discovered_at": "2026-12-31T19:52:49.901077+00:00",
-      "checked_at": "2027-01-01T19:54:00.327583+00:00",
+      "checked_at": "2027-01-02T06:19:16.174039+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -3043,17 +3043,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2027-01-01T19:54:00.327583+00:00",
+          "checked_at": "2027-01-02T06:19:16.174039+00:00",
           "method": "public_rss",
-          "sha256": "ecafe87ad92a0becf6d7f19f5a5467b5e4f3e534d6dc4b09cf05c5ea19143ebc",
+          "sha256": "dfa02222e1c08b59d092abcb1cbfd701796d4a1f1f3ce554201b752b36c5e67e",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/benefit-y-ferrero-rocher-sortean-una-piramide-de-96-bombones-y-2-kits.html",
-          "checked_at": "2027-01-01T19:54:03.122586+00:00",
+          "checked_at": "2027-01-02T06:19:18.835547+00:00",
           "method": "public_html",
-          "sha256": "f7d64ab72257986fe19f6042d097745de2a5c5d56ec9dd7e1fb6d4a620623b01",
+          "sha256": "8c0ae75976a8c02c0ced09d9978c2ca9a64578643f316602b48190761e0e58f9",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -4620,7 +4620,7 @@
       "ends_at": null,
       "published_at": "2026-12-31T08:01:48+00:00",
       "discovered_at": "2026-12-31T19:52:49.902306+00:00",
-      "checked_at": "2027-01-01T19:54:00.329684+00:00",
+      "checked_at": "2027-01-02T06:19:16.175694+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -4633,17 +4633,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2027-01-01T19:54:00.329684+00:00",
+          "checked_at": "2027-01-02T06:19:16.175694+00:00",
           "method": "public_rss",
-          "sha256": "ecafe87ad92a0becf6d7f19f5a5467b5e4f3e534d6dc4b09cf05c5ea19143ebc",
+          "sha256": "dfa02222e1c08b59d092abcb1cbfd701796d4a1f1f3ce554201b752b36c5e67e",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/nescafe-latte-sortea-5-lotes-de-airpods-max-2-y-15-nescafe-latte.html",
-          "checked_at": "2027-01-01T19:54:09.129391+00:00",
+          "checked_at": "2027-01-02T06:19:24.833333+00:00",
           "method": "public_html",
-          "sha256": "71a6011dd6ac7cca0eb865262ebbf3956329f6310b9fdd940591401533e23aa3",
+          "sha256": "2e50624fb36ed297298d86c7b21e9a2d7cf94b1050931a18172736f8ae5b7bb8",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -5031,7 +5031,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:22.191720+00:00",
-      "checked_at": "2027-01-01T19:53:09.066752+00:00",
+      "checked_at": "2027-01-02T06:18:38.556117+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -5044,9 +5044,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208284",
-          "checked_at": "2027-01-01T19:53:09.066752+00:00",
+          "checked_at": "2027-01-02T06:18:38.556117+00:00",
           "method": "public_html",
-          "sha256": "bcacfeaaaf35d0108c9a9aab004e5ba45cd10012885ca0630aeac292470e2e89",
+          "sha256": "8c23432ea57dd12b9cd55cd953c4e6a940469f62d0189d481591910e3e0a6570",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -6005,7 +6005,7 @@
         }
       ],
       "source_id": "promotion_rss",
-      "source_status": "current"
+      "source_status": "missing"
     },
     {
       "id": "bca9b2da15cb44b70986d20f",
@@ -7369,7 +7369,7 @@
       "ends_at": null,
       "published_at": "2026-12-30T18:01:04+00:00",
       "discovered_at": "2026-12-30T23:30:20.843732+00:00",
-      "checked_at": "2027-01-01T19:54:00.331144+00:00",
+      "checked_at": "2027-01-02T06:19:16.176733+00:00",
       "status": "pending",
       "purchase_required": null,
       "keepable": null,
@@ -7382,17 +7382,17 @@
         {
           "field": "announcement",
           "source": "https://regalosymuestrasgratis.com/feed/",
-          "checked_at": "2027-01-01T19:54:00.331144+00:00",
+          "checked_at": "2027-01-02T06:19:16.176733+00:00",
           "method": "public_rss",
-          "sha256": "ecafe87ad92a0becf6d7f19f5a5467b5e4f3e534d6dc4b09cf05c5ea19143ebc",
+          "sha256": "dfa02222e1c08b59d092abcb1cbfd701796d4a1f1f3ce554201b752b36c5e67e",
           "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
         },
         {
           "field": "announcement_page",
           "source": "https://regalosymuestrasgratis.com/primor-sortea-un-dyson-airwrap-i-d-y-cosmetica-la-cabine.html",
-          "checked_at": "2027-01-01T19:54:12.127982+00:00",
+          "checked_at": "2027-01-02T06:19:27.835508+00:00",
           "method": "public_html",
-          "sha256": "5912881dc6c874c372f386de2394e05e9207abfc7560d8443d1a00dc8a96d1ff",
+          "sha256": "bc5409fda7e14d1f23abf0ac502de3e67095b6e17e83efd16edb243f463d4265",
           "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
         }
       ],
@@ -7426,7 +7426,7 @@
       "starts_at": null,
       "ends_at": null,
       "discovered_at": "2026-11-01T19:21:25.121619+00:00",
-      "checked_at": "2027-01-01T19:53:11.985904+00:00",
+      "checked_at": "2027-01-02T06:18:41.556941+00:00",
       "status": "pending",
       "purchase_required": false,
       "keepable": true,
@@ -7439,9 +7439,9 @@
         {
           "field": "promo_price",
           "source": "https://store.usgs.gov/product/208285",
-          "checked_at": "2027-01-01T19:53:11.985904+00:00",
+          "checked_at": "2027-01-02T06:18:41.556941+00:00",
           "method": "public_html",
-          "sha256": "edfd6b09bf5072cb40ece37650724901d9340285750689ada6cf4b4e1f11ae9a",
+          "sha256": "7ad89f0732f67786d53f6d989b76a7a3fa236f6893a3274edd8dbf35fe0b09e4",
           "note": "Precio cero y soporte Paper observados; destinos y existencias no confirmados en carrito."
         },
         {
@@ -7754,6 +7754,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 445,
+      "source": "promotion_rss",
+      "started_at": "2027-01-02T06:19:09.383112+00:00",
+      "finished_at": "2027-01-02T06:19:27.842693+00:00",
+      "status": "ok",
+      "count": 4,
+      "error": null
+    },
+    {
+      "id": 444,
+      "source": "usgs_education",
+      "started_at": "2027-01-02T06:18:27.424529+00:00",
+      "finished_at": "2027-01-02T06:19:09.379553+00:00",
+      "status": "ok",
+      "count": 2,
+      "error": null
+    },
     {
       "id": 443,
       "source": "mgl_zero_products",
@@ -8637,24 +8655,6 @@
       "error": null
     },
     {
-      "id": 345,
-      "source": "promotion_rss",
-      "started_at": "2026-12-21T05:42:25.370424+00:00",
-      "finished_at": "2026-12-21T05:42:44.214918+00:00",
-      "status": "ok",
-      "count": 4,
-      "error": null
-    },
-    {
-      "id": 344,
-      "source": "usgs_education",
-      "started_at": "2026-12-21T05:42:02.249996+00:00",
-      "finished_at": "2026-12-21T05:42:25.362784+00:00",
-      "status": "error",
-      "count": 0,
-      "error": "ReadTimeout"
-    },
-    {
       "id": 1,
       "source": "usgs",
       "started_at": "2026-11-01T19:08:22.591585+00:00",
@@ -8665,6 +8665,70 @@
     }
   ],
   "revisions": [
+    {
+      "id": 715,
+      "offer_id": "bb1a3b27cebd9fd6465d9c78",
+      "at": "2027-01-02T06:19:27.840732+00:00",
+      "payload": {
+        "id": "bb1a3b27cebd9fd6465d9c78",
+        "name": "Transparent Clinic · cosmética valorada en 300 €",
+        "description": "Anuncio descubierto en un feed público de promociones. Las bases del organizador, la vigencia y los destinos todavía no se han comprobado.",
+        "brand": null,
+        "category": "beauty",
+        "platform": "Regalos y Muestras Gratis · RSS",
+        "url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+        "request_url": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+        "image_url": null,
+        "regular_price": null,
+        "promo_price": null,
+        "currency": "EUR",
+        "kind": "giveaway",
+        "shipping_es": "unknown",
+        "shipping_ad": "unknown",
+        "shipping_cost_es": null,
+        "shipping_cost_ad": null,
+        "additional_charges_es": null,
+        "additional_charges_ad": null,
+        "residency": null,
+        "requirements": [
+          "Anuncio de una fuente secundaria: confirmar bases, fechas, requisitos y ausencia de compra con el organizador.",
+          "Si es un sorteo, participar no garantiza recibir el producto. No se ha participado ni comprobado el envío."
+        ],
+        "starts_at": null,
+        "ends_at": null,
+        "published_at": "2026-12-30T16:01:02+00:00",
+        "discovered_at": "2026-12-30T23:30:20.844878+00:00",
+        "checked_at": "2027-01-01T19:54:00.331777+00:00",
+        "status": "pending",
+        "purchase_required": null,
+        "keepable": null,
+        "confidence": 0.15,
+        "rejection_reason": null,
+        "risk_reasons": [
+          "Bases y disponibilidad del organizador sin verificar."
+        ],
+        "evidence": [
+          {
+            "field": "announcement",
+            "source": "https://regalosymuestrasgratis.com/feed/",
+            "checked_at": "2027-01-01T19:54:00.331777+00:00",
+            "method": "public_rss",
+            "sha256": "ecafe87ad92a0becf6d7f19f5a5467b5e4f3e534d6dc4b09cf05c5ea19143ebc",
+            "note": "Solo se ha observado el anuncio en RSS; no acredita precio, stock, participación ni transporte."
+          },
+          {
+            "field": "announcement_page",
+            "source": "https://regalosymuestrasgratis.com/transparent-clinic-sortea-cosmetica-valorada-en-300-e.html",
+            "checked_at": "2027-01-01T19:54:15.127939+00:00",
+            "method": "public_html",
+            "sha256": "171febce9fd0cb6de248705a3369b294c28d1f4594eec8b6c84660c0e3cae004",
+            "note": "Artículo con título coincidente accesible; no acredita bases, stock ni envío del organizador."
+          }
+        ],
+        "source_id": "promotion_rss",
+        "source_status": "current"
+      }
+    },
     {
       "id": 714,
       "offer_id": "0df78b45e6432cbbf6b35adf",
